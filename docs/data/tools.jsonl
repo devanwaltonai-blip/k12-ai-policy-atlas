@@ -1,0 +1,782 @@
+{"evidence_id": "AKb1", "state": "AK", "issuer": "Kenai Peninsula Borough School District", "product": "MagicSchool", "evidence": "Listed", "profile": "evidence/AKb1.md", "sample_n": 5}
+{"evidence_id": "AKb1", "state": "AK", "issuer": "Kenai Peninsula Borough School District", "product": "Gemini", "evidence": "Listed", "profile": "evidence/AKb1.md", "sample_n": 5}
+{"evidence_id": "CAg1", "state": "CA", "issuer": "Irvine Unified School District", "product": "Snorkl", "evidence": "Student", "profile": "evidence/CAg1.md", "sample_n": 3}
+{"evidence_id": "CAg1", "state": "CA", "issuer": "Irvine Unified School District", "product": "MagicSchool", "evidence": "Student", "profile": "evidence/CAg1.md", "sample_n": 3}
+{"evidence_id": "CAg1", "state": "CA", "issuer": "Irvine Unified School District", "product": "Gemini", "evidence": "Student", "profile": "evidence/CAg1.md", "sample_n": 3}
+{"evidence_id": "CAg1", "state": "CA", "issuer": "Irvine Unified School District", "product": "NotebookLM", "evidence": "Student", "profile": "evidence/CAg1.md", "sample_n": 3}
+{"evidence_id": "X3d2", "state": "CO", "issuer": "Academy District 20", "product": "MagicSchool", "evidence": "Student", "profile": "evidence/X3d2.md", "sample_n": 1}
+{"evidence_id": "X3d2", "state": "CO", "issuer": "Academy District 20", "product": "Gemini", "evidence": "Student", "profile": "evidence/X3d2.md", "sample_n": 1}
+{"evidence_id": "X3d2", "state": "CO", "issuer": "Academy District 20", "product": "ChatGPT", "evidence": "Denied", "profile": "evidence/X3d2.md", "sample_n": 1}
+{"evidence_id": "X3d2", "state": "CO", "issuer": "Academy District 20", "product": "Copilot", "evidence": "Denied", "profile": "evidence/X3d2.md", "sample_n": 1}
+{"evidence_id": "FLd0", "state": "FL", "issuer": "Orange County Public Schools", "product": "Adobe Firefly", "evidence": "Student", "profile": "evidence/FLd0.md", "sample_n": 1}
+{"evidence_id": "FLd0", "state": "FL", "issuer": "Orange County Public Schools", "product": "NotebookLM", "evidence": "Student", "profile": "evidence/FLd0.md", "sample_n": 1}
+{"evidence_id": "FLd0", "state": "FL", "issuer": "Orange County Public Schools", "product": "Khanmigo", "evidence": "Student", "profile": "evidence/FLd0.md", "sample_n": 1}
+{"evidence_id": "FLd0", "state": "FL", "issuer": "Orange County Public Schools", "product": "Amira", "evidence": "Student", "profile": "evidence/FLd0.md", "sample_n": 1}
+{"evidence_id": "FLd0", "state": "FL", "issuer": "Orange County Public Schools", "product": "Gemini", "evidence": "Resource", "profile": "evidence/FLd0.md", "sample_n": 1}
+{"evidence_id": "FLd0", "state": "FL", "issuer": "Orange County Public Schools", "product": "ChatGPT", "evidence": "Staff", "profile": "evidence/FLd0.md", "sample_n": 1}
+{"evidence_id": "FLd0", "state": "FL", "issuer": "Orange County Public Schools", "product": "ChatGPT for Teachers", "evidence": "Staff", "profile": "evidence/FLd0.md", "sample_n": 1}
+{"evidence_id": "FLd0", "state": "FL", "issuer": "Orange County Public Schools", "product": "Adobe Firefly", "evidence": "Staff", "profile": "evidence/FLd0.md", "sample_n": 1}
+{"evidence_id": "FLd0", "state": "FL", "issuer": "Orange County Public Schools", "product": "Khanmigo", "evidence": "Staff", "profile": "evidence/FLd0.md", "sample_n": 1}
+{"evidence_id": "FLd0", "state": "FL", "issuer": "Orange County Public Schools", "product": "Copilot", "evidence": "Staff", "profile": "evidence/FLd0.md", "sample_n": 1}
+{"evidence_id": "FLd0", "state": "FL", "issuer": "Orange County Public Schools", "product": "Gemini", "evidence": "Staff", "profile": "evidence/FLd0.md", "sample_n": 1}
+{"evidence_id": "FLd0", "state": "FL", "issuer": "Orange County Public Schools", "product": "NotebookLM", "evidence": "Staff", "profile": "evidence/FLd0.md", "sample_n": 1}
+{"evidence_id": "FLd0", "state": "FL", "issuer": "Orange County Public Schools", "product": "Google Vids", "evidence": "Staff", "profile": "evidence/FLd0.md", "sample_n": 1}
+{"evidence_id": "GAb1", "state": "GA", "issuer": "Gwinnett County Public Schools", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/GAb1.md", "sample_n": 4}
+{"evidence_id": "GAb1", "state": "GA", "issuer": "Gwinnett County Public Schools", "product": "Gemini", "evidence": "Example", "profile": "evidence/GAb1.md", "sample_n": 4}
+{"evidence_id": "IDb2", "state": "ID", "issuer": "Boise School District", "product": "Brisk", "evidence": "Student", "profile": "evidence/IDb2.md", "sample_n": 6}
+{"evidence_id": "IDb2", "state": "ID", "issuer": "Boise School District", "product": "Playlab", "evidence": "Student", "profile": "evidence/IDb2.md", "sample_n": 6}
+{"evidence_id": "IDb2", "state": "ID", "issuer": "Boise School District", "product": "NotebookLM", "evidence": "Student", "profile": "evidence/IDb2.md", "sample_n": 6}
+{"evidence_id": "IDb2", "state": "ID", "issuer": "Boise School District", "product": "Amira", "evidence": "Student", "profile": "evidence/IDb2.md", "sample_n": 6}
+{"evidence_id": "IDb2", "state": "ID", "issuer": "Boise School District", "product": "Gemini", "evidence": "Denied", "profile": "evidence/IDb2.md", "sample_n": 6}
+{"evidence_id": "IDb2", "state": "ID", "issuer": "Boise School District", "product": "ChatGPT for Teachers", "evidence": "Staff", "profile": "evidence/IDb2.md", "sample_n": 6}
+{"evidence_id": "ILb1", "state": "IL", "issuer": "Chicago Public Schools", "product": "Gemini", "evidence": "Example", "profile": "evidence/ILb1.md", "sample_n": 3}
+{"evidence_id": "MMe0", "state": "IN", "issuer": "Mt. Vernon Community School Corporation", "product": "MagicSchool", "evidence": "Student", "profile": "evidence/MMe0.md", "sample_n": 1}
+{"evidence_id": "MMe0", "state": "IN", "issuer": "Mt. Vernon Community School Corporation", "product": "MagicSchool", "evidence": "Staff", "profile": "evidence/MMe0.md", "sample_n": 1}
+{"evidence_id": "IA1", "state": "IA", "issuer": "Iowa City Community School District", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/IA1.md", "sample_n": 5}
+{"evidence_id": "IA1", "state": "IA", "issuer": "Iowa City Community School District", "product": "Gemini", "evidence": "Example", "profile": "evidence/IA1.md", "sample_n": 5}
+{"evidence_id": "IA1", "state": "IA", "issuer": "Iowa City Community School District", "product": "Copilot", "evidence": "Example", "profile": "evidence/IA1.md", "sample_n": 5}
+{"evidence_id": "IA1", "state": "IA", "issuer": "Iowa City Community School District", "product": "ChatGPT Education", "evidence": "Unsigned order", "profile": "evidence/IA1.md", "sample_n": 5}
+{"evidence_id": "KYc0", "state": "KY", "issuer": "Kenton County School District", "product": "MagicSchool", "evidence": "Student", "profile": "evidence/KYc0.md", "sample_n": 8}
+{"evidence_id": "KYc0", "state": "KY", "issuer": "Kenton County School District", "product": "Gemini", "evidence": "Student", "profile": "evidence/KYc0.md", "sample_n": 8}
+{"evidence_id": "KYc0", "state": "KY", "issuer": "Kenton County School District", "product": "NotebookLM", "evidence": "Student", "profile": "evidence/KYc0.md", "sample_n": 8}
+{"evidence_id": "KYc0", "state": "KY", "issuer": "Kenton County School District", "product": "MagicSchool", "evidence": "Staff", "profile": "evidence/KYc0.md", "sample_n": 8}
+{"evidence_id": "KYc0", "state": "KY", "issuer": "Kenton County School District", "product": "Gemini", "evidence": "Staff", "profile": "evidence/KYc0.md", "sample_n": 8}
+{"evidence_id": "KYc0", "state": "KY", "issuer": "Kenton County School District", "product": "NotebookLM", "evidence": "Staff", "profile": "evidence/KYc0.md", "sample_n": 8}
+{"evidence_id": "MEc1", "state": "ME", "issuer": "Regional School Unit 21", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/MEc1.md", "sample_n": 2}
+{"evidence_id": "MEc1", "state": "ME", "issuer": "Regional School Unit 21", "product": "Grammarly", "evidence": "Example", "profile": "evidence/MEc1.md", "sample_n": 2}
+{"evidence_id": "MDc0", "state": "MD", "issuer": "Howard County Public School System", "product": "Gemini", "evidence": "Example", "profile": "evidence/MDc0.md", "sample_n": 1}
+{"evidence_id": "MDc0", "state": "MD", "issuer": "Howard County Public School System", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/MDc0.md", "sample_n": 1}
+{"evidence_id": "MAb1", "state": "MA", "issuer": "Boston Public Schools", "product": "Gemini", "evidence": "Student", "profile": "evidence/MAb1.md", "sample_n": 7}
+{"evidence_id": "MAb1", "state": "MA", "issuer": "Boston Public Schools", "product": "NotebookLM", "evidence": "Student", "profile": "evidence/MAb1.md", "sample_n": 7}
+{"evidence_id": "MIc0", "state": "MI", "issuer": "Clarkston Community Schools", "product": "Gemini", "evidence": "Student", "profile": "evidence/MIc0.md", "sample_n": 3}
+{"evidence_id": "MIc0", "state": "MI", "issuer": "Clarkston Community Schools", "product": "NotebookLM", "evidence": "Student", "profile": "evidence/MIc0.md", "sample_n": 3}
+{"evidence_id": "MIc0", "state": "MI", "issuer": "Clarkston Community Schools", "product": "Canva", "evidence": "Student", "profile": "evidence/MIc0.md", "sample_n": 3}
+{"evidence_id": "MIc0", "state": "MI", "issuer": "Clarkston Community Schools", "product": "Adobe Express", "evidence": "Student", "profile": "evidence/MIc0.md", "sample_n": 3}
+{"evidence_id": "MIc0", "state": "MI", "issuer": "Clarkston Community Schools", "product": "Lucidchart", "evidence": "Student", "profile": "evidence/MIc0.md", "sample_n": 3}
+{"evidence_id": "MIc0", "state": "MI", "issuer": "Clarkston Community Schools", "product": "MagicSchool", "evidence": "Student", "profile": "evidence/MIc0.md", "sample_n": 3}
+{"evidence_id": "MIc0", "state": "MI", "issuer": "Clarkston Community Schools", "product": "Brisk", "evidence": "Student", "profile": "evidence/MIc0.md", "sample_n": 3}
+{"evidence_id": "MNb1", "state": "MN", "issuer": "Minneapolis Public Schools", "product": "Copilot", "evidence": "Resource", "profile": "evidence/MNb1.md", "sample_n": 2}
+{"evidence_id": "MOb1", "state": "MO", "issuer": "Parkway School District", "product": "Gemini", "evidence": "Resource", "profile": "evidence/MOb1.md", "sample_n": 1}
+{"evidence_id": "MOb1", "state": "MO", "issuer": "Parkway School District", "product": "MagicSchool", "evidence": "Resource", "profile": "evidence/MOb1.md", "sample_n": 1}
+{"evidence_id": "MOb1", "state": "MO", "issuer": "Parkway School District", "product": "ChatGPT", "evidence": "Resource", "profile": "evidence/MOb1.md", "sample_n": 1}
+{"evidence_id": "MOb1", "state": "MO", "issuer": "Parkway School District", "product": "Brisk", "evidence": "Resource", "profile": "evidence/MOb1.md", "sample_n": 1}
+{"evidence_id": "MOb1", "state": "MO", "issuer": "Parkway School District", "product": "Diffit", "evidence": "Resource", "profile": "evidence/MOb1.md", "sample_n": 1}
+{"evidence_id": "MOb1", "state": "MO", "issuer": "Parkway School District", "product": "NotebookLM", "evidence": "Resource", "profile": "evidence/MOb1.md", "sample_n": 1}
+{"evidence_id": "NEb1", "state": "NE", "issuer": "Omaha Public Schools", "product": "Copilot", "evidence": "Student", "profile": "evidence/NEb1.md", "sample_n": 9}
+{"evidence_id": "NEb1", "state": "NE", "issuer": "Omaha Public Schools", "product": "Copilot", "evidence": "Denied", "profile": "evidence/NEb1.md", "sample_n": 9}
+{"evidence_id": "NVf1", "state": "NV", "issuer": "Washoe County School District", "product": "Copilot", "evidence": "Listed", "profile": "evidence/NVf1.md", "sample_n": 11}
+{"evidence_id": "NVf1", "state": "NV", "issuer": "Washoe County School District", "product": "Diffit", "evidence": "Listed", "profile": "evidence/NVf1.md", "sample_n": 11}
+{"evidence_id": "NVf1", "state": "NV", "issuer": "Washoe County School District", "product": "Khanmigo", "evidence": "Listed", "profile": "evidence/NVf1.md", "sample_n": 11}
+{"evidence_id": "NVf1", "state": "NV", "issuer": "Washoe County School District", "product": "MagicSchool", "evidence": "Listed", "profile": "evidence/NVf1.md", "sample_n": 11}
+{"evidence_id": "NJb1", "state": "NJ", "issuer": "Princeton Public Schools", "product": "SchoolAI", "evidence": "Student", "profile": "evidence/NJb1.md", "sample_n": 1}
+{"evidence_id": "NJb1", "state": "NJ", "issuer": "Princeton Public Schools", "product": "SchoolAI", "evidence": "Staff", "profile": "evidence/NJb1.md", "sample_n": 1}
+{"evidence_id": "NJb1", "state": "NJ", "issuer": "Princeton Public Schools", "product": "ChatGPT", "evidence": "Resource", "profile": "evidence/NJb1.md", "sample_n": 1}
+{"evidence_id": "AAe1", "state": "NY", "issuer": "Hudson City School District", "product": "Brisk", "evidence": "Student", "profile": "evidence/AAe1.md", "sample_n": 3}
+{"evidence_id": "AAe1", "state": "NY", "issuer": "Hudson City School District", "product": "Canva", "evidence": "Student", "profile": "evidence/AAe1.md", "sample_n": 3}
+{"evidence_id": "AAe1", "state": "NY", "issuer": "Hudson City School District", "product": "MagicSchool", "evidence": "Student", "profile": "evidence/AAe1.md", "sample_n": 3}
+{"evidence_id": "AAe1", "state": "NY", "issuer": "Hudson City School District", "product": "NotebookLM", "evidence": "Student", "profile": "evidence/AAe1.md", "sample_n": 3}
+{"evidence_id": "AAe1", "state": "NY", "issuer": "Hudson City School District", "product": "ChatGPT", "evidence": "Denied", "profile": "evidence/AAe1.md", "sample_n": 3}
+{"evidence_id": "AAe1", "state": "NY", "issuer": "Hudson City School District", "product": "Claude", "evidence": "Denied", "profile": "evidence/AAe1.md", "sample_n": 3}
+{"evidence_id": "AAe1", "state": "NY", "issuer": "Hudson City School District", "product": "SchoolAI", "evidence": "Denied", "profile": "evidence/AAe1.md", "sample_n": 3}
+{"evidence_id": "AAe1", "state": "NY", "issuer": "Hudson City School District", "product": "Gemini", "evidence": "Conflict", "profile": "evidence/AAe1.md", "sample_n": 3}
+{"evidence_id": "AAe1", "state": "NY", "issuer": "Hudson City School District", "product": "Gemini", "evidence": "Staff", "profile": "evidence/AAe1.md", "sample_n": 3}
+{"evidence_id": "NYb1", "state": "NY", "issuer": "New York City Public Schools", "product": "Quill", "evidence": "Pilot", "profile": "evidence/NYb1.md", "sample_n": 2}
+{"evidence_id": "NYb1", "state": "NY", "issuer": "New York City Public Schools", "product": "Edia", "evidence": "Pilot", "profile": "evidence/NYb1.md", "sample_n": 2}
+{"evidence_id": "NYb1", "state": "NY", "issuer": "New York City Public Schools", "product": "Brisk", "evidence": "Pilot", "profile": "evidence/NYb1.md", "sample_n": 2}
+{"evidence_id": "NYb1", "state": "NY", "issuer": "New York City Public Schools", "product": "Playlab", "evidence": "Pilot", "profile": "evidence/NYb1.md", "sample_n": 2}
+{"evidence_id": "NYb1", "state": "NY", "issuer": "New York City Public Schools", "product": "Intel AI-Ready Schools", "evidence": "Pilot", "profile": "evidence/NYb1.md", "sample_n": 2}
+{"evidence_id": "NCc0", "state": "NC", "issuer": "Rocky River High School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/NCc0.md", "sample_n": 1}
+{"evidence_id": "NDb1", "state": "ND", "issuer": "Fargo Public Schools", "product": "Brisk", "evidence": "Resource", "profile": "evidence/NDb1.md", "sample_n": 7}
+{"evidence_id": "NDb1", "state": "ND", "issuer": "Fargo Public Schools", "product": "SchoolAI", "evidence": "Resource", "profile": "evidence/NDb1.md", "sample_n": 7}
+{"evidence_id": "NDb1", "state": "ND", "issuer": "Fargo Public Schools", "product": "MagicSchool", "evidence": "Resource", "profile": "evidence/NDb1.md", "sample_n": 7}
+{"evidence_id": "NDb1", "state": "ND", "issuer": "Fargo Public Schools", "product": "Gemini", "evidence": "Resource", "profile": "evidence/NDb1.md", "sample_n": 7}
+{"evidence_id": "NDb1", "state": "ND", "issuer": "Fargo Public Schools", "product": "Copilot", "evidence": "Resource", "profile": "evidence/NDb1.md", "sample_n": 7}
+{"evidence_id": "NDb1", "state": "ND", "issuer": "Fargo Public Schools", "product": "ChatGPT", "evidence": "Resource", "profile": "evidence/NDb1.md", "sample_n": 7}
+{"evidence_id": "NDb1", "state": "ND", "issuer": "Fargo Public Schools", "product": "Quizizz", "evidence": "Resource", "profile": "evidence/NDb1.md", "sample_n": 7}
+{"evidence_id": "OH0", "state": "OH", "issuer": "Columbus City Schools", "product": "Adobe Express", "evidence": "Student", "profile": "evidence/OH0.md", "sample_n": 3}
+{"evidence_id": "OH0", "state": "OH", "issuer": "Columbus City Schools", "product": "Adobe Creative Cloud", "evidence": "Student", "profile": "evidence/OH0.md", "sample_n": 3}
+{"evidence_id": "OH0", "state": "OH", "issuer": "Columbus City Schools", "product": "Canva", "evidence": "Student", "profile": "evidence/OH0.md", "sample_n": 3}
+{"evidence_id": "OH0", "state": "OH", "issuer": "Columbus City Schools", "product": "NotebookLM", "evidence": "Student", "profile": "evidence/OH0.md", "sample_n": 3}
+{"evidence_id": "OH0", "state": "OH", "issuer": "Columbus City Schools", "product": "Adobe Express", "evidence": "Staff", "profile": "evidence/OH0.md", "sample_n": 3}
+{"evidence_id": "OH0", "state": "OH", "issuer": "Columbus City Schools", "product": "Adobe Creative Cloud", "evidence": "Staff", "profile": "evidence/OH0.md", "sample_n": 3}
+{"evidence_id": "OH0", "state": "OH", "issuer": "Columbus City Schools", "product": "Canva", "evidence": "Staff", "profile": "evidence/OH0.md", "sample_n": 3}
+{"evidence_id": "OH0", "state": "OH", "issuer": "Columbus City Schools", "product": "NotebookLM", "evidence": "Staff", "profile": "evidence/OH0.md", "sample_n": 3}
+{"evidence_id": "OH0", "state": "OH", "issuer": "Columbus City Schools", "product": "Copilot", "evidence": "Staff", "profile": "evidence/OH0.md", "sample_n": 3}
+{"evidence_id": "OH0", "state": "OH", "issuer": "Columbus City Schools", "product": "Copilot", "evidence": "Denied", "profile": "evidence/OH0.md", "sample_n": 3}
+{"evidence_id": "OH0", "state": "OH", "issuer": "Columbus City Schools", "product": "ChatGPT", "evidence": "No agreement", "profile": "evidence/OH0.md", "sample_n": 3}
+{"evidence_id": "OH0", "state": "OH", "issuer": "Columbus City Schools", "product": "Sora", "evidence": "No agreement", "profile": "evidence/OH0.md", "sample_n": 3}
+{"evidence_id": "OH0", "state": "OH", "issuer": "Columbus City Schools", "product": "Claude", "evidence": "No agreement", "profile": "evidence/OH0.md", "sample_n": 3}
+{"evidence_id": "OH0", "state": "OH", "issuer": "Columbus City Schools", "product": "Perplexity", "evidence": "No agreement", "profile": "evidence/OH0.md", "sample_n": 3}
+{"evidence_id": "OH0", "state": "OH", "issuer": "Columbus City Schools", "product": "Grok", "evidence": "No agreement", "profile": "evidence/OH0.md", "sample_n": 3}
+{"evidence_id": "OH0", "state": "OH", "issuer": "Columbus City Schools", "product": "Meta", "evidence": "No agreement", "profile": "evidence/OH0.md", "sample_n": 3}
+{"evidence_id": "ORb1", "state": "OR", "issuer": "Portland Public Schools", "product": "Gemini", "evidence": "Staff", "profile": "evidence/ORb1.md", "sample_n": 5}
+{"evidence_id": "ORb1", "state": "OR", "issuer": "Portland Public Schools", "product": "Adobe Express", "evidence": "Staff", "profile": "evidence/ORb1.md", "sample_n": 5}
+{"evidence_id": "ORb1", "state": "OR", "issuer": "Portland Public Schools", "product": "Canva", "evidence": "Staff", "profile": "evidence/ORb1.md", "sample_n": 5}
+{"evidence_id": "ORb1", "state": "OR", "issuer": "Portland Public Schools", "product": "Kami", "evidence": "Staff", "profile": "evidence/ORb1.md", "sample_n": 5}
+{"evidence_id": "ORb1", "state": "OR", "issuer": "Portland Public Schools", "product": "Screencastify", "evidence": "Staff", "profile": "evidence/ORb1.md", "sample_n": 5}
+{"evidence_id": "SC1", "state": "SC", "issuer": "Fort Mill School District", "product": "Claude", "evidence": "Example", "profile": "evidence/SC1.md", "sample_n": 3}
+{"evidence_id": "SC1", "state": "SC", "issuer": "Fort Mill School District", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/SC1.md", "sample_n": 3}
+{"evidence_id": "SC1", "state": "SC", "issuer": "Fort Mill School District", "product": "Gemini", "evidence": "Example", "profile": "evidence/SC1.md", "sample_n": 3}
+{"evidence_id": "SDb1", "state": "SD", "issuer": "Sioux Falls School District", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/SDb1.md", "sample_n": 8}
+{"evidence_id": "X3d0", "state": "TN", "issuer": "Metropolitan Nashville Public Schools", "product": "Canva", "evidence": "Student", "profile": "evidence/X3d0.md", "sample_n": 4}
+{"evidence_id": "X3d0", "state": "TN", "issuer": "Metropolitan Nashville Public Schools", "product": "MagicSchool", "evidence": "Student", "profile": "evidence/X3d0.md", "sample_n": 4}
+{"evidence_id": "X3d0", "state": "TN", "issuer": "Metropolitan Nashville Public Schools", "product": "PowerBuddy", "evidence": "Student", "profile": "evidence/X3d0.md", "sample_n": 4}
+{"evidence_id": "X3d0", "state": "TN", "issuer": "Metropolitan Nashville Public Schools", "product": "Coursemojo", "evidence": "Student", "profile": "evidence/X3d0.md", "sample_n": 4}
+{"evidence_id": "X3d0", "state": "TN", "issuer": "Metropolitan Nashville Public Schools", "product": "Newsela", "evidence": "Student", "profile": "evidence/X3d0.md", "sample_n": 4}
+{"evidence_id": "X3d0", "state": "TN", "issuer": "Metropolitan Nashville Public Schools", "product": "Lumi Story AI", "evidence": "Pilot", "profile": "evidence/X3d0.md", "sample_n": 4}
+{"evidence_id": "X3d0", "state": "TN", "issuer": "Metropolitan Nashville Public Schools", "product": "Copilot", "evidence": "Staff", "profile": "evidence/X3d0.md", "sample_n": 4}
+{"evidence_id": "X3d0", "state": "TN", "issuer": "Metropolitan Nashville Public Schools", "product": "Canva", "evidence": "Staff", "profile": "evidence/X3d0.md", "sample_n": 4}
+{"evidence_id": "X3d0", "state": "TN", "issuer": "Metropolitan Nashville Public Schools", "product": "PowerBuddy", "evidence": "Staff", "profile": "evidence/X3d0.md", "sample_n": 4}
+{"evidence_id": "X3d0", "state": "TN", "issuer": "Metropolitan Nashville Public Schools", "product": "MagicSchool", "evidence": "Staff", "profile": "evidence/X3d0.md", "sample_n": 4}
+{"evidence_id": "UTc3", "state": "UT", "issuer": "Canyons Virtual Academy", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/UTc3.md", "sample_n": 1}
+{"evidence_id": "GGe1", "state": "VA", "issuer": "The Potomac School", "product": "Gemini", "evidence": "Student", "profile": "evidence/GGe1.md", "sample_n": 1}
+{"evidence_id": "VA0", "state": "VA", "issuer": "Virginia Beach City Public Schools", "product": "Gemini", "evidence": "Student", "profile": "evidence/VA0.md", "sample_n": 2}
+{"evidence_id": "VA0", "state": "VA", "issuer": "Virginia Beach City Public Schools", "product": "SchoolAI", "evidence": "Student", "profile": "evidence/VA0.md", "sample_n": 2}
+{"evidence_id": "VA0", "state": "VA", "issuer": "Virginia Beach City Public Schools", "product": "NotebookLM", "evidence": "Student", "profile": "evidence/VA0.md", "sample_n": 2}
+{"evidence_id": "VA0", "state": "VA", "issuer": "Virginia Beach City Public Schools", "product": "Adobe Express", "evidence": "Student", "profile": "evidence/VA0.md", "sample_n": 2}
+{"evidence_id": "VA0", "state": "VA", "issuer": "Virginia Beach City Public Schools", "product": "Gemini", "evidence": "Denied", "profile": "evidence/VA0.md", "sample_n": 2}
+{"evidence_id": "VA0", "state": "VA", "issuer": "Virginia Beach City Public Schools", "product": "ChatGPT", "evidence": "Denied", "profile": "evidence/VA0.md", "sample_n": 2}
+{"evidence_id": "VA0", "state": "VA", "issuer": "Virginia Beach City Public Schools", "product": "ChatGPT for Teachers", "evidence": "Staff", "profile": "evidence/VA0.md", "sample_n": 2}
+{"evidence_id": "WAg0", "state": "WA", "issuer": "Seattle Public Schools", "product": "MagicSchool", "evidence": "Student", "profile": "evidence/WAg0.md", "sample_n": 2}
+{"evidence_id": "WAg0", "state": "WA", "issuer": "Seattle Public Schools", "product": "Copilot", "evidence": "Staff", "profile": "evidence/WAg0.md", "sample_n": 2}
+{"evidence_id": "WAg0", "state": "WA", "issuer": "Seattle Public Schools", "product": "MagicSchool", "evidence": "Staff", "profile": "evidence/WAg0.md", "sample_n": 2}
+{"evidence_id": "WAg0", "state": "WA", "issuer": "Seattle Public Schools", "product": "Canva", "evidence": "Listed", "profile": "evidence/WAg0.md", "sample_n": 2}
+{"evidence_id": "WAg0", "state": "WA", "issuer": "Seattle Public Schools", "product": "Adobe Express", "evidence": "Listed", "profile": "evidence/WAg0.md", "sample_n": 2}
+{"evidence_id": "WAg0", "state": "WA", "issuer": "Seattle Public Schools", "product": "Adobe Firefly", "evidence": "Listed", "profile": "evidence/WAg0.md", "sample_n": 2}
+{"evidence_id": "R7", "state": "AL", "issuer": "Briarwood Christian School", "product": "ChatGPT", "evidence": "Denied", "profile": "evidence/R7.md", "sample_n": 1}
+{"evidence_id": "R9", "state": "AL", "issuer": "Ira F Simmons Middle School (Hoover City)", "product": "MagicSchool", "evidence": "Resource", "profile": "evidence/R9.md", "sample_n": 1}
+{"evidence_id": "R10", "state": "AL", "issuer": "Cullman City", "product": "MagicSchool", "evidence": "Listed", "profile": "evidence/R10.md", "sample_n": 4}
+{"evidence_id": "R14", "state": "AR", "issuer": "Fort Smith School District", "product": "MagicSchool", "evidence": "Agreement", "profile": "evidence/R14.md", "sample_n": 6}
+{"evidence_id": "R17", "state": "AZ", "issuer": "Agua Fria Union High School District (4289)", "product": "ChatGPT", "evidence": "Staff", "profile": "evidence/R17.md", "sample_n": 1}
+{"evidence_id": "R18", "state": "AZ", "issuer": "Gilbert Unified District (4239)", "product": "MagicSchool", "evidence": "Pilot", "profile": "evidence/R18.md", "sample_n": 1}
+{"evidence_id": "R21", "state": "AZ", "issuer": "Sunnyside Unified District (4407)", "product": "Gemini", "evidence": "Student", "profile": "evidence/R21.md", "sample_n": 1}
+{"evidence_id": "R21", "state": "AZ", "issuer": "Sunnyside Unified District (4407)", "product": "NotebookLM", "evidence": "Student", "profile": "evidence/R21.md", "sample_n": 1}
+{"evidence_id": "R31", "state": "CA", "issuer": "Long Beach Unified", "product": "ChatGPT", "evidence": "Resource", "profile": "evidence/R31.md", "sample_n": 2}
+{"evidence_id": "R31", "state": "CA", "issuer": "Long Beach Unified", "product": "Gemini", "evidence": "Resource", "profile": "evidence/R31.md", "sample_n": 2}
+{"evidence_id": "R31", "state": "CA", "issuer": "Long Beach Unified", "product": "NotebookLM", "evidence": "Resource", "profile": "evidence/R31.md", "sample_n": 2}
+{"evidence_id": "R31", "state": "CA", "issuer": "Long Beach Unified", "product": "Khanmigo", "evidence": "Resource", "profile": "evidence/R31.md", "sample_n": 2}
+{"evidence_id": "R31", "state": "CA", "issuer": "Long Beach Unified", "product": "MagicSchool", "evidence": "Resource", "profile": "evidence/R31.md", "sample_n": 2}
+{"evidence_id": "R31", "state": "CA", "issuer": "Long Beach Unified", "product": "Copilot", "evidence": "Resource", "profile": "evidence/R31.md", "sample_n": 2}
+{"evidence_id": "R54", "state": "CO", "issuer": "Adams 12 Five Star Schools", "product": "MagicSchool", "evidence": "Student", "profile": "evidence/R54.md", "sample_n": 1}
+{"evidence_id": "R54", "state": "CO", "issuer": "Adams 12 Five Star Schools", "product": "NotebookLM", "evidence": "Student", "profile": "evidence/R54.md", "sample_n": 1}
+{"evidence_id": "R58", "state": "CO", "issuer": "Eagle County School District No. Re 50", "product": "Gemini", "evidence": "Student", "profile": "evidence/R58.md", "sample_n": 3}
+{"evidence_id": "R58", "state": "CO", "issuer": "Eagle County School District No. Re 50", "product": "Brisk", "evidence": "Student", "profile": "evidence/R58.md", "sample_n": 3}
+{"evidence_id": "R66", "state": "CT", "issuer": "Norwalk School District", "product": "Brisk", "evidence": "Listed", "profile": "evidence/R66.md", "sample_n": 4}
+{"evidence_id": "R66", "state": "CT", "issuer": "Norwalk School District", "product": "MagicSchool", "evidence": "Listed", "profile": "evidence/R66.md", "sample_n": 4}
+{"evidence_id": "R87", "state": "FL", "issuer": "Duval County Schools", "product": "Copilot", "evidence": "Staff", "profile": "evidence/R87.md", "sample_n": 1}
+{"evidence_id": "R87", "state": "FL", "issuer": "Duval County Schools", "product": "MagicSchool", "evidence": "Staff", "profile": "evidence/R87.md", "sample_n": 1}
+{"evidence_id": "R138", "state": "IL", "issuer": "Fremont SD 79", "product": "Google Workspace for Education", "evidence": "Agreement", "profile": "evidence/R138.md", "sample_n": 1}
+{"evidence_id": "R139", "state": "IL", "issuer": "Olympia CUSD 16", "product": "Google Workspace for Education", "evidence": "Agreement", "profile": "evidence/R139.md", "sample_n": 1}
+{"evidence_id": "R162", "state": "KS", "issuer": "Maize", "product": "Gemini", "evidence": "Student", "profile": "evidence/R162.md", "sample_n": 2}
+{"evidence_id": "R162", "state": "KS", "issuer": "Maize", "product": "Canva", "evidence": "Student", "profile": "evidence/R162.md", "sample_n": 2}
+{"evidence_id": "R162", "state": "KS", "issuer": "Maize", "product": "Turnitin", "evidence": "Student", "profile": "evidence/R162.md", "sample_n": 2}
+{"evidence_id": "R162", "state": "KS", "issuer": "Maize", "product": "Gemini", "evidence": "Staff", "profile": "evidence/R162.md", "sample_n": 2}
+{"evidence_id": "R162", "state": "KS", "issuer": "Maize", "product": "Canva", "evidence": "Staff", "profile": "evidence/R162.md", "sample_n": 2}
+{"evidence_id": "R162", "state": "KS", "issuer": "Maize", "product": "Turnitin", "evidence": "Staff", "profile": "evidence/R162.md", "sample_n": 2}
+{"evidence_id": "R181", "state": "MA", "issuer": "Cambridge", "product": "SchoolAI", "evidence": "Student", "profile": "evidence/R181.md", "sample_n": 2}
+{"evidence_id": "R181", "state": "MA", "issuer": "Cambridge", "product": "Canva", "evidence": "Student", "profile": "evidence/R181.md", "sample_n": 2}
+{"evidence_id": "R181", "state": "MA", "issuer": "Cambridge", "product": "MagicSchool", "evidence": "Student", "profile": "evidence/R181.md", "sample_n": 2}
+{"evidence_id": "R181", "state": "MA", "issuer": "Cambridge", "product": "Gemini", "evidence": "Student", "profile": "evidence/R181.md", "sample_n": 2}
+{"evidence_id": "R181", "state": "MA", "issuer": "Cambridge", "product": "ChatGPT", "evidence": "Denied", "profile": "evidence/R181.md", "sample_n": 2}
+{"evidence_id": "R181", "state": "MA", "issuer": "Cambridge", "product": "Copilot", "evidence": "Denied", "profile": "evidence/R181.md", "sample_n": 2}
+{"evidence_id": "R207", "state": "ME", "issuer": "South Portland Public Schools", "product": "Canva", "evidence": "Student", "profile": "evidence/R207.md", "sample_n": 2}
+{"evidence_id": "R207", "state": "ME", "issuer": "South Portland Public Schools", "product": "MagicSchool", "evidence": "Student", "profile": "evidence/R207.md", "sample_n": 2}
+{"evidence_id": "R207", "state": "ME", "issuer": "South Portland Public Schools", "product": "Canva", "evidence": "Staff", "profile": "evidence/R207.md", "sample_n": 2}
+{"evidence_id": "R207", "state": "ME", "issuer": "South Portland Public Schools", "product": "MagicSchool", "evidence": "Staff", "profile": "evidence/R207.md", "sample_n": 2}
+{"evidence_id": "R207", "state": "ME", "issuer": "South Portland Public Schools", "product": "Gemini", "evidence": "Denied", "profile": "evidence/R207.md", "sample_n": 2}
+{"evidence_id": "R216", "state": "MI", "issuer": "Rochester Community School District", "product": "Gemini", "evidence": "Resource", "profile": "evidence/R216.md", "sample_n": 1}
+{"evidence_id": "R230", "state": "MN", "issuer": "Lakeville Area Schools", "product": "Gemini", "evidence": "Student", "profile": "evidence/R230.md", "sample_n": 3}
+{"evidence_id": "R230", "state": "MN", "issuer": "Lakeville Area Schools", "product": "MagicSchool", "evidence": "Staff", "profile": "evidence/R230.md", "sample_n": 3}
+{"evidence_id": "R231", "state": "MN", "issuer": "Saint Paul Public Schools", "product": "Gemini", "evidence": "Student", "profile": "evidence/R231.md", "sample_n": 1}
+{"evidence_id": "R231", "state": "MN", "issuer": "Saint Paul Public Schools", "product": "Gemini", "evidence": "Staff", "profile": "evidence/R231.md", "sample_n": 1}
+{"evidence_id": "R231", "state": "MN", "issuer": "Saint Paul Public Schools", "product": "PowerBuddy", "evidence": "Staff", "profile": "evidence/R231.md", "sample_n": 1}
+{"evidence_id": "R231", "state": "MN", "issuer": "Saint Paul Public Schools", "product": "ChatGPT", "evidence": "Denied", "profile": "evidence/R231.md", "sample_n": 1}
+{"evidence_id": "R231", "state": "MN", "issuer": "Saint Paul Public Schools", "product": "Grok", "evidence": "Denied", "profile": "evidence/R231.md", "sample_n": 1}
+{"evidence_id": "R231", "state": "MN", "issuer": "Saint Paul Public Schools", "product": "Perplexity", "evidence": "Denied", "profile": "evidence/R231.md", "sample_n": 1}
+{"evidence_id": "R247", "state": "MS", "issuer": "Ocean Springs School District", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/R247.md", "sample_n": 4}
+{"evidence_id": "R255", "state": "MT", "issuer": "Belgrade School District", "product": "Gemini", "evidence": "Staff", "profile": "evidence/R255.md", "sample_n": 5}
+{"evidence_id": "R255", "state": "MT", "issuer": "Belgrade School District", "product": "NotebookLM", "evidence": "Staff", "profile": "evidence/R255.md", "sample_n": 5}
+{"evidence_id": "R259", "state": "NC", "issuer": "Cabarrus County Schools", "product": "MagicSchool", "evidence": "Student", "profile": "evidence/R259.md", "sample_n": 1}
+{"evidence_id": "R259", "state": "NC", "issuer": "Cabarrus County Schools", "product": "SchoolAI", "evidence": "Student", "profile": "evidence/R259.md", "sample_n": 1}
+{"evidence_id": "R259", "state": "NC", "issuer": "Cabarrus County Schools", "product": "Gemini", "evidence": "Student", "profile": "evidence/R259.md", "sample_n": 1}
+{"evidence_id": "R259", "state": "NC", "issuer": "Cabarrus County Schools", "product": "Canva", "evidence": "Student", "profile": "evidence/R259.md", "sample_n": 1}
+{"evidence_id": "R259", "state": "NC", "issuer": "Cabarrus County Schools", "product": "Adobe Express", "evidence": "Student", "profile": "evidence/R259.md", "sample_n": 1}
+{"evidence_id": "R262", "state": "NC", "issuer": "Cleveland County Schools", "product": "Canva", "evidence": "Student", "profile": "evidence/R262.md", "sample_n": 2}
+{"evidence_id": "R262", "state": "NC", "issuer": "Cleveland County Schools", "product": "MagicSchool", "evidence": "Student", "profile": "evidence/R262.md", "sample_n": 2}
+{"evidence_id": "R262", "state": "NC", "issuer": "Cleveland County Schools", "product": "SchoolAI", "evidence": "Student", "profile": "evidence/R262.md", "sample_n": 2}
+{"evidence_id": "R262", "state": "NC", "issuer": "Cleveland County Schools", "product": "Canva", "evidence": "Staff", "profile": "evidence/R262.md", "sample_n": 2}
+{"evidence_id": "R262", "state": "NC", "issuer": "Cleveland County Schools", "product": "ChatGPT", "evidence": "Staff", "profile": "evidence/R262.md", "sample_n": 2}
+{"evidence_id": "R262", "state": "NC", "issuer": "Cleveland County Schools", "product": "Gemini", "evidence": "Staff", "profile": "evidence/R262.md", "sample_n": 2}
+{"evidence_id": "R262", "state": "NC", "issuer": "Cleveland County Schools", "product": "MagicSchool", "evidence": "Staff", "profile": "evidence/R262.md", "sample_n": 2}
+{"evidence_id": "R262", "state": "NC", "issuer": "Cleveland County Schools", "product": "SchoolAI", "evidence": "Staff", "profile": "evidence/R262.md", "sample_n": 2}
+{"evidence_id": "R262", "state": "NC", "issuer": "Cleveland County Schools", "product": "ChatGPT", "evidence": "Denied", "profile": "evidence/R262.md", "sample_n": 2}
+{"evidence_id": "R262", "state": "NC", "issuer": "Cleveland County Schools", "product": "Gemini", "evidence": "Denied", "profile": "evidence/R262.md", "sample_n": 2}
+{"evidence_id": "R265", "state": "NC", "issuer": "Winston Salem / Forsyth County Schools", "product": "Gemini", "evidence": "Student", "profile": "evidence/R265.md", "sample_n": 1}
+{"evidence_id": "R265", "state": "NC", "issuer": "Winston Salem / Forsyth County Schools", "product": "MagicSchool", "evidence": "Student", "profile": "evidence/R265.md", "sample_n": 1}
+{"evidence_id": "R265", "state": "NC", "issuer": "Winston Salem / Forsyth County Schools", "product": "Curipod", "evidence": "Student", "profile": "evidence/R265.md", "sample_n": 1}
+{"evidence_id": "R265", "state": "NC", "issuer": "Winston Salem / Forsyth County Schools", "product": "SchoolAI", "evidence": "Student", "profile": "evidence/R265.md", "sample_n": 1}
+{"evidence_id": "R312", "state": "NJ", "issuer": "Newark Public School District", "product": "PowerBuddy", "evidence": "Student", "profile": "evidence/R312.md", "sample_n": 1}
+{"evidence_id": "R312", "state": "NJ", "issuer": "Newark Public School District", "product": "Khanmigo", "evidence": "Student", "profile": "evidence/R312.md", "sample_n": 1}
+{"evidence_id": "R312", "state": "NJ", "issuer": "Newark Public School District", "product": "Amira", "evidence": "Student", "profile": "evidence/R312.md", "sample_n": 1}
+{"evidence_id": "R316", "state": "NM", "issuer": "Los Lunas", "product": "Brisk", "evidence": "Listed", "profile": "evidence/R316.md", "sample_n": 5}
+{"evidence_id": "R316", "state": "NM", "issuer": "Los Lunas", "product": "MagicSchool", "evidence": "Listed", "profile": "evidence/R316.md", "sample_n": 5}
+{"evidence_id": "R316", "state": "NM", "issuer": "Los Lunas", "product": "SchoolAI", "evidence": "Listed", "profile": "evidence/R316.md", "sample_n": 5}
+{"evidence_id": "R316", "state": "NM", "issuer": "Los Lunas", "product": "Gemini", "evidence": "Listed", "profile": "evidence/R316.md", "sample_n": 5}
+{"evidence_id": "R316", "state": "NM", "issuer": "Los Lunas", "product": "Khanmigo", "evidence": "Listed", "profile": "evidence/R316.md", "sample_n": 5}
+{"evidence_id": "R317", "state": "NM", "issuer": "Albuquerque Academy", "product": "TrueMark", "evidence": "Pilot", "profile": "evidence/R317.md", "sample_n": 1}
+{"evidence_id": "R318", "state": "NM", "issuer": "Gadsden", "product": "MagicSchool", "evidence": "Staff", "profile": "evidence/R318.md", "sample_n": 1}
+{"evidence_id": "R319", "state": "NM", "issuer": "Belen", "product": "MagicSchool", "evidence": "Student", "profile": "evidence/R319.md", "sample_n": 2}
+{"evidence_id": "R320", "state": "NV", "issuer": "Bishop Manogue Catholic High School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/R320.md", "sample_n": 1}
+{"evidence_id": "R328", "state": "NY", "issuer": "White Plains City School District", "product": "SchoolAI", "evidence": "Listed", "profile": "evidence/R328.md", "sample_n": 1}
+{"evidence_id": "R334", "state": "OH", "issuer": "Olentangy Local", "product": "Brisk Teaching", "evidence": "Agreement", "profile": "evidence/R334.md", "sample_n": 1}
+{"evidence_id": "R334", "state": "OH", "issuer": "Olentangy Local", "product": "ChatGPT for Teachers", "evidence": "Privacy acceptance", "profile": "evidence/R334.md", "sample_n": 1}
+{"evidence_id": "R346", "state": "OK", "issuer": "Stillwater", "product": "Gemini", "evidence": "Student", "profile": "evidence/R346.md", "sample_n": 6}
+{"evidence_id": "R346", "state": "OK", "issuer": "Stillwater", "product": "NotebookLM", "evidence": "Student", "profile": "evidence/R346.md", "sample_n": 6}
+{"evidence_id": "R363", "state": "PA", "issuer": "Central Bucks SD", "product": "Canva", "evidence": "Student", "profile": "evidence/R363.md", "sample_n": 2}
+{"evidence_id": "R363", "state": "PA", "issuer": "Central Bucks SD", "product": "Copilot", "evidence": "Pilot", "profile": "evidence/R363.md", "sample_n": 2}
+{"evidence_id": "R369", "state": "PA", "issuer": "West Chester Area SD", "product": "ChatGPT", "evidence": "Denied", "profile": "evidence/R369.md", "sample_n": 3}
+{"evidence_id": "R369", "state": "PA", "issuer": "West Chester Area SD", "product": "Claude", "evidence": "Denied", "profile": "evidence/R369.md", "sample_n": 3}
+{"evidence_id": "R385", "state": "SC", "issuer": "Ben Lippen School", "product": "ChatGPT", "evidence": "Resource", "profile": "evidence/R385.md", "sample_n": 1}
+{"evidence_id": "R392", "state": "TN", "issuer": "Hamblen County", "product": "MagicSchool", "evidence": "Student", "profile": "evidence/R392.md", "sample_n": 3}
+{"evidence_id": "R392", "state": "TN", "issuer": "Hamblen County", "product": "Gemini", "evidence": "Student", "profile": "evidence/R392.md", "sample_n": 3}
+{"evidence_id": "R394", "state": "TN", "issuer": "Collierville", "product": "MagicSchool", "evidence": "Student", "profile": "evidence/R394.md", "sample_n": 1}
+{"evidence_id": "R394", "state": "TN", "issuer": "Collierville", "product": "MagicSchool", "evidence": "Staff", "profile": "evidence/R394.md", "sample_n": 1}
+{"evidence_id": "R394", "state": "TN", "issuer": "Collierville", "product": "Canva", "evidence": "Staff", "profile": "evidence/R394.md", "sample_n": 1}
+{"evidence_id": "R394", "state": "TN", "issuer": "Collierville", "product": "Copilot", "evidence": "Staff", "profile": "evidence/R394.md", "sample_n": 1}
+{"evidence_id": "R394", "state": "TN", "issuer": "Collierville", "product": "Canva", "evidence": "Denied", "profile": "evidence/R394.md", "sample_n": 1}
+{"evidence_id": "R394", "state": "TN", "issuer": "Collierville", "product": "Copilot", "evidence": "Denied", "profile": "evidence/R394.md", "sample_n": 1}
+{"evidence_id": "R403", "state": "TX", "issuer": "Houston ISD", "product": "ChatGPT Edu", "evidence": "Staff", "profile": "evidence/R403.md", "sample_n": 1}
+{"evidence_id": "R405", "state": "TX", "issuer": "Cypress-Fairbanks ISD", "product": "ChatGPT Education", "evidence": "Privacy acceptance", "profile": "evidence/R405.md", "sample_n": 1}
+{"evidence_id": "R411", "state": "UT", "issuer": "Park City District", "product": "Google Workspace for Education", "evidence": "Agreement", "profile": "evidence/R411.md", "sample_n": 5}
+{"evidence_id": "R421", "state": "VA", "issuer": "Fairfax County Public Schools", "product": "ChatGPT", "evidence": "Denied", "profile": "evidence/R421.md", "sample_n": 3}
+{"evidence_id": "R421", "state": "VA", "issuer": "Fairfax County Public Schools", "product": "Gemini", "evidence": "Denied", "profile": "evidence/R421.md", "sample_n": 3}
+{"evidence_id": "R428", "state": "VA", "issuer": "Suffolk City Public Schools", "product": "Gemini", "evidence": "Student", "profile": "evidence/R428.md", "sample_n": 2}
+{"evidence_id": "R428", "state": "VA", "issuer": "Suffolk City Public Schools", "product": "NotebookLM", "evidence": "Student", "profile": "evidence/R428.md", "sample_n": 2}
+{"evidence_id": "R456", "state": "WI", "issuer": "Middleton-Cross Plains Area School District", "product": "Gemini", "evidence": "Student", "profile": "evidence/R456.md", "sample_n": 3}
+{"evidence_id": "R473", "state": "NV", "issuer": "Clark County", "product": "MagicSchool", "evidence": "Resource", "profile": "evidence/R473.md", "sample_n": 1}
+{"evidence_id": "R491", "state": "RI", "issuer": "Providence", "product": "Gemini", "evidence": "Student", "profile": "evidence/R491.md", "sample_n": 5}
+{"evidence_id": "R491", "state": "RI", "issuer": "Providence", "product": "Gemini", "evidence": "Staff", "profile": "evidence/R491.md", "sample_n": 5}
+{"evidence_id": "R491", "state": "RI", "issuer": "Providence", "product": "Copilot", "evidence": "Staff", "profile": "evidence/R491.md", "sample_n": 5}
+{"evidence_id": "R480", "state": "WI", "issuer": "GRACE Catholic School System", "product": "ChatGPT", "evidence": "Resource", "profile": "evidence/R480.md", "sample_n": 1}
+{"evidence_id": "DE10X", "state": "DE", "issuer": "Tower Hill School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/DE10X.md", "sample_n": 1}
+{"evidence_id": "IA99X", "state": "IA", "issuer": "Mazzuchelli Catholic Middle School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/IA99X.md", "sample_n": 1}
+{"evidence_id": "NH00X", "state": "NH", "issuer": "Phillips Exeter Academy", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/NH00X.md", "sample_n": 1}
+{"evidence_id": "NY12X", "state": "NY", "issuer": "Riverdale Country School", "product": "Flint", "evidence": "Student", "profile": "evidence/NY12X.md", "sample_n": 1}
+{"evidence_id": "OR10X", "state": "OR", "issuer": "Central Catholic High School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/OR10X.md", "sample_n": 1}
+{"evidence_id": "OR14X", "state": "OR", "issuer": "Catlin Gabel School", "product": "Gemini", "evidence": "Listed", "profile": "evidence/OR14X.md", "sample_n": 1}
+{"evidence_id": "ID10X", "state": "ID", "issuer": "Riverstone International School", "product": "Turnitin", "evidence": "Listed", "profile": "evidence/ID10X.md", "sample_n": 1}
+{"evidence_id": "NE10X", "state": "NE", "issuer": "Lincoln Public Schools", "product": "Gemini", "evidence": "Staff", "profile": "evidence/NE10X.md", "sample_n": 5}
+{"evidence_id": "NE10X", "state": "NE", "issuer": "Lincoln Public Schools", "product": "Gemini", "evidence": "Denied", "profile": "evidence/NE10X.md", "sample_n": 5}
+{"evidence_id": "AK12X", "state": "AK", "issuer": "Highland Academy Charter", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/AK12X.md", "sample_n": 1}
+{"evidence_id": "AK12X", "state": "AK", "issuer": "Highland Academy Charter", "product": "Grammarly", "evidence": "Example", "profile": "evidence/AK12X.md", "sample_n": 1}
+{"evidence_id": "A100", "state": "KY", "issuer": "Oldham County Schools", "product": "MagicSchool Enterprise", "evidence": "Agreement", "profile": "evidence/A100.md", "sample_n": 1}
+{"evidence_id": "A48", "state": "CA", "issuer": "San Bernardino City Unified School District", "product": "OpenAI", "evidence": "Agreement", "profile": "evidence/A48.md", "sample_n": 1}
+{"evidence_id": "A60", "state": "NH", "issuer": "School Administrative Unit 85, Sunapee", "product": "OpenAI", "evidence": "Agreement", "profile": "evidence/A60.md", "sample_n": 1}
+{"evidence_id": "A88", "state": "UT", "issuer": "Davis School District", "product": "OpenAI", "evidence": "Agreement", "profile": "evidence/A88.md", "sample_n": 1}
+{"evidence_id": "A7", "state": "NJ", "issuer": "Livingston Board of Education School District", "product": "MagicSchool", "evidence": "Agreement", "profile": "evidence/A7.md", "sample_n": 1}
+{"evidence_id": "A26", "state": "RI", "issuer": "Narragansett School District", "product": "MagicSchool", "evidence": "Agreement", "profile": "evidence/A26.md", "sample_n": 1}
+{"evidence_id": "A20", "state": "RI", "issuer": "Lincoln Public Schools, Rhode Island", "product": "Khan Academy", "evidence": "Agreement", "profile": "evidence/A20.md", "sample_n": 1}
+{"evidence_id": "A4", "state": "ME", "issuer": "Maine School Administrative District 52", "product": "Brisk Teaching", "evidence": "Agreement", "profile": "evidence/A4.md", "sample_n": 1}
+{"evidence_id": "A2", "state": "VT", "issuer": "Missisquoi Valley School District", "product": "Snorkl", "evidence": "Agreement", "profile": "evidence/A2.md", "sample_n": 1}
+{"evidence_id": "A2", "state": "VT", "issuer": "Missisquoi Valley School District", "product": "ChatGPT for Teachers", "evidence": "Privacy acceptance", "profile": "evidence/A2.md", "sample_n": 1}
+{"evidence_id": "A0", "state": "NJ", "issuer": "Hillsborough Township Public School District", "product": "Diffit", "evidence": "Agreement", "profile": "evidence/A0.md", "sample_n": 1}
+{"evidence_id": "A69", "state": "RI", "issuer": "St. George’s School", "product": "Flint", "evidence": "Agreement", "profile": "evidence/A69.md", "sample_n": 1}
+{"evidence_id": "A98", "state": "MO", "issuer": "Clinton School District, Missouri", "product": "Flint", "evidence": "Agreement", "profile": "evidence/A98.md", "sample_n": 1}
+{"evidence_id": "KY-ky", "state": "KY", "issuer": "Fayette County Public Schools", "product": "NotebookLM", "evidence": "Listed", "profile": "evidence/KY-ky.md", "sample_n": 2}
+{"evidence_id": "VT-vs", "state": "VT", "issuer": "Essex High School", "product": "ChatGPT for Teachers", "evidence": "Privacy acceptance", "profile": "evidence/VT-vs.md", "sample_n": 1}
+{"evidence_id": "E001", "state": "MO", "issuer": "Ladue School District", "product": "Gemini", "evidence": "Student", "profile": "evidence/E001.md", "sample_n": 2}
+{"evidence_id": "E001", "state": "MO", "issuer": "Ladue School District", "product": "NotebookLM", "evidence": "Student", "profile": "evidence/E001.md", "sample_n": 2}
+{"evidence_id": "E001", "state": "MO", "issuer": "Ladue School District", "product": "Canva", "evidence": "Student", "profile": "evidence/E001.md", "sample_n": 2}
+{"evidence_id": "E001", "state": "MO", "issuer": "Ladue School District", "product": "MagicSchool", "evidence": "Student", "profile": "evidence/E001.md", "sample_n": 2}
+{"evidence_id": "E001", "state": "MO", "issuer": "Ladue School District", "product": "Brisk Teaching", "evidence": "Staff", "profile": "evidence/E001.md", "sample_n": 2}
+{"evidence_id": "E001", "state": "MO", "issuer": "Ladue School District", "product": "Turnitin", "evidence": "Staff", "profile": "evidence/E001.md", "sample_n": 2}
+{"evidence_id": "E001", "state": "MO", "issuer": "Ladue School District", "product": "ZeroGPT", "evidence": "Staff", "profile": "evidence/E001.md", "sample_n": 2}
+{"evidence_id": "E001", "state": "MO", "issuer": "Ladue School District", "product": "Gemini", "evidence": "Staff", "profile": "evidence/E001.md", "sample_n": 2}
+{"evidence_id": "E001", "state": "MO", "issuer": "Ladue School District", "product": "Canva", "evidence": "Staff", "profile": "evidence/E001.md", "sample_n": 2}
+{"evidence_id": "E001", "state": "MO", "issuer": "Ladue School District", "product": "Gemini", "evidence": "Financial record", "profile": "evidence/E001.md", "sample_n": 2}
+{"evidence_id": "E002", "state": "OR", "issuer": "Beaverton School District", "product": "SchoolAI", "evidence": "Agreement", "profile": "evidence/E002.md", "sample_n": 2}
+{"evidence_id": "E003", "state": "UT", "issuer": "Canyons School District", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/E003.md", "sample_n": 2}
+{"evidence_id": "E003", "state": "UT", "issuer": "Canyons School District", "product": "OpenAI", "evidence": "Agreement", "profile": "evidence/E003.md", "sample_n": 2}
+{"evidence_id": "E014", "state": "KY", "issuer": "Carroll County High School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/E014.md", "sample_n": 1}
+{"evidence_id": "E018", "state": "MN", "issuer": "Centennial Public School District", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/E018.md", "sample_n": 1}
+{"evidence_id": "E018", "state": "MN", "issuer": "Centennial Public School District", "product": "Claude", "evidence": "Example", "profile": "evidence/E018.md", "sample_n": 1}
+{"evidence_id": "E018", "state": "MN", "issuer": "Centennial Public School District", "product": "Gemini", "evidence": "Example", "profile": "evidence/E018.md", "sample_n": 1}
+{"evidence_id": "E018", "state": "MN", "issuer": "Centennial Public School District", "product": "Copilot", "evidence": "Example", "profile": "evidence/E018.md", "sample_n": 1}
+{"evidence_id": "B1", "state": "MO", "issuer": "Columbia 93 School District", "product": "SchoolAI", "evidence": "Agreement", "profile": "evidence/B1.md", "sample_n": 1}
+{"evidence_id": "B1", "state": "MO", "issuer": "Columbia 93 School District", "product": "MagicSchool", "evidence": "Staff", "profile": "evidence/B1.md", "sample_n": 1}
+{"evidence_id": "B1", "state": "MO", "issuer": "Columbia 93 School District", "product": "ChatGPT", "evidence": "Denied", "profile": "evidence/B1.md", "sample_n": 1}
+{"evidence_id": "B1", "state": "MO", "issuer": "Columbia 93 School District", "product": "Copilot", "evidence": "Denied", "profile": "evidence/B1.md", "sample_n": 1}
+{"evidence_id": "B1", "state": "MO", "issuer": "Columbia 93 School District", "product": "Gemini", "evidence": "Denied", "profile": "evidence/B1.md", "sample_n": 1}
+{"evidence_id": "B1", "state": "MO", "issuer": "Columbia 93 School District", "product": "SchoolAI", "evidence": "Listed", "profile": "evidence/B1.md", "sample_n": 1}
+{"evidence_id": "B3", "state": "MA", "issuer": "Dedham Public Schools", "product": "Playlab", "evidence": "Agreement", "profile": "evidence/B3.md", "sample_n": 1}
+{"evidence_id": "B3", "state": "MA", "issuer": "Dedham Public Schools", "product": "Playlab", "evidence": "Listed", "profile": "evidence/B3.md", "sample_n": 1}
+{"evidence_id": "B3", "state": "MA", "issuer": "Dedham Public Schools", "product": "SchoolAI", "evidence": "Listed", "profile": "evidence/B3.md", "sample_n": 1}
+{"evidence_id": "B3", "state": "MA", "issuer": "Dedham Public Schools", "product": "MagicSchool free", "evidence": "Denied", "profile": "evidence/B3.md", "sample_n": 1}
+{"evidence_id": "B5", "state": "OH", "issuer": "Alliance City School District", "product": "MagicSchool", "evidence": "Agreement", "profile": "evidence/B5.md", "sample_n": 1}
+{"evidence_id": "B5", "state": "OH", "issuer": "Alliance City School District", "product": "MagicSchool", "evidence": "Listed", "profile": "evidence/B5.md", "sample_n": 1}
+{"evidence_id": "B5", "state": "OH", "issuer": "Alliance City School District", "product": "SchoolAI", "evidence": "Listed", "profile": "evidence/B5.md", "sample_n": 1}
+{"evidence_id": "B6", "state": "OH", "issuer": "Delaware Area Career Center", "product": "Flint", "evidence": "Agreement", "profile": "evidence/B6.md", "sample_n": 1}
+{"evidence_id": "B6", "state": "OH", "issuer": "Delaware Area Career Center", "product": "Flint", "evidence": "Listed", "profile": "evidence/B6.md", "sample_n": 1}
+{"evidence_id": "B6", "state": "OH", "issuer": "Delaware Area Career Center", "product": "MagicSchool", "evidence": "Listed", "profile": "evidence/B6.md", "sample_n": 1}
+{"evidence_id": "B8", "state": "OH", "issuer": "Findlay City Schools", "product": "SchoolAI", "evidence": "Agreement", "profile": "evidence/B8.md", "sample_n": 1}
+{"evidence_id": "B8", "state": "OH", "issuer": "Findlay City Schools", "product": "ChatGPT", "evidence": "Denied", "profile": "evidence/B8.md", "sample_n": 1}
+{"evidence_id": "B8", "state": "OH", "issuer": "Findlay City Schools", "product": "OpenAI", "evidence": "Denied", "profile": "evidence/B8.md", "sample_n": 1}
+{"evidence_id": "B8", "state": "OH", "issuer": "Findlay City Schools", "product": "Magic Student", "evidence": "Listed", "profile": "evidence/B8.md", "sample_n": 1}
+{"evidence_id": "B8", "state": "OH", "issuer": "Findlay City Schools", "product": "MagicSchool", "evidence": "Listed", "profile": "evidence/B8.md", "sample_n": 1}
+{"evidence_id": "B8", "state": "OH", "issuer": "Findlay City Schools", "product": "Brisk Teaching", "evidence": "Listed", "profile": "evidence/B8.md", "sample_n": 1}
+{"evidence_id": "B8", "state": "OH", "issuer": "Findlay City Schools", "product": "SchoolAI", "evidence": "Listed", "profile": "evidence/B8.md", "sample_n": 1}
+{"evidence_id": "B18", "state": "ME", "issuer": "Maine School Administrative District 51", "product": "SchoolAI", "evidence": "Agreement", "profile": "evidence/B18.md", "sample_n": 2}
+{"evidence_id": "B18", "state": "ME", "issuer": "Maine School Administrative District 51", "product": "SchoolAI", "evidence": "Listed", "profile": "evidence/B18.md", "sample_n": 2}
+{"evidence_id": "B18", "state": "ME", "issuer": "Maine School Administrative District 51", "product": "Magic Student", "evidence": "Listed", "profile": "evidence/B18.md", "sample_n": 2}
+{"evidence_id": "B21", "state": "NY", "issuer": "Maine-Endwell Central School District", "product": "MagicSchool", "evidence": "Agreement", "profile": "evidence/B21.md", "sample_n": 1}
+{"evidence_id": "B21", "state": "NY", "issuer": "Maine-Endwell Central School District", "product": "MagicSchool", "evidence": "Listed", "profile": "evidence/B21.md", "sample_n": 1}
+{"evidence_id": "B34", "state": "OH", "issuer": "Port Clinton City School District", "product": "SchoolAI", "evidence": "Agreement", "profile": "evidence/B34.md", "sample_n": 1}
+{"evidence_id": "B34", "state": "OH", "issuer": "Port Clinton City School District", "product": "MagicSchool", "evidence": "Agreement", "profile": "evidence/B34.md", "sample_n": 1}
+{"evidence_id": "B34", "state": "OH", "issuer": "Port Clinton City School District", "product": "MagicSchool", "evidence": "Listed", "profile": "evidence/B34.md", "sample_n": 1}
+{"evidence_id": "B34", "state": "OH", "issuer": "Port Clinton City School District", "product": "SchoolAI", "evidence": "Listed", "profile": "evidence/B34.md", "sample_n": 1}
+{"evidence_id": "B34", "state": "OH", "issuer": "Port Clinton City School District", "product": "Ideogram", "evidence": "Denied", "profile": "evidence/B34.md", "sample_n": 1}
+{"evidence_id": "B39", "state": "MA", "issuer": "Lowell Public Schools", "product": "Brisk Teaching", "evidence": "Agreement", "profile": "evidence/B39.md", "sample_n": 1}
+{"evidence_id": "B39", "state": "MA", "issuer": "Lowell Public Schools", "product": "ChatGPT for Teachers", "evidence": "Staff", "profile": "evidence/B39.md", "sample_n": 1}
+{"evidence_id": "B39", "state": "MA", "issuer": "Lowell Public Schools", "product": "ChatGPT", "evidence": "Denied", "profile": "evidence/B39.md", "sample_n": 1}
+{"evidence_id": "B39", "state": "MA", "issuer": "Lowell Public Schools", "product": "ChatGPT for Teachers", "evidence": "Privacy acceptance", "profile": "evidence/B39.md", "sample_n": 1}
+{"evidence_id": "B40", "state": "MO", "issuer": "Kearney R-I School District", "product": "Khan Academy", "evidence": "Agreement", "profile": "evidence/B40.md", "sample_n": 1}
+{"evidence_id": "B40", "state": "MO", "issuer": "Kearney R-I School District", "product": "Khanmigo", "evidence": "Listed", "profile": "evidence/B40.md", "sample_n": 1}
+{"evidence_id": "B40", "state": "MO", "issuer": "Kearney R-I School District", "product": "MagicSchool", "evidence": "Listed", "profile": "evidence/B40.md", "sample_n": 1}
+{"evidence_id": "B51", "state": "FL", "issuer": "Suwannee County School District", "product": "Khan Academy", "evidence": "Agreement", "profile": "evidence/B51.md", "sample_n": 1}
+{"evidence_id": "B51", "state": "FL", "issuer": "Suwannee County School District", "product": "ChatGPT", "evidence": "Mentioned", "profile": "evidence/B51.md", "sample_n": 1}
+{"evidence_id": "B55", "state": "TX", "issuer": "Northside Independent School District, San Antonio", "product": "MagicSchool", "evidence": "Agreement", "profile": "evidence/B55.md", "sample_n": 1}
+{"evidence_id": "B55", "state": "TX", "issuer": "Northside Independent School District, San Antonio", "product": "MagicSchool", "evidence": "Listed", "profile": "evidence/B55.md", "sample_n": 1}
+{"evidence_id": "B73", "state": "TN", "issuer": "Hawkins County Schools", "product": "MagicSchool", "evidence": "Agreement", "profile": "evidence/B73.md", "sample_n": 2}
+{"evidence_id": "B73", "state": "TN", "issuer": "Hawkins County Schools", "product": "MagicSchool", "evidence": "Listed", "profile": "evidence/B73.md", "sample_n": 2}
+{"evidence_id": "B82", "state": "IL", "issuer": "Rockford Public Schools District 205", "product": "MagicSchool", "evidence": "Quote", "profile": "evidence/B82.md", "sample_n": 1}
+{"evidence_id": "B82", "state": "IL", "issuer": "Rockford Public Schools District 205", "product": "MagicSchool", "evidence": "Agreement", "profile": "evidence/B82.md", "sample_n": 1}
+{"evidence_id": "B82", "state": "IL", "issuer": "Rockford Public Schools District 205", "product": "Gemini", "evidence": "Student", "profile": "evidence/B82.md", "sample_n": 1}
+{"evidence_id": "B82", "state": "IL", "issuer": "Rockford Public Schools District 205", "product": "Magic Student", "evidence": "Student", "profile": "evidence/B82.md", "sample_n": 1}
+{"evidence_id": "B82", "state": "IL", "issuer": "Rockford Public Schools District 205", "product": "MagicSchool", "evidence": "Staff", "profile": "evidence/B82.md", "sample_n": 1}
+{"evidence_id": "B82", "state": "IL", "issuer": "Rockford Public Schools District 205", "product": "Gemini", "evidence": "Staff", "profile": "evidence/B82.md", "sample_n": 1}
+{"evidence_id": "BF1", "state": "AR", "issuer": "Dover School District", "product": "Curipod", "evidence": "Agreement", "profile": "evidence/BF1.md", "sample_n": 1}
+{"evidence_id": "BF1", "state": "AR", "issuer": "Dover School District", "product": "Claude for K-12 Teachers", "evidence": "Staff", "profile": "evidence/BF1.md", "sample_n": 1}
+{"evidence_id": "BF1", "state": "AR", "issuer": "Dover School District", "product": "MagicSchool", "evidence": "Listed", "profile": "evidence/BF1.md", "sample_n": 1}
+{"evidence_id": "BF3", "state": "OR", "issuer": "Hillsboro School District", "product": "MagicSchool", "evidence": "Agreement", "profile": "evidence/BF3.md", "sample_n": 1}
+{"evidence_id": "BF3", "state": "OR", "issuer": "Hillsboro School District", "product": "MagicSchool", "evidence": "Listed", "profile": "evidence/BF3.md", "sample_n": 1}
+{"evidence_id": "Bb41", "state": "IL", "issuer": "Park Ridge–Niles School District 64", "product": "Gemini", "evidence": "Financial record", "profile": "evidence/Bb41.md", "sample_n": 1}
+{"evidence_id": "C01", "state": "CA", "issuer": "San Francisco Unified School District", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/C01.md", "sample_n": 1}
+{"evidence_id": "C01", "state": "CA", "issuer": "San Francisco Unified School District", "product": "ChatGPT Edu", "evidence": "Signed order", "profile": "evidence/C01.md", "sample_n": 1}
+{"evidence_id": "C03", "state": "IL", "issuer": "Grayslake Community Consolidated School District 46", "product": "Google Workspace for Education", "evidence": "Agreement", "profile": "evidence/C03.md", "sample_n": 2}
+{"evidence_id": "C03", "state": "IL", "issuer": "Grayslake Community Consolidated School District 46", "product": "MagicSchool", "evidence": "Listed", "profile": "evidence/C03.md", "sample_n": 2}
+{"evidence_id": "C03", "state": "IL", "issuer": "Grayslake Community Consolidated School District 46", "product": "Curipod", "evidence": "Listed", "profile": "evidence/C03.md", "sample_n": 2}
+{"evidence_id": "C03", "state": "IL", "issuer": "Grayslake Community Consolidated School District 46", "product": "Diffit", "evidence": "Listed", "profile": "evidence/C03.md", "sample_n": 2}
+{"evidence_id": "C05", "state": "IL", "issuer": "Township High School District 113", "product": "Google Workspace for Education", "evidence": "Agreement", "profile": "evidence/C05.md", "sample_n": 1}
+{"evidence_id": "C05", "state": "IL", "issuer": "Township High School District 113", "product": "MagicSchool", "evidence": "Listed", "profile": "evidence/C05.md", "sample_n": 1}
+{"evidence_id": "C05", "state": "IL", "issuer": "Township High School District 113", "product": "SchoolAI", "evidence": "Listed", "profile": "evidence/C05.md", "sample_n": 1}
+{"evidence_id": "C06", "state": "IL", "issuer": "Warren Township High School District 121", "product": "Google Workspace for Education", "evidence": "Agreement", "profile": "evidence/C06.md", "sample_n": 1}
+{"evidence_id": "C06", "state": "IL", "issuer": "Warren Township High School District 121", "product": "ChatGPT", "evidence": "Listed", "profile": "evidence/C06.md", "sample_n": 1}
+{"evidence_id": "C07", "state": "UT", "issuer": "George Washington Academy", "product": "Google Workspace for Education", "evidence": "Agreement", "profile": "evidence/C07.md", "sample_n": 1}
+{"evidence_id": "C07", "state": "UT", "issuer": "George Washington Academy", "product": "MagicSchool", "evidence": "Listed", "profile": "evidence/C07.md", "sample_n": 1}
+{"evidence_id": "C09", "state": "UT", "issuer": "Quest Academy", "product": "Google Workspace for Education", "evidence": "Agreement", "profile": "evidence/C09.md", "sample_n": 1}
+{"evidence_id": "C09", "state": "UT", "issuer": "Quest Academy", "product": "ChatGPT for Teachers", "evidence": "Staff", "profile": "evidence/C09.md", "sample_n": 1}
+{"evidence_id": "C09", "state": "UT", "issuer": "Quest Academy", "product": "MagicSchool", "evidence": "Student", "profile": "evidence/C09.md", "sample_n": 1}
+{"evidence_id": "C09", "state": "UT", "issuer": "Quest Academy", "product": "ChatGPT for Teachers", "evidence": "Privacy acceptance", "profile": "evidence/C09.md", "sample_n": 1}
+{"evidence_id": "C10", "state": "WA", "issuer": "Woodland School District", "product": "Gemini", "evidence": "Financial record", "profile": "evidence/C10.md", "sample_n": 1}
+{"evidence_id": "C11", "state": "IL", "issuer": "Glenbrook High School District 225", "product": "ChatGPT Plus", "evidence": "Financial record", "profile": "evidence/C11.md", "sample_n": 1}
+{"evidence_id": "C12", "state": "TX", "issuer": "Spring Independent School District", "product": "ChatGPT for Teachers", "evidence": "Staff", "profile": "evidence/C12.md", "sample_n": 1}
+{"evidence_id": "C12", "state": "TX", "issuer": "Spring Independent School District", "product": "ChatGPT for Teachers", "evidence": "Privacy acceptance", "profile": "evidence/C12.md", "sample_n": 1}
+{"evidence_id": "C13", "state": "MA", "issuer": "Amherst-Pelham Regional Public Schools", "product": "ChatGPT for Teachers", "evidence": "Staff", "profile": "evidence/C13.md", "sample_n": 1}
+{"evidence_id": "C13", "state": "MA", "issuer": "Amherst-Pelham Regional Public Schools", "product": "ChatGPT for Teachers", "evidence": "Privacy acceptance", "profile": "evidence/C13.md", "sample_n": 1}
+{"evidence_id": "C14", "state": "MA", "issuer": "Bristol County Agricultural School District", "product": "ChatGPT for Teachers", "evidence": "Staff", "profile": "evidence/C14.md", "sample_n": 1}
+{"evidence_id": "C14", "state": "MA", "issuer": "Bristol County Agricultural School District", "product": "ChatGPT for Teachers", "evidence": "Privacy acceptance", "profile": "evidence/C14.md", "sample_n": 1}
+{"evidence_id": "C15", "state": "OH", "issuer": "Danbury Local School District", "product": "ChatGPT for Teachers", "evidence": "Staff", "profile": "evidence/C15.md", "sample_n": 1}
+{"evidence_id": "C15", "state": "OH", "issuer": "Danbury Local School District", "product": "ChatGPT for Teachers", "evidence": "Privacy acceptance", "profile": "evidence/C15.md", "sample_n": 1}
+{"evidence_id": "C16", "state": "OH", "issuer": "Dover City School District, Ohio", "product": "ChatGPT for Teachers", "evidence": "Staff", "profile": "evidence/C16.md", "sample_n": 1}
+{"evidence_id": "C16", "state": "OH", "issuer": "Dover City School District, Ohio", "product": "ChatGPT for Teachers", "evidence": "Privacy acceptance", "profile": "evidence/C16.md", "sample_n": 1}
+{"evidence_id": "C17", "state": "OH", "issuer": "Indian Hill Exempted Village Schools", "product": "ChatGPT for Teachers", "evidence": "Staff", "profile": "evidence/C17.md", "sample_n": 1}
+{"evidence_id": "C17", "state": "OH", "issuer": "Indian Hill Exempted Village Schools", "product": "ChatGPT for Teachers", "evidence": "Privacy acceptance", "profile": "evidence/C17.md", "sample_n": 1}
+{"evidence_id": "C18", "state": "OH", "issuer": "Marion City School District", "product": "ChatGPT for Teachers", "evidence": "Staff", "profile": "evidence/C18.md", "sample_n": 1}
+{"evidence_id": "C18", "state": "OH", "issuer": "Marion City School District", "product": "ChatGPT for Teachers", "evidence": "Privacy acceptance", "profile": "evidence/C18.md", "sample_n": 1}
+{"evidence_id": "C19", "state": "OH", "issuer": "Mentor Exempted Village School District", "product": "ChatGPT for Teachers", "evidence": "Staff", "profile": "evidence/C19.md", "sample_n": 1}
+{"evidence_id": "C19", "state": "OH", "issuer": "Mentor Exempted Village School District", "product": "ChatGPT for Teachers", "evidence": "Privacy acceptance", "profile": "evidence/C19.md", "sample_n": 1}
+{"evidence_id": "C20", "state": "OH", "issuer": "Waynesfield-Goshen Local School District", "product": "ChatGPT for Teachers", "evidence": "Staff", "profile": "evidence/C20.md", "sample_n": 1}
+{"evidence_id": "C20", "state": "OH", "issuer": "Waynesfield-Goshen Local School District", "product": "ChatGPT for Teachers", "evidence": "Privacy acceptance", "profile": "evidence/C20.md", "sample_n": 1}
+{"evidence_id": "C23", "state": "IL", "issuer": "La Grange School District 105 South", "product": "ChatGPT for Teachers", "evidence": "Staff", "profile": "evidence/C23.md", "sample_n": 1}
+{"evidence_id": "C23", "state": "IL", "issuer": "La Grange School District 105 South", "product": "ChatGPT for Teachers", "evidence": "Privacy acceptance", "profile": "evidence/C23.md", "sample_n": 1}
+{"evidence_id": "C25", "state": "MA", "issuer": "Uxbridge Public Schools", "product": "ChatGPT for Teachers", "evidence": "Staff", "profile": "evidence/C25.md", "sample_n": 1}
+{"evidence_id": "C25", "state": "MA", "issuer": "Uxbridge Public Schools", "product": "ChatGPT for Teachers", "evidence": "Privacy acceptance", "profile": "evidence/C25.md", "sample_n": 1}
+{"evidence_id": "CL1", "state": "AR", "issuer": "Mountainburg Public Schools", "product": "Claude for K-12 Teachers", "evidence": "Staff", "profile": "evidence/CL1.md", "sample_n": 1}
+{"evidence_id": "CL1", "state": "AR", "issuer": "Mountainburg Public Schools", "product": "ChatGPT for Teachers", "evidence": "Staff", "profile": "evidence/CL1.md", "sample_n": 1}
+{"evidence_id": "CL1", "state": "AR", "issuer": "Mountainburg Public Schools", "product": "Gemini", "evidence": "Staff", "profile": "evidence/CL1.md", "sample_n": 1}
+{"evidence_id": "CL2", "state": "AR", "issuer": "Harrison School District", "product": "Claude for K-12 Teachers", "evidence": "Staff", "profile": "evidence/CL2.md", "sample_n": 1}
+{"evidence_id": "CL3", "state": "NY", "issuer": "Williamson Central School District", "product": "Claude", "evidence": "Staff", "profile": "evidence/CL3.md", "sample_n": 1}
+{"evidence_id": "CL3", "state": "NY", "issuer": "Williamson Central School District", "product": "ChatGPT", "evidence": "Staff", "profile": "evidence/CL3.md", "sample_n": 1}
+{"evidence_id": "CL3", "state": "NY", "issuer": "Williamson Central School District", "product": "Claude", "evidence": "No agreement", "profile": "evidence/CL3.md", "sample_n": 1}
+{"evidence_id": "CL3", "state": "NY", "issuer": "Williamson Central School District", "product": "ChatGPT", "evidence": "No agreement", "profile": "evidence/CL3.md", "sample_n": 1}
+{"evidence_id": "CL4", "state": "OH", "issuer": "Ohio Hi-Point Career Center", "product": "Claude", "evidence": "Denied", "profile": "evidence/CL4.md", "sample_n": 1}
+{"evidence_id": "CL4", "state": "OH", "issuer": "Ohio Hi-Point Career Center", "product": "ChatGPT", "evidence": "Denied", "profile": "evidence/CL4.md", "sample_n": 1}
+{"evidence_id": "CL4", "state": "OH", "issuer": "Ohio Hi-Point Career Center", "product": "MagicSchool", "evidence": "Listed", "profile": "evidence/CL4.md", "sample_n": 1}
+{"evidence_id": "CL4", "state": "OH", "issuer": "Ohio Hi-Point Career Center", "product": "SchoolAI", "evidence": "Listed", "profile": "evidence/CL4.md", "sample_n": 1}
+{"evidence_id": "CL5", "state": "OH", "issuer": "Warren County Career Center", "product": "Claude", "evidence": "Denied", "profile": "evidence/CL5.md", "sample_n": 1}
+{"evidence_id": "CL5", "state": "OH", "issuer": "Warren County Career Center", "product": "Claude", "evidence": "No agreement", "profile": "evidence/CL5.md", "sample_n": 1}
+{"evidence_id": "CL6", "state": "OR", "issuer": "Tigard-Tualatin School District", "product": "Claude", "evidence": "Denied", "profile": "evidence/CL6.md", "sample_n": 1}
+{"evidence_id": "CL6", "state": "OR", "issuer": "Tigard-Tualatin School District", "product": "ChatGPT", "evidence": "Denied", "profile": "evidence/CL6.md", "sample_n": 1}
+{"evidence_id": "CL6", "state": "OR", "issuer": "Tigard-Tualatin School District", "product": "Claude", "evidence": "Staff", "profile": "evidence/CL6.md", "sample_n": 1}
+{"evidence_id": "CL6", "state": "OR", "issuer": "Tigard-Tualatin School District", "product": "ChatGPT", "evidence": "Staff", "profile": "evidence/CL6.md", "sample_n": 1}
+{"evidence_id": "CL7", "state": "OH", "issuer": "Berkshire Local School District", "product": "Claude", "evidence": "Denied", "profile": "evidence/CL7.md", "sample_n": 1}
+{"evidence_id": "CL7", "state": "OH", "issuer": "Berkshire Local School District", "product": "ChatGPT", "evidence": "Denied", "profile": "evidence/CL7.md", "sample_n": 1}
+{"evidence_id": "CL7", "state": "OH", "issuer": "Berkshire Local School District", "product": "ChatGPT", "evidence": "Staff", "profile": "evidence/CL7.md", "sample_n": 1}
+{"evidence_id": "CL8", "state": "VT", "issuer": "Champlain Valley School District", "product": "Claude", "evidence": "Denied", "profile": "evidence/CL8.md", "sample_n": 3}
+{"evidence_id": "CL8", "state": "VT", "issuer": "Champlain Valley School District", "product": "ChatGPT", "evidence": "Denied", "profile": "evidence/CL8.md", "sample_n": 3}
+{"evidence_id": "CL9", "state": "CA", "issuer": "East Side Union High School District", "product": "Claude Team", "evidence": "Reported expense", "profile": "evidence/CL9.md", "sample_n": 1}
+{"evidence_id": "D07", "state": "TX", "issuer": "Frisco Independent School District", "product": "ChatGPT Education", "evidence": "Privacy acceptance", "profile": "evidence/D07.md", "sample_n": 1}
+{"evidence_id": "D07", "state": "TX", "issuer": "Frisco Independent School District", "product": "Brisk Teaching", "evidence": "Listed", "profile": "evidence/D07.md", "sample_n": 1}
+{"evidence_id": "D07", "state": "TX", "issuer": "Frisco Independent School District", "product": "SchoolAI", "evidence": "Listed", "profile": "evidence/D07.md", "sample_n": 1}
+{"evidence_id": "D07", "state": "TX", "issuer": "Frisco Independent School District", "product": "ChatGPT Education", "evidence": "Listed", "profile": "evidence/D07.md", "sample_n": 1}
+{"evidence_id": "D12", "state": "OH", "issuer": "Jackson Local School District", "product": "ChatGPT for Teachers", "evidence": "Privacy acceptance", "profile": "evidence/D12.md", "sample_n": 1}
+{"evidence_id": "D12", "state": "OH", "issuer": "Jackson Local School District", "product": "Brisk Teaching", "evidence": "Listed", "profile": "evidence/D12.md", "sample_n": 1}
+{"evidence_id": "D12", "state": "OH", "issuer": "Jackson Local School District", "product": "SchoolAI", "evidence": "Listed", "profile": "evidence/D12.md", "sample_n": 1}
+{"evidence_id": "D12", "state": "OH", "issuer": "Jackson Local School District", "product": "ChatGPT for Teachers", "evidence": "Staff", "profile": "evidence/D12.md", "sample_n": 1}
+{"evidence_id": "D12", "state": "OH", "issuer": "Jackson Local School District", "product": "ChatGPT for Teachers student accounts", "evidence": "Denied", "profile": "evidence/D12.md", "sample_n": 1}
+{"evidence_id": "D13", "state": "OH", "issuer": "Medina City School District", "product": "ChatGPT for Teachers", "evidence": "Privacy acceptance", "profile": "evidence/D13.md", "sample_n": 1}
+{"evidence_id": "D13", "state": "OH", "issuer": "Medina City School District", "product": "MagicSchool", "evidence": "Listed", "profile": "evidence/D13.md", "sample_n": 1}
+{"evidence_id": "D13", "state": "OH", "issuer": "Medina City School District", "product": "ChatGPT for Teachers", "evidence": "Staff", "profile": "evidence/D13.md", "sample_n": 1}
+{"evidence_id": "D13", "state": "OH", "issuer": "Medina City School District", "product": "ChatGPT for Teachers student accounts", "evidence": "Denied", "profile": "evidence/D13.md", "sample_n": 1}
+{"evidence_id": "D40", "state": "UT", "issuer": "Millard School District", "product": "Google Workspace for Education", "evidence": "Agreement", "profile": "evidence/D40.md", "sample_n": 1}
+{"evidence_id": "D40", "state": "UT", "issuer": "Millard School District", "product": "Google Gemini", "evidence": "Listed", "profile": "evidence/D40.md", "sample_n": 1}
+{"evidence_id": "D43", "state": "UT", "issuer": "Renaissance Academy", "product": "Google Workspace for Education", "evidence": "Agreement", "profile": "evidence/D43.md", "sample_n": 1}
+{"evidence_id": "D43", "state": "UT", "issuer": "Renaissance Academy", "product": "SchoolAI", "evidence": "Listed", "profile": "evidence/D43.md", "sample_n": 1}
+{"evidence_id": "D51", "state": "IL", "issuer": "Liberty Community Unit School District 2", "product": "Google Workspace for Education", "evidence": "Agreement", "profile": "evidence/D51.md", "sample_n": 1}
+{"evidence_id": "D52", "state": "IL", "issuer": "Sandwich Community Unit School District 430", "product": "Google Workspace for Education", "evidence": "Agreement", "profile": "evidence/D52.md", "sample_n": 1}
+{"evidence_id": "D54", "state": "IL", "issuer": "Neoga CUSD 3", "product": "Google Workspace for Education", "evidence": "Agreement", "profile": "evidence/D54.md", "sample_n": 1}
+{"evidence_id": "D54", "state": "IL", "issuer": "Neoga CUSD 3", "product": "Gemini Education Add-on", "evidence": "Listed", "profile": "evidence/D54.md", "sample_n": 1}
+{"evidence_id": "D54", "state": "IL", "issuer": "Neoga CUSD 3", "product": "MagicSchool", "evidence": "Listed", "profile": "evidence/D54.md", "sample_n": 1}
+{"evidence_id": "D55", "state": "IL", "issuer": "Marion Community Unit School District 2", "product": "Google Workspace for Education", "evidence": "Agreement", "profile": "evidence/D55.md", "sample_n": 1}
+{"evidence_id": "D55", "state": "IL", "issuer": "Marion Community Unit School District 2", "product": "Brisk Teaching", "evidence": "Listed", "profile": "evidence/D55.md", "sample_n": 1}
+{"evidence_id": "D55", "state": "IL", "issuer": "Marion Community Unit School District 2", "product": "MagicSchool", "evidence": "Listed", "profile": "evidence/D55.md", "sample_n": 1}
+{"evidence_id": "D56", "state": "IL", "issuer": "Adlai E. Stevenson High School District 125", "product": "Google Workspace for Education", "evidence": "Agreement", "profile": "evidence/D56.md", "sample_n": 1}
+{"evidence_id": "D56", "state": "IL", "issuer": "Adlai E. Stevenson High School District 125", "product": "Brisk Teaching", "evidence": "Listed", "profile": "evidence/D56.md", "sample_n": 1}
+{"evidence_id": "D56", "state": "IL", "issuer": "Adlai E. Stevenson High School District 125", "product": "MagicSchool", "evidence": "Listed", "profile": "evidence/D56.md", "sample_n": 1}
+{"evidence_id": "D56", "state": "IL", "issuer": "Adlai E. Stevenson High School District 125", "product": "SchoolAI", "evidence": "Listed", "profile": "evidence/D56.md", "sample_n": 1}
+{"evidence_id": "D57", "state": "IL", "issuer": "Pleasant Plains Community Unit School District 8", "product": "Google Workspace for Education", "evidence": "Agreement", "profile": "evidence/D57.md", "sample_n": 1}
+{"evidence_id": "D57", "state": "IL", "issuer": "Pleasant Plains Community Unit School District 8", "product": "Brisk Teaching", "evidence": "Listed", "profile": "evidence/D57.md", "sample_n": 1}
+{"evidence_id": "D57", "state": "IL", "issuer": "Pleasant Plains Community Unit School District 8", "product": "SchoolAI", "evidence": "Listed", "profile": "evidence/D57.md", "sample_n": 1}
+{"evidence_id": "D58", "state": "UT", "issuer": "Freedom Preparatory Academy", "product": "Google Workspace for Education", "evidence": "Agreement", "profile": "evidence/D58.md", "sample_n": 1}
+{"evidence_id": "D58", "state": "UT", "issuer": "Freedom Preparatory Academy", "product": "ChatGPT", "evidence": "Staff", "profile": "evidence/D58.md", "sample_n": 1}
+{"evidence_id": "D58", "state": "UT", "issuer": "Freedom Preparatory Academy", "product": "ChatGPT", "evidence": "Denied", "profile": "evidence/D58.md", "sample_n": 1}
+{"evidence_id": "D59", "state": "UT", "issuer": "Itineris Early College High School", "product": "Google Workspace for Education", "evidence": "Agreement", "profile": "evidence/D59.md", "sample_n": 1}
+{"evidence_id": "PV02", "state": "LA", "issuer": "Cedarwood School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/PV02.md", "sample_n": 1}
+{"evidence_id": "PV02", "state": "LA", "issuer": "Cedarwood School", "product": "Claude", "evidence": "Example", "profile": "evidence/PV02.md", "sample_n": 1}
+{"evidence_id": "PV04", "state": "HI", "issuer": "Assets School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/PV04.md", "sample_n": 1}
+{"evidence_id": "PV04", "state": "HI", "issuer": "Assets School", "product": "Claude", "evidence": "Example", "profile": "evidence/PV04.md", "sample_n": 1}
+{"evidence_id": "PV04", "state": "HI", "issuer": "Assets School", "product": "Copilot", "evidence": "Example", "profile": "evidence/PV04.md", "sample_n": 1}
+{"evidence_id": "PV04", "state": "HI", "issuer": "Assets School", "product": "Gemini", "evidence": "Example", "profile": "evidence/PV04.md", "sample_n": 1}
+{"evidence_id": "N39", "state": "AZ", "issuer": "Arizona Virtual Academy", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/N39.md", "sample_n": 1}
+{"evidence_id": "N39", "state": "AZ", "issuer": "Arizona Virtual Academy", "product": "Google Bard", "evidence": "Example", "profile": "evidence/N39.md", "sample_n": 1}
+{"evidence_id": "N39", "state": "AZ", "issuer": "Arizona Virtual Academy", "product": "GrammarlyGO", "evidence": "Example", "profile": "evidence/N39.md", "sample_n": 1}
+{"evidence_id": "N60", "state": "CO", "issuer": "Fountain-Fort Carson High School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/N60.md", "sample_n": 1}
+{"evidence_id": "N84", "state": "DE", "issuer": "Milford School District, Delaware", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/N84.md", "sample_n": 2}
+{"evidence_id": "N84", "state": "DE", "issuer": "Milford School District, Delaware", "product": "Google Gemini", "evidence": "Example", "profile": "evidence/N84.md", "sample_n": 2}
+{"evidence_id": "N84", "state": "DE", "issuer": "Milford School District, Delaware", "product": "Harvey.AI", "evidence": "Example", "profile": "evidence/N84.md", "sample_n": 2}
+{"evidence_id": "N113", "state": "TN", "issuer": "Houston County School District, Tennessee", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/N113.md", "sample_n": 1}
+{"evidence_id": "N191", "state": "KY", "issuer": "Elizabethtown High School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/N191.md", "sample_n": 1}
+{"evidence_id": "N191", "state": "KY", "issuer": "Elizabethtown High School", "product": "Grammarly", "evidence": "Example", "profile": "evidence/N191.md", "sample_n": 1}
+{"evidence_id": "N389", "state": "NV", "issuer": "Nye County School District", "product": "MagicSchool", "evidence": "Pilot", "profile": "evidence/N389.md", "sample_n": 2}
+{"evidence_id": "N389", "state": "NV", "issuer": "Nye County School District", "product": "MagicStudent", "evidence": "Pilot", "profile": "evidence/N389.md", "sample_n": 2}
+{"evidence_id": "N438", "state": "PA", "issuer": "Canaan Christian Academy", "product": "Grok", "evidence": "Example", "profile": "evidence/N438.md", "sample_n": 1}
+{"evidence_id": "N438", "state": "PA", "issuer": "Canaan Christian Academy", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/N438.md", "sample_n": 1}
+{"evidence_id": "N511", "state": "VA", "issuer": "Stafford County Public Schools", "product": "Google Gemini", "evidence": "Student", "profile": "evidence/N511.md", "sample_n": 2}
+{"evidence_id": "N511", "state": "VA", "issuer": "Stafford County Public Schools", "product": "NotebookLM", "evidence": "Student", "profile": "evidence/N511.md", "sample_n": 2}
+{"evidence_id": "N522", "state": "WA", "issuer": "Royal Middle School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/N522.md", "sample_n": 1}
+{"evidence_id": "N522", "state": "WA", "issuer": "Royal Middle School", "product": "Gemini", "evidence": "Example", "profile": "evidence/N522.md", "sample_n": 1}
+{"evidence_id": "N522", "state": "WA", "issuer": "Royal Middle School", "product": "Claude", "evidence": "Example", "profile": "evidence/N522.md", "sample_n": 1}
+{"evidence_id": "N522", "state": "WA", "issuer": "Royal Middle School", "product": "Grammarly", "evidence": "Example", "profile": "evidence/N522.md", "sample_n": 1}
+{"evidence_id": "N536", "state": "WI", "issuer": "Wausau School District", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/N536.md", "sample_n": 1}
+{"evidence_id": "N536", "state": "WI", "issuer": "Wausau School District", "product": "Gemini", "evidence": "Example", "profile": "evidence/N536.md", "sample_n": 1}
+{"evidence_id": "N536", "state": "WI", "issuer": "Wausau School District", "product": "Photomath", "evidence": "Example", "profile": "evidence/N536.md", "sample_n": 1}
+{"evidence_id": "Q38", "state": "AZ", "issuer": "Arizona Insight Academy", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/Q38.md", "sample_n": 1}
+{"evidence_id": "Q38", "state": "AZ", "issuer": "Arizona Insight Academy", "product": "Google Bard", "evidence": "Example", "profile": "evidence/Q38.md", "sample_n": 1}
+{"evidence_id": "Q38", "state": "AZ", "issuer": "Arizona Insight Academy", "product": "GrammarlyGO", "evidence": "Example", "profile": "evidence/Q38.md", "sample_n": 1}
+{"evidence_id": "Q78", "state": "CT", "issuer": "Norwich Free Academy", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/Q78.md", "sample_n": 1}
+{"evidence_id": "Q78", "state": "CT", "issuer": "Norwich Free Academy", "product": "Photomath", "evidence": "Example", "profile": "evidence/Q78.md", "sample_n": 1}
+{"evidence_id": "Q143", "state": "IA", "issuer": "Ankeny Christian Academy", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/Q143.md", "sample_n": 1}
+{"evidence_id": "Q176", "state": "IN", "issuer": "Greensburg Community High School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/Q176.md", "sample_n": 1}
+{"evidence_id": "Q176", "state": "IN", "issuer": "Greensburg Community High School", "product": "Grammarly", "evidence": "Example", "profile": "evidence/Q176.md", "sample_n": 1}
+{"evidence_id": "Q176", "state": "IN", "issuer": "Greensburg Community High School", "product": "Google Gemini", "evidence": "Example", "profile": "evidence/Q176.md", "sample_n": 1}
+{"evidence_id": "Q621", "state": "CA", "issuer": "Moreau Catholic High School", "product": "Grammarly", "evidence": "Example", "profile": "evidence/Q621.md", "sample_n": 1}
+{"evidence_id": "Q621", "state": "CA", "issuer": "Moreau Catholic High School", "product": "WordTune", "evidence": "Example", "profile": "evidence/Q621.md", "sample_n": 1}
+{"evidence_id": "Q674", "state": "NC", "issuer": "Palisades Episcopal School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/Q674.md", "sample_n": 1}
+{"evidence_id": "Q664", "state": "PA", "issuer": "St. Mark Catholic School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/Q664.md", "sample_n": 1}
+{"evidence_id": "T7_104", "state": "RI", "issuer": "Metropolitan Career Tech Center (The Met)", "product": "Gemini", "evidence": "Listed", "profile": "evidence/T7_104.md", "sample_n": 1}
+{"evidence_id": "T7_104", "state": "RI", "issuer": "Metropolitan Career Tech Center (The Met)", "product": "NotebookLM", "evidence": "Listed", "profile": "evidence/T7_104.md", "sample_n": 1}
+{"evidence_id": "T7_104", "state": "RI", "issuer": "Metropolitan Career Tech Center (The Met)", "product": "Claude", "evidence": "Denied", "profile": "evidence/T7_104.md", "sample_n": 1}
+{"evidence_id": "T7_104", "state": "RI", "issuer": "Metropolitan Career Tech Center (The Met)", "product": "ChatGPT", "evidence": "Denied", "profile": "evidence/T7_104.md", "sample_n": 1}
+{"evidence_id": "T7_261", "state": "CT", "issuer": "Vinal Technical High School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/T7_261.md", "sample_n": 1}
+{"evidence_id": "T7_261", "state": "CT", "issuer": "Vinal Technical High School", "product": "Gemini", "evidence": "Example", "profile": "evidence/T7_261.md", "sample_n": 1}
+{"evidence_id": "T7_033", "state": "TN", "issuer": "St. George’s Independent School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/T7_033.md", "sample_n": 1}
+{"evidence_id": "T7_033", "state": "TN", "issuer": "St. George’s Independent School", "product": "PhotoMath", "evidence": "Example", "profile": "evidence/T7_033.md", "sample_n": 1}
+{"evidence_id": "T7_033", "state": "TN", "issuer": "St. George’s Independent School", "product": "Google Translate", "evidence": "Example", "profile": "evidence/T7_033.md", "sample_n": 1}
+{"evidence_id": "T7_322", "state": "NC", "issuer": "Carolina Christian School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/T7_322.md", "sample_n": 1}
+{"evidence_id": "T7_322", "state": "NC", "issuer": "Carolina Christian School", "product": "GrammarlyGO", "evidence": "Example", "profile": "evidence/T7_322.md", "sample_n": 1}
+{"evidence_id": "T7_014", "state": "WA", "issuer": "Agape Christian Academy Upper School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/T7_014.md", "sample_n": 1}
+{"evidence_id": "T7_022", "state": "FL", "issuer": "The Classical Academy of Sarasota", "product": "ChatGPT", "evidence": "Denied", "profile": "evidence/T7_022.md", "sample_n": 1}
+{"evidence_id": "T7_051", "state": "CA", "issuer": "Grace Christian School (Escondido)", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/T7_051.md", "sample_n": 1}
+{"evidence_id": "T7_101", "state": "NC", "issuer": "Trinity School of Durham and Chapel Hill", "product": "Grammarly", "evidence": "Example", "profile": "evidence/T7_101.md", "sample_n": 1}
+{"evidence_id": "T7_101", "state": "NC", "issuer": "Trinity School of Durham and Chapel Hill", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/T7_101.md", "sample_n": 1}
+{"evidence_id": "T7_101", "state": "NC", "issuer": "Trinity School of Durham and Chapel Hill", "product": "Google Translate", "evidence": "Example", "profile": "evidence/T7_101.md", "sample_n": 1}
+{"evidence_id": "T7_017", "state": "CO", "issuer": "Air Academy High School", "product": "ChatGPT", "evidence": "Denied", "profile": "evidence/T7_017.md", "sample_n": 1}
+{"evidence_id": "T7_021", "state": "NH", "issuer": "Compass Classical Academy Charter School", "product": "ChatGPT", "evidence": "Denied", "profile": "evidence/T7_021.md", "sample_n": 2}
+{"evidence_id": "T7_021", "state": "NH", "issuer": "Compass Classical Academy Charter School", "product": "OpenAI", "evidence": "Denied", "profile": "evidence/T7_021.md", "sample_n": 2}
+{"evidence_id": "T7_266", "state": "SC", "issuer": "Lowcountry Montessori School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/T7_266.md", "sample_n": 1}
+{"evidence_id": "T7_002", "state": "MA", "issuer": "Silver Lake Regional School District", "product": "Gemini", "evidence": "Listed", "profile": "evidence/T7_002.md", "sample_n": 1}
+{"evidence_id": "T7_002", "state": "MA", "issuer": "Silver Lake Regional School District", "product": "Gemini Notebook", "evidence": "Listed", "profile": "evidence/T7_002.md", "sample_n": 1}
+{"evidence_id": "T7_002", "state": "MA", "issuer": "Silver Lake Regional School District", "product": "Securly Chat", "evidence": "Listed", "profile": "evidence/T7_002.md", "sample_n": 1}
+{"evidence_id": "T7_003", "state": "CA", "issuer": "Palmdale School District", "product": "Gemini", "evidence": "Staff", "profile": "evidence/T7_003.md", "sample_n": 1}
+{"evidence_id": "T7_003", "state": "CA", "issuer": "Palmdale School District", "product": "Brisk", "evidence": "Staff", "profile": "evidence/T7_003.md", "sample_n": 1}
+{"evidence_id": "T7_003", "state": "CA", "issuer": "Palmdale School District", "product": "Diffit", "evidence": "Staff", "profile": "evidence/T7_003.md", "sample_n": 1}
+{"evidence_id": "T7_003", "state": "CA", "issuer": "Palmdale School District", "product": "Gemini", "evidence": "Denied", "profile": "evidence/T7_003.md", "sample_n": 1}
+{"evidence_id": "T7_004", "state": "MO", "issuer": "Rockwood School District", "product": "Gemini", "evidence": "Student", "profile": "evidence/T7_004.md", "sample_n": 1}
+{"evidence_id": "T7_004", "state": "MO", "issuer": "Rockwood School District", "product": "Gemini Notebooks", "evidence": "Student", "profile": "evidence/T7_004.md", "sample_n": 1}
+{"evidence_id": "T7_004", "state": "MO", "issuer": "Rockwood School District", "product": "MagicSchool", "evidence": "Student", "profile": "evidence/T7_004.md", "sample_n": 1}
+{"evidence_id": "T7_004", "state": "MO", "issuer": "Rockwood School District", "product": "SchoolAI", "evidence": "Student", "profile": "evidence/T7_004.md", "sample_n": 1}
+{"evidence_id": "T7_004", "state": "MO", "issuer": "Rockwood School District", "product": "Gemini", "evidence": "Staff", "profile": "evidence/T7_004.md", "sample_n": 1}
+{"evidence_id": "T7_004", "state": "MO", "issuer": "Rockwood School District", "product": "ChatGPT", "evidence": "Staff", "profile": "evidence/T7_004.md", "sample_n": 1}
+{"evidence_id": "T7_004", "state": "MO", "issuer": "Rockwood School District", "product": "Claude", "evidence": "Staff", "profile": "evidence/T7_004.md", "sample_n": 1}
+{"evidence_id": "T7_004", "state": "MO", "issuer": "Rockwood School District", "product": "MagicSchool", "evidence": "Staff", "profile": "evidence/T7_004.md", "sample_n": 1}
+{"evidence_id": "T7_004", "state": "MO", "issuer": "Rockwood School District", "product": "SchoolAI", "evidence": "Staff", "profile": "evidence/T7_004.md", "sample_n": 1}
+{"evidence_id": "T7_004", "state": "MO", "issuer": "Rockwood School District", "product": "Khanmigo", "evidence": "Staff", "profile": "evidence/T7_004.md", "sample_n": 1}
+{"evidence_id": "T7_004", "state": "MO", "issuer": "Rockwood School District", "product": "Diffit", "evidence": "Staff", "profile": "evidence/T7_004.md", "sample_n": 1}
+{"evidence_id": "T7_004", "state": "MO", "issuer": "Rockwood School District", "product": "Gemini Notebooks", "evidence": "Staff", "profile": "evidence/T7_004.md", "sample_n": 1}
+{"evidence_id": "T7_009", "state": "WA", "issuer": "Fife Public Schools", "product": "Colleague AI", "evidence": "Student", "profile": "evidence/T7_009.md", "sample_n": 1}
+{"evidence_id": "T7_009", "state": "WA", "issuer": "Fife Public Schools", "product": "ChatGPT", "evidence": "Denied", "profile": "evidence/T7_009.md", "sample_n": 1}
+{"evidence_id": "T7_009", "state": "WA", "issuer": "Fife Public Schools", "product": "Gemini", "evidence": "Denied", "profile": "evidence/T7_009.md", "sample_n": 1}
+{"evidence_id": "T7_009", "state": "WA", "issuer": "Fife Public Schools", "product": "Claude", "evidence": "Denied", "profile": "evidence/T7_009.md", "sample_n": 1}
+{"evidence_id": "T7_012", "state": "CA", "issuer": "Palo Alto Unified School District", "product": "Gemini", "evidence": "Student", "profile": "evidence/T7_012.md", "sample_n": 2}
+{"evidence_id": "T7_012", "state": "CA", "issuer": "Palo Alto Unified School District", "product": "Gemini", "evidence": "Denied", "profile": "evidence/T7_012.md", "sample_n": 2}
+{"evidence_id": "T7_012", "state": "CA", "issuer": "Palo Alto Unified School District", "product": "ChatGPT", "evidence": "Denied", "profile": "evidence/T7_012.md", "sample_n": 2}
+{"evidence_id": "T7_012", "state": "CA", "issuer": "Palo Alto Unified School District", "product": "Claude", "evidence": "Denied", "profile": "evidence/T7_012.md", "sample_n": 2}
+{"evidence_id": "T8_003", "state": "TX", "issuer": "Texas School for the Deaf", "product": "ChatGPT", "evidence": "Denied", "profile": "evidence/T8_003.md", "sample_n": 1}
+{"evidence_id": "T8_009", "state": "WA", "issuer": "Washington State School for the Blind", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/T8_009.md", "sample_n": 1}
+{"evidence_id": "T8_141", "state": "ME", "issuer": "Maine Virtual Academy", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/T8_141.md", "sample_n": 1}
+{"evidence_id": "T8_095", "state": "LA", "issuer": "Slaughter Community Charter School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/T8_095.md", "sample_n": 1}
+{"evidence_id": "T8_095", "state": "LA", "issuer": "Slaughter Community Charter School", "product": "Copilot", "evidence": "Example", "profile": "evidence/T8_095.md", "sample_n": 1}
+{"evidence_id": "T8_095", "state": "LA", "issuer": "Slaughter Community Charter School", "product": "MathAI", "evidence": "Example", "profile": "evidence/T8_095.md", "sample_n": 1}
+{"evidence_id": "T8_183", "state": "CA", "issuer": "WISH Academy High School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/T8_183.md", "sample_n": 1}
+{"evidence_id": "T8_183", "state": "CA", "issuer": "WISH Academy High School", "product": "Bard", "evidence": "Example", "profile": "evidence/T8_183.md", "sample_n": 1}
+{"evidence_id": "T8_114", "state": "NC", "issuer": "Carolina Friends School", "product": "Gemini", "evidence": "Staff", "profile": "evidence/T8_114.md", "sample_n": 1}
+{"evidence_id": "T8_138", "state": "PA", "issuer": "Central Catholic High School (Pittsburgh)", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/T8_138.md", "sample_n": 1}
+{"evidence_id": "T8_138", "state": "PA", "issuer": "Central Catholic High School (Pittsburgh)", "product": "Gemini", "evidence": "Example", "profile": "evidence/T8_138.md", "sample_n": 1}
+{"evidence_id": "T8_138", "state": "PA", "issuer": "Central Catholic High School (Pittsburgh)", "product": "Grammarly", "evidence": "Example", "profile": "evidence/T8_138.md", "sample_n": 1}
+{"evidence_id": "T8_138", "state": "PA", "issuer": "Central Catholic High School (Pittsburgh)", "product": "Google Translate", "evidence": "Example", "profile": "evidence/T8_138.md", "sample_n": 1}
+{"evidence_id": "T8_202", "state": "IL", "issuer": "Quad Cities Christian School", "product": "ChatGPT", "evidence": "Denied", "profile": "evidence/T8_202.md", "sample_n": 1}
+{"evidence_id": "T9_048", "state": "IN", "issuer": "Princeton Community High School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/T9_048.md", "sample_n": 1}
+{"evidence_id": "T9_048", "state": "IN", "issuer": "Princeton Community High School", "product": "Gemini", "evidence": "Example", "profile": "evidence/T9_048.md", "sample_n": 1}
+{"evidence_id": "T9_048", "state": "IN", "issuer": "Princeton Community High School", "product": "Photomath", "evidence": "Example", "profile": "evidence/T9_048.md", "sample_n": 1}
+{"evidence_id": "T9_048", "state": "IN", "issuer": "Princeton Community High School", "product": "MathGPT", "evidence": "Example", "profile": "evidence/T9_048.md", "sample_n": 1}
+{"evidence_id": "T9_048", "state": "IN", "issuer": "Princeton Community High School", "product": "Grammarly", "evidence": "Example", "profile": "evidence/T9_048.md", "sample_n": 1}
+{"evidence_id": "T9_048", "state": "IN", "issuer": "Princeton Community High School", "product": "Google Translate", "evidence": "Example", "profile": "evidence/T9_048.md", "sample_n": 1}
+{"evidence_id": "T9_048", "state": "IN", "issuer": "Princeton Community High School", "product": "DeepL", "evidence": "Example", "profile": "evidence/T9_048.md", "sample_n": 1}
+{"evidence_id": "T9_051", "state": "IN", "issuer": "MSD of Pike Township", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/T9_051.md", "sample_n": 1}
+{"evidence_id": "T9_051", "state": "IN", "issuer": "MSD of Pike Township", "product": "Gemini", "evidence": "Example", "profile": "evidence/T9_051.md", "sample_n": 1}
+{"evidence_id": "T9_056", "state": "TX", "issuer": "Seguin Independent School District", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/T9_056.md", "sample_n": 1}
+{"evidence_id": "T9_135", "state": "TX", "issuer": "Texas School of the Arts", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/T9_135.md", "sample_n": 1}
+{"evidence_id": "T9_147", "state": "OH", "issuer": "Strongsville City Schools", "product": "MagicSchool Raina", "evidence": "Student", "profile": "evidence/T9_147.md", "sample_n": 1}
+{"evidence_id": "T9_147", "state": "OH", "issuer": "Strongsville City Schools", "product": "MagicSchool Tools", "evidence": "Student", "profile": "evidence/T9_147.md", "sample_n": 1}
+{"evidence_id": "T9_147", "state": "OH", "issuer": "Strongsville City Schools", "product": "MagicSchool Raina", "evidence": "Staff", "profile": "evidence/T9_147.md", "sample_n": 1}
+{"evidence_id": "T9_147", "state": "OH", "issuer": "Strongsville City Schools", "product": "MagicSchool Tools", "evidence": "Staff", "profile": "evidence/T9_147.md", "sample_n": 1}
+{"evidence_id": "T9_147", "state": "OH", "issuer": "Strongsville City Schools", "product": "Gemini", "evidence": "Staff", "profile": "evidence/T9_147.md", "sample_n": 1}
+{"evidence_id": "T9_147", "state": "OH", "issuer": "Strongsville City Schools", "product": "Gemini Gems", "evidence": "Staff", "profile": "evidence/T9_147.md", "sample_n": 1}
+{"evidence_id": "T9_147", "state": "OH", "issuer": "Strongsville City Schools", "product": "NotebookLM", "evidence": "Staff", "profile": "evidence/T9_147.md", "sample_n": 1}
+{"evidence_id": "T9_147", "state": "OH", "issuer": "Strongsville City Schools", "product": "ChatGPT Edu", "evidence": "Staff", "profile": "evidence/T9_147.md", "sample_n": 1}
+{"evidence_id": "T9_147", "state": "OH", "issuer": "Strongsville City Schools", "product": "Canva AI", "evidence": "Staff", "profile": "evidence/T9_147.md", "sample_n": 1}
+{"evidence_id": "T9_147", "state": "OH", "issuer": "Strongsville City Schools", "product": "Gemini", "evidence": "Denied", "profile": "evidence/T9_147.md", "sample_n": 1}
+{"evidence_id": "T9_147", "state": "OH", "issuer": "Strongsville City Schools", "product": "Gemini Gems", "evidence": "Denied", "profile": "evidence/T9_147.md", "sample_n": 1}
+{"evidence_id": "T9_147", "state": "OH", "issuer": "Strongsville City Schools", "product": "NotebookLM", "evidence": "Denied", "profile": "evidence/T9_147.md", "sample_n": 1}
+{"evidence_id": "T9_150", "state": "CT", "issuer": "St. Joseph High School (Trumbull)", "product": "Meta AI glasses", "evidence": "Denied", "profile": "evidence/T9_150.md", "sample_n": 1}
+{"evidence_id": "T9_035", "state": "WI", "issuer": "Hamilton School District", "product": "Gemini", "evidence": "Resource", "profile": "evidence/T9_035.md", "sample_n": 1}
+{"evidence_id": "T9_037", "state": "WI", "issuer": "Appleton eSchool", "product": "MagicSchool", "evidence": "Student", "profile": "evidence/T9_037.md", "sample_n": 1}
+{"evidence_id": "T9_1056", "state": "CA", "issuer": "San Juan Unified School District", "product": "Magic Student", "evidence": "Student", "profile": "evidence/T9_1056.md", "sample_n": 1}
+{"evidence_id": "T9_1064", "state": "CO", "issuer": "School District 49", "product": "Gemini for Education", "evidence": "Student", "profile": "evidence/T9_1064.md", "sample_n": 1}
+{"evidence_id": "T9_1064", "state": "CO", "issuer": "School District 49", "product": "Gemini Notebook", "evidence": "Student", "profile": "evidence/T9_1064.md", "sample_n": 1}
+{"evidence_id": "T9_1147", "state": "ID", "issuer": "Idaho Falls School District 91", "product": "Magic SchoolAI", "evidence": "Student", "profile": "evidence/T9_1147.md", "sample_n": 1}
+{"evidence_id": "T9_1147", "state": "ID", "issuer": "Idaho Falls School District 91", "product": "SchoolAI", "evidence": "Student", "profile": "evidence/T9_1147.md", "sample_n": 1}
+{"evidence_id": "T9_1147", "state": "ID", "issuer": "Idaho Falls School District 91", "product": "Project Read AI", "evidence": "Student", "profile": "evidence/T9_1147.md", "sample_n": 1}
+{"evidence_id": "T9_1147", "state": "ID", "issuer": "Idaho Falls School District 91", "product": "STEMForged AI", "evidence": "Student", "profile": "evidence/T9_1147.md", "sample_n": 1}
+{"evidence_id": "T9_1147", "state": "ID", "issuer": "Idaho Falls School District 91", "product": "NotebookLM", "evidence": "Student", "profile": "evidence/T9_1147.md", "sample_n": 1}
+{"evidence_id": "T9_1147", "state": "ID", "issuer": "Idaho Falls School District 91", "product": "Magic SchoolAI", "evidence": "Staff", "profile": "evidence/T9_1147.md", "sample_n": 1}
+{"evidence_id": "T9_1147", "state": "ID", "issuer": "Idaho Falls School District 91", "product": "SlidesAI", "evidence": "Staff", "profile": "evidence/T9_1147.md", "sample_n": 1}
+{"evidence_id": "T9_1147", "state": "ID", "issuer": "Idaho Falls School District 91", "product": "ChatGPT", "evidence": "Staff", "profile": "evidence/T9_1147.md", "sample_n": 1}
+{"evidence_id": "T9_1147", "state": "ID", "issuer": "Idaho Falls School District 91", "product": "SchoolAI", "evidence": "Staff", "profile": "evidence/T9_1147.md", "sample_n": 1}
+{"evidence_id": "T9_1147", "state": "ID", "issuer": "Idaho Falls School District 91", "product": "Project Read AI", "evidence": "Staff", "profile": "evidence/T9_1147.md", "sample_n": 1}
+{"evidence_id": "T9_1147", "state": "ID", "issuer": "Idaho Falls School District 91", "product": "STEMForged AI", "evidence": "Staff", "profile": "evidence/T9_1147.md", "sample_n": 1}
+{"evidence_id": "T9_1147", "state": "ID", "issuer": "Idaho Falls School District 91", "product": "Copilot", "evidence": "Staff", "profile": "evidence/T9_1147.md", "sample_n": 1}
+{"evidence_id": "T9_1147", "state": "ID", "issuer": "Idaho Falls School District 91", "product": "Gemini", "evidence": "Staff", "profile": "evidence/T9_1147.md", "sample_n": 1}
+{"evidence_id": "T9_1147", "state": "ID", "issuer": "Idaho Falls School District 91", "product": "Grammarly", "evidence": "Staff", "profile": "evidence/T9_1147.md", "sample_n": 1}
+{"evidence_id": "T9_1147", "state": "ID", "issuer": "Idaho Falls School District 91", "product": "Brisk Teaching", "evidence": "Staff", "profile": "evidence/T9_1147.md", "sample_n": 1}
+{"evidence_id": "T9_1147", "state": "ID", "issuer": "Idaho Falls School District 91", "product": "NotebookLM", "evidence": "Staff", "profile": "evidence/T9_1147.md", "sample_n": 1}
+{"evidence_id": "T9_1335", "state": "WA", "issuer": "Bellevue School District (Washington)", "product": "MagicSchool", "evidence": "Listed", "profile": "evidence/T9_1335.md", "sample_n": 1}
+{"evidence_id": "T9_1335", "state": "WA", "issuer": "Bellevue School District (Washington)", "product": "Colleague AI", "evidence": "Listed", "profile": "evidence/T9_1335.md", "sample_n": 1}
+{"evidence_id": "T9_1335", "state": "WA", "issuer": "Bellevue School District (Washington)", "product": "Copilot", "evidence": "Listed", "profile": "evidence/T9_1335.md", "sample_n": 1}
+{"evidence_id": "T9_1335", "state": "WA", "issuer": "Bellevue School District (Washington)", "product": "Copilot Chat", "evidence": "Staff", "profile": "evidence/T9_1335.md", "sample_n": 1}
+{"evidence_id": "T9_1491", "state": "TX", "issuer": "Atlanta Middle School (Texas)", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/T9_1491.md", "sample_n": 1}
+{"evidence_id": "T9_1491", "state": "TX", "issuer": "Atlanta Middle School (Texas)", "product": "Grok", "evidence": "Example", "profile": "evidence/T9_1491.md", "sample_n": 1}
+{"evidence_id": "T9_1491", "state": "TX", "issuer": "Atlanta Middle School (Texas)", "product": "QuillBot", "evidence": "Example", "profile": "evidence/T9_1491.md", "sample_n": 1}
+{"evidence_id": "P10_139", "state": "DE", "issuer": "Saint Mark’s High School", "product": "ChatGPT", "evidence": "Denied", "profile": "evidence/P10_139.md", "sample_n": 1}
+{"evidence_id": "P10_076", "state": "MI", "issuer": "Grand Rapids Christian Schools", "product": "Gemini", "evidence": "Student", "profile": "evidence/P10_076.md", "sample_n": 1}
+{"evidence_id": "P10_076", "state": "MI", "issuer": "Grand Rapids Christian Schools", "product": "Khanmigo", "evidence": "Student", "profile": "evidence/P10_076.md", "sample_n": 1}
+{"evidence_id": "P10_076", "state": "MI", "issuer": "Grand Rapids Christian Schools", "product": "Class Companion", "evidence": "Student", "profile": "evidence/P10_076.md", "sample_n": 1}
+{"evidence_id": "P10_076", "state": "MI", "issuer": "Grand Rapids Christian Schools", "product": "SchoolAI", "evidence": "Student", "profile": "evidence/P10_076.md", "sample_n": 1}
+{"evidence_id": "P10_076", "state": "MI", "issuer": "Grand Rapids Christian Schools", "product": "Adobe", "evidence": "Student", "profile": "evidence/P10_076.md", "sample_n": 1}
+{"evidence_id": "P10_076", "state": "MI", "issuer": "Grand Rapids Christian Schools", "product": "Albert", "evidence": "Student", "profile": "evidence/P10_076.md", "sample_n": 1}
+{"evidence_id": "P10_019", "state": "NM", "issuer": "Menaul School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P10_019.md", "sample_n": 1}
+{"evidence_id": "P10_128", "state": "NV", "issuer": "The Meadows School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P10_128.md", "sample_n": 1}
+{"evidence_id": "P10_128", "state": "NV", "issuer": "The Meadows School", "product": "Gemini", "evidence": "Example", "profile": "evidence/P10_128.md", "sample_n": 1}
+{"evidence_id": "P10_128", "state": "NV", "issuer": "The Meadows School", "product": "Bard", "evidence": "Example", "profile": "evidence/P10_128.md", "sample_n": 1}
+{"evidence_id": "P10_128", "state": "NV", "issuer": "The Meadows School", "product": "Microsoft Bing", "evidence": "Example", "profile": "evidence/P10_128.md", "sample_n": 1}
+{"evidence_id": "P10_128", "state": "NV", "issuer": "The Meadows School", "product": "LLaMA", "evidence": "Example", "profile": "evidence/P10_128.md", "sample_n": 1}
+{"evidence_id": "P10_043", "state": "OK", "issuer": "Oklahoma Christian Academy", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P10_043.md", "sample_n": 1}
+{"evidence_id": "P10_132", "state": "OK", "issuer": "Holland Hall", "product": "Flint", "evidence": "Student", "profile": "evidence/P10_132.md", "sample_n": 1}
+{"evidence_id": "P10_000", "state": "SC", "issuer": "St. Elizabeth Ann Seton Catholic School", "product": "ChatGPT", "evidence": "Denied", "profile": "evidence/P10_000.md", "sample_n": 1}
+{"evidence_id": "P10_057", "state": "UT", "issuer": "Judge Memorial Catholic High School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P10_057.md", "sample_n": 1}
+{"evidence_id": "P10_057", "state": "UT", "issuer": "Judge Memorial Catholic High School", "product": "DALL-E", "evidence": "Example", "profile": "evidence/P10_057.md", "sample_n": 1}
+{"evidence_id": "P11_000", "state": "AK", "issuer": "Holy Rosary Academy", "product": "Grammarly", "evidence": "Denied", "profile": "evidence/P11_000.md", "sample_n": 1}
+{"evidence_id": "P11_000", "state": "AK", "issuer": "Holy Rosary Academy", "product": "ChatGPT", "evidence": "Denied", "profile": "evidence/P11_000.md", "sample_n": 1}
+{"evidence_id": "P11_018", "state": "AL", "issuer": "Spring Valley School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P11_018.md", "sample_n": 1}
+{"evidence_id": "P11_018", "state": "AL", "issuer": "Spring Valley School", "product": "DALL-E", "evidence": "Example", "profile": "evidence/P11_018.md", "sample_n": 1}
+{"evidence_id": "P11_018", "state": "AL", "issuer": "Spring Valley School", "product": "Gemini", "evidence": "Example", "profile": "evidence/P11_018.md", "sample_n": 1}
+{"evidence_id": "P11_155", "state": "AZ", "issuer": "Notre Dame Preparatory", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P11_155.md", "sample_n": 1}
+{"evidence_id": "P11_164", "state": "CO", "issuer": "Augustine Classical Academy", "product": "ChatGPT", "evidence": "Denied", "profile": "evidence/P11_164.md", "sample_n": 1}
+{"evidence_id": "P11_164", "state": "CO", "issuer": "Augustine Classical Academy", "product": "Gemini", "evidence": "Denied", "profile": "evidence/P11_164.md", "sample_n": 1}
+{"evidence_id": "P11_164", "state": "CO", "issuer": "Augustine Classical Academy", "product": "Bard", "evidence": "Denied", "profile": "evidence/P11_164.md", "sample_n": 1}
+{"evidence_id": "P11_164", "state": "CO", "issuer": "Augustine Classical Academy", "product": "Chatsonic", "evidence": "Denied", "profile": "evidence/P11_164.md", "sample_n": 1}
+{"evidence_id": "P11_164", "state": "CO", "issuer": "Augustine Classical Academy", "product": "OpenAI Playground", "evidence": "Denied", "profile": "evidence/P11_164.md", "sample_n": 1}
+{"evidence_id": "P11_164", "state": "CO", "issuer": "Augustine Classical Academy", "product": "Jasper Chat", "evidence": "Denied", "profile": "evidence/P11_164.md", "sample_n": 1}
+{"evidence_id": "P11_164", "state": "CO", "issuer": "Augustine Classical Academy", "product": "LaMDA", "evidence": "Denied", "profile": "evidence/P11_164.md", "sample_n": 1}
+{"evidence_id": "P11_164", "state": "CO", "issuer": "Augustine Classical Academy", "product": "NeevaAI", "evidence": "Denied", "profile": "evidence/P11_164.md", "sample_n": 1}
+{"evidence_id": "P11_164", "state": "CO", "issuer": "Augustine Classical Academy", "product": "Copilot", "evidence": "Denied", "profile": "evidence/P11_164.md", "sample_n": 1}
+{"evidence_id": "P11_120", "state": "KS", "issuer": "The Independent School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P11_120.md", "sample_n": 1}
+{"evidence_id": "P11_074", "state": "MA", "issuer": "Berkshire School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P11_074.md", "sample_n": 1}
+{"evidence_id": "P11_179", "state": "MA", "issuer": "Thayer Academy", "product": "MagicSchool", "evidence": "Student", "profile": "evidence/P11_179.md", "sample_n": 1}
+{"evidence_id": "P11_075", "state": "ME", "issuer": "Maine Central Institute", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P11_075.md", "sample_n": 1}
+{"evidence_id": "P11_011", "state": "MO", "issuer": "Lutheran High School of St. Charles County", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P11_011.md", "sample_n": 1}
+{"evidence_id": "P11_011", "state": "MO", "issuer": "Lutheran High School of St. Charles County", "product": "Grammarly", "evidence": "Example", "profile": "evidence/P11_011.md", "sample_n": 1}
+{"evidence_id": "P11_011", "state": "MO", "issuer": "Lutheran High School of St. Charles County", "product": "OpenAI", "evidence": "Example", "profile": "evidence/P11_011.md", "sample_n": 1}
+{"evidence_id": "P11_142", "state": "MT", "issuer": "Heritage Christian School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P11_142.md", "sample_n": 1}
+{"evidence_id": "P11_142", "state": "MT", "issuer": "Heritage Christian School", "product": "Bard", "evidence": "Example", "profile": "evidence/P11_142.md", "sample_n": 1}
+{"evidence_id": "P11_142", "state": "MT", "issuer": "Heritage Christian School", "product": "Grammarly", "evidence": "Example", "profile": "evidence/P11_142.md", "sample_n": 1}
+{"evidence_id": "P11_041", "state": "NH", "issuer": "Heronfield Academy", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P11_041.md", "sample_n": 1}
+{"evidence_id": "P11_041", "state": "NH", "issuer": "Heronfield Academy", "product": "Bard", "evidence": "Example", "profile": "evidence/P11_041.md", "sample_n": 1}
+{"evidence_id": "P11_041", "state": "NH", "issuer": "Heronfield Academy", "product": "Bing Chat", "evidence": "Example", "profile": "evidence/P11_041.md", "sample_n": 1}
+{"evidence_id": "P11_041", "state": "NH", "issuer": "Heronfield Academy", "product": "LLaMA", "evidence": "Example", "profile": "evidence/P11_041.md", "sample_n": 1}
+{"evidence_id": "P11_101", "state": "NJ", "issuer": "Delbarton School", "product": "Flint", "evidence": "Student", "profile": "evidence/P11_101.md", "sample_n": 1}
+{"evidence_id": "P11_101", "state": "NJ", "issuer": "Delbarton School", "product": "Speechify", "evidence": "Student", "profile": "evidence/P11_101.md", "sample_n": 1}
+{"evidence_id": "P11_101", "state": "NJ", "issuer": "Delbarton School", "product": "Kurzweil 3000", "evidence": "Student", "profile": "evidence/P11_101.md", "sample_n": 1}
+{"evidence_id": "P11_101", "state": "NJ", "issuer": "Delbarton School", "product": "Flint", "evidence": "Staff", "profile": "evidence/P11_101.md", "sample_n": 1}
+{"evidence_id": "P11_101", "state": "NJ", "issuer": "Delbarton School", "product": "Gemini", "evidence": "Staff", "profile": "evidence/P11_101.md", "sample_n": 1}
+{"evidence_id": "P11_101", "state": "NJ", "issuer": "Delbarton School", "product": "NotebookLM", "evidence": "Staff", "profile": "evidence/P11_101.md", "sample_n": 1}
+{"evidence_id": "P11_101", "state": "NJ", "issuer": "Delbarton School", "product": "Gemini", "evidence": "Denied", "profile": "evidence/P11_101.md", "sample_n": 1}
+{"evidence_id": "P11_101", "state": "NJ", "issuer": "Delbarton School", "product": "NotebookLM", "evidence": "Denied", "profile": "evidence/P11_101.md", "sample_n": 1}
+{"evidence_id": "P11_260", "state": "NJ", "issuer": "The Peck School", "product": "Flint", "evidence": "Student", "profile": "evidence/P11_260.md", "sample_n": 1}
+{"evidence_id": "P11_260", "state": "NJ", "issuer": "The Peck School", "product": "Canva", "evidence": "Student", "profile": "evidence/P11_260.md", "sample_n": 1}
+{"evidence_id": "P11_196", "state": "RI", "issuer": "St. Andrew’s School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P11_196.md", "sample_n": 1}
+{"evidence_id": "P11_177", "state": "TX", "issuer": "St. Thomas High School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P11_177.md", "sample_n": 1}
+{"evidence_id": "P11_177", "state": "TX", "issuer": "St. Thomas High School", "product": "Bard", "evidence": "Example", "profile": "evidence/P11_177.md", "sample_n": 1}
+{"evidence_id": "P11_177", "state": "TX", "issuer": "St. Thomas High School", "product": "LLaMA", "evidence": "Example", "profile": "evidence/P11_177.md", "sample_n": 1}
+{"evidence_id": "P11_177", "state": "TX", "issuer": "St. Thomas High School", "product": "Bing", "evidence": "Example", "profile": "evidence/P11_177.md", "sample_n": 1}
+{"evidence_id": "P11_172", "state": "WI", "issuer": "St. Stephen’s Lutheran School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P11_172.md", "sample_n": 1}
+{"evidence_id": "P11_172", "state": "WI", "issuer": "St. Stephen’s Lutheran School", "product": "Gemini", "evidence": "Example", "profile": "evidence/P11_172.md", "sample_n": 1}
+{"evidence_id": "P11_172", "state": "WI", "issuer": "St. Stephen’s Lutheran School", "product": "Claude", "evidence": "Example", "profile": "evidence/P11_172.md", "sample_n": 1}
+{"evidence_id": "P11_172", "state": "WI", "issuer": "St. Stephen’s Lutheran School", "product": "Canva", "evidence": "Example", "profile": "evidence/P11_172.md", "sample_n": 1}
+{"evidence_id": "P11_172", "state": "WI", "issuer": "St. Stephen’s Lutheran School", "product": "Grammarly", "evidence": "Student", "profile": "evidence/P11_172.md", "sample_n": 1}
+{"evidence_id": "P12_074", "state": "AR", "issuer": "All Saints Lutheran School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P12_074.md", "sample_n": 1}
+{"evidence_id": "P12_074", "state": "AR", "issuer": "All Saints Lutheran School", "product": "Gemini", "evidence": "Example", "profile": "evidence/P12_074.md", "sample_n": 1}
+{"evidence_id": "P12_074", "state": "AR", "issuer": "All Saints Lutheran School", "product": "Copilot", "evidence": "Example", "profile": "evidence/P12_074.md", "sample_n": 1}
+{"evidence_id": "P12_074", "state": "AR", "issuer": "All Saints Lutheran School", "product": "PaLM", "evidence": "Example", "profile": "evidence/P12_074.md", "sample_n": 1}
+{"evidence_id": "P12_119", "state": "AR", "issuer": "Little Rock Christian Academy", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P12_119.md", "sample_n": 1}
+{"evidence_id": "P12_165", "state": "AZ", "issuer": "Gilbert Christian Schools", "product": "ChatGPT", "evidence": "Student", "profile": "evidence/P12_165.md", "sample_n": 1}
+{"evidence_id": "P12_108", "state": "CO", "issuer": "Lutheran High School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P12_108.md", "sample_n": 1}
+{"evidence_id": "P12_256", "state": "DE", "issuer": "St. Andrew’s School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P12_256.md", "sample_n": 1}
+{"evidence_id": "P12_256", "state": "DE", "issuer": "St. Andrew’s School", "product": "Grammarly", "evidence": "Example", "profile": "evidence/P12_256.md", "sample_n": 1}
+{"evidence_id": "P12_256", "state": "DE", "issuer": "St. Andrew’s School", "product": "Google Translate", "evidence": "Example", "profile": "evidence/P12_256.md", "sample_n": 1}
+{"evidence_id": "P12_160", "state": "MD", "issuer": "The Catholic High School of Baltimore", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P12_160.md", "sample_n": 1}
+{"evidence_id": "P12_160", "state": "MD", "issuer": "The Catholic High School of Baltimore", "product": "DALL-E", "evidence": "Example", "profile": "evidence/P12_160.md", "sample_n": 1}
+{"evidence_id": "P12_160", "state": "MD", "issuer": "The Catholic High School of Baltimore", "product": "Suno", "evidence": "Example", "profile": "evidence/P12_160.md", "sample_n": 1}
+{"evidence_id": "P12_007", "state": "MD", "issuer": "Springdale Preparatory School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P12_007.md", "sample_n": 1}
+{"evidence_id": "P12_010", "state": "MD", "issuer": "Saint James School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P12_010.md", "sample_n": 1}
+{"evidence_id": "P12_132", "state": "ME", "issuer": "Foxcroft Academy", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P12_132.md", "sample_n": 1}
+{"evidence_id": "P12_180", "state": "MI", "issuer": "West Catholic High School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P12_180.md", "sample_n": 1}
+{"evidence_id": "P12_133", "state": "NH", "issuer": "Holderness School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P12_133.md", "sample_n": 1}
+{"evidence_id": "P12_208", "state": "NH", "issuer": "Dublin School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P12_208.md", "sample_n": 1}
+{"evidence_id": "P12_208", "state": "NH", "issuer": "Dublin School", "product": "Grammarly", "evidence": "Example", "profile": "evidence/P12_208.md", "sample_n": 1}
+{"evidence_id": "P12_208", "state": "NH", "issuer": "Dublin School", "product": "Google Translate", "evidence": "Example", "profile": "evidence/P12_208.md", "sample_n": 1}
+{"evidence_id": "P12_130", "state": "NM", "issuer": "Santa Fe Preparatory School", "product": "Gemini", "evidence": "Student", "profile": "evidence/P12_130.md", "sample_n": 1}
+{"evidence_id": "P12_130", "state": "NM", "issuer": "Santa Fe Preparatory School", "product": "NotebookLM", "evidence": "Student", "profile": "evidence/P12_130.md", "sample_n": 1}
+{"evidence_id": "P12_008", "state": "OH", "issuer": "St. Andrew–St. Elizabeth Ann Seton Catholic School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P12_008.md", "sample_n": 1}
+{"evidence_id": "P12_205", "state": "SD", "issuer": "Freeman Academy", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P12_205.md", "sample_n": 1}
+{"evidence_id": "P12_100", "state": "VA", "issuer": "Wakefield School", "product": "Grammarly", "evidence": "Student", "profile": "evidence/P12_100.md", "sample_n": 1}
+{"evidence_id": "P12_115", "state": "VA", "issuer": "Smith Mountain Lake Christian Academy", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P12_115.md", "sample_n": 1}
+{"evidence_id": "P12_115", "state": "VA", "issuer": "Smith Mountain Lake Christian Academy", "product": "Photomath", "evidence": "Example", "profile": "evidence/P12_115.md", "sample_n": 1}
+{"evidence_id": "P12_115", "state": "VA", "issuer": "Smith Mountain Lake Christian Academy", "product": "Wolfram Alpha", "evidence": "Example", "profile": "evidence/P12_115.md", "sample_n": 1}
+{"evidence_id": "P12_162", "state": "VA", "issuer": "Foxcroft School", "product": "Claude", "evidence": "Example", "profile": "evidence/P12_162.md", "sample_n": 1}
+{"evidence_id": "P12_162", "state": "VA", "issuer": "Foxcroft School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P12_162.md", "sample_n": 1}
+{"evidence_id": "P12_162", "state": "VA", "issuer": "Foxcroft School", "product": "Gemini", "evidence": "Example", "profile": "evidence/P12_162.md", "sample_n": 1}
+{"evidence_id": "P12_106", "state": "VT", "issuer": "Rice Memorial High School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P12_106.md", "sample_n": 1}
+{"evidence_id": "P12_106", "state": "VT", "issuer": "Rice Memorial High School", "product": "Gemini", "evidence": "Example", "profile": "evidence/P12_106.md", "sample_n": 1}
+{"evidence_id": "P12_106", "state": "VT", "issuer": "Rice Memorial High School", "product": "Copilot", "evidence": "Example", "profile": "evidence/P12_106.md", "sample_n": 1}
+{"evidence_id": "P12_106", "state": "VT", "issuer": "Rice Memorial High School", "product": "Grammarly", "evidence": "Example", "profile": "evidence/P12_106.md", "sample_n": 1}
+{"evidence_id": "P12_191", "state": "WV", "issuer": "Madonna High School", "product": "ChatGPT", "evidence": "Student", "profile": "evidence/P12_191.md", "sample_n": 1}
+{"evidence_id": "P13_014", "state": "AL", "issuer": "Oakwood Adventist Academy", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P13_014.md", "sample_n": 1}
+{"evidence_id": "P13_056", "state": "CT", "issuer": "Emmanuel Christian Academy", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P13_056.md", "sample_n": 1}
+{"evidence_id": "P13_056", "state": "CT", "issuer": "Emmanuel Christian Academy", "product": "Bard", "evidence": "Example", "profile": "evidence/P13_056.md", "sample_n": 1}
+{"evidence_id": "P13_056", "state": "CT", "issuer": "Emmanuel Christian Academy", "product": "Claude", "evidence": "Example", "profile": "evidence/P13_056.md", "sample_n": 1}
+{"evidence_id": "P13_080", "state": "CT", "issuer": "The Loomis Chaffee School", "product": "Copilot", "evidence": "Student", "profile": "evidence/P13_080.md", "sample_n": 1}
+{"evidence_id": "P13_080", "state": "CT", "issuer": "The Loomis Chaffee School", "product": "Flint", "evidence": "Student", "profile": "evidence/P13_080.md", "sample_n": 1}
+{"evidence_id": "P13_080", "state": "CT", "issuer": "The Loomis Chaffee School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P13_080.md", "sample_n": 1}
+{"evidence_id": "P13_080", "state": "CT", "issuer": "The Loomis Chaffee School", "product": "Google Translate", "evidence": "Example", "profile": "evidence/P13_080.md", "sample_n": 1}
+{"evidence_id": "P13_080", "state": "CT", "issuer": "The Loomis Chaffee School", "product": "Grammarly", "evidence": "Example", "profile": "evidence/P13_080.md", "sample_n": 1}
+{"evidence_id": "P13_023", "state": "IA", "issuer": "Wahlert Catholic High School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P13_023.md", "sample_n": 1}
+{"evidence_id": "P13_473", "state": "KY", "issuer": "Sacred Heart Model School", "product": "MagicSchool", "evidence": "Example", "profile": "evidence/P13_473.md", "sample_n": 1}
+{"evidence_id": "P13_138", "state": "MN", "issuer": "Benilde-St. Margaret’s School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P13_138.md", "sample_n": 1}
+{"evidence_id": "P13_138", "state": "MN", "issuer": "Benilde-St. Margaret’s School", "product": "Gemini", "evidence": "Example", "profile": "evidence/P13_138.md", "sample_n": 1}
+{"evidence_id": "P13_142", "state": "MN", "issuer": "Unity Catholic High School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P13_142.md", "sample_n": 1}
+{"evidence_id": "P13_008", "state": "MO", "issuer": "Mary Institute and Saint Louis Country Day School", "product": "Flint", "evidence": "Student", "profile": "evidence/P13_008.md", "sample_n": 1}
+{"evidence_id": "P13_008", "state": "MO", "issuer": "Mary Institute and Saint Louis Country Day School", "product": "Flint", "evidence": "Staff", "profile": "evidence/P13_008.md", "sample_n": 1}
+{"evidence_id": "P13_034", "state": "MO", "issuer": "St. Stanislaus School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P13_034.md", "sample_n": 1}
+{"evidence_id": "P13_034", "state": "MO", "issuer": "St. Stanislaus School", "product": "Bard", "evidence": "Example", "profile": "evidence/P13_034.md", "sample_n": 1}
+{"evidence_id": "P13_034", "state": "MO", "issuer": "St. Stanislaus School", "product": "DALL-E", "evidence": "Example", "profile": "evidence/P13_034.md", "sample_n": 1}
+{"evidence_id": "P13_034", "state": "MO", "issuer": "St. Stanislaus School", "product": "Midjourney", "evidence": "Example", "profile": "evidence/P13_034.md", "sample_n": 1}
+{"evidence_id": "P13_157", "state": "NJ", "issuer": "The Pingry School", "product": "SchoolAI", "evidence": "Student", "profile": "evidence/P13_157.md", "sample_n": 1}
+{"evidence_id": "P13_157", "state": "NJ", "issuer": "The Pingry School", "product": "Padlet", "evidence": "Student", "profile": "evidence/P13_157.md", "sample_n": 1}
+{"evidence_id": "P13_157", "state": "NJ", "issuer": "The Pingry School", "product": "Canva", "evidence": "Student", "profile": "evidence/P13_157.md", "sample_n": 1}
+{"evidence_id": "P13_157", "state": "NJ", "issuer": "The Pingry School", "product": "Book Creator", "evidence": "Student", "profile": "evidence/P13_157.md", "sample_n": 1}
+{"evidence_id": "P13_157", "state": "NJ", "issuer": "The Pingry School", "product": "Adobe Express", "evidence": "Student", "profile": "evidence/P13_157.md", "sample_n": 1}
+{"evidence_id": "P13_157", "state": "NJ", "issuer": "The Pingry School", "product": "Adobe Firefly", "evidence": "Student", "profile": "evidence/P13_157.md", "sample_n": 1}
+{"evidence_id": "P13_157", "state": "NJ", "issuer": "The Pingry School", "product": "Gemini", "evidence": "Student", "profile": "evidence/P13_157.md", "sample_n": 1}
+{"evidence_id": "P13_157", "state": "NJ", "issuer": "The Pingry School", "product": "NotebookLM", "evidence": "Student", "profile": "evidence/P13_157.md", "sample_n": 1}
+{"evidence_id": "P13_007", "state": "NY", "issuer": "Friends Academy", "product": "Gemini", "evidence": "Student", "profile": "evidence/P13_007.md", "sample_n": 1}
+{"evidence_id": "P13_007", "state": "NY", "issuer": "Friends Academy", "product": "NotebookLM", "evidence": "Student", "profile": "evidence/P13_007.md", "sample_n": 1}
+{"evidence_id": "P13_007", "state": "NY", "issuer": "Friends Academy", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P13_007.md", "sample_n": 1}
+{"evidence_id": "P13_007", "state": "NY", "issuer": "Friends Academy", "product": "Gauth", "evidence": "Example", "profile": "evidence/P13_007.md", "sample_n": 1}
+{"evidence_id": "P13_011", "state": "NY", "issuer": "St. Joseph’s Collegiate Institute", "product": "Grammarly", "evidence": "Example", "profile": "evidence/P13_011.md", "sample_n": 1}
+{"evidence_id": "P13_012", "state": "NY", "issuer": "St. Stanislaus Kostka Catholic Academy", "product": "ChatGPT", "evidence": "Denied", "profile": "evidence/P13_012.md", "sample_n": 1}
+{"evidence_id": "P13_169", "state": "OK", "issuer": "Cristo Rey OKC Catholic High School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P13_169.md", "sample_n": 1}
+{"evidence_id": "P13_002", "state": "TN", "issuer": "Westminster Academy", "product": "ChatGPT", "evidence": "Denied", "profile": "evidence/P13_002.md", "sample_n": 1}
+{"evidence_id": "P13_208", "state": "CT", "issuer": "Holy Cross High School", "product": "Soefia Education", "evidence": "Pilot", "profile": "evidence/P13_208.md", "sample_n": 1}
+{"evidence_id": "P13_031", "state": "AL", "issuer": "Kingdom Heights Preparatory School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P13_031.md", "sample_n": 1}
+{"evidence_id": "P13_031", "state": "AL", "issuer": "Kingdom Heights Preparatory School", "product": "Grammarly", "evidence": "Example", "profile": "evidence/P13_031.md", "sample_n": 1}
+{"evidence_id": "P14_290", "state": "CA", "issuer": "Maranatha Christian Schools", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P14_290.md", "sample_n": 1}
+{"evidence_id": "P14_290", "state": "CA", "issuer": "Maranatha Christian Schools", "product": "Grammarly", "evidence": "Example", "profile": "evidence/P14_290.md", "sample_n": 1}
+{"evidence_id": "P14_401", "state": "GA", "issuer": "Central Fellowship Christian Academy", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P14_401.md", "sample_n": 1}
+{"evidence_id": "P14_401", "state": "GA", "issuer": "Central Fellowship Christian Academy", "product": "DALL-E 2", "evidence": "Example", "profile": "evidence/P14_401.md", "sample_n": 1}
+{"evidence_id": "P14_401", "state": "GA", "issuer": "Central Fellowship Christian Academy", "product": "Midjourney", "evidence": "Example", "profile": "evidence/P14_401.md", "sample_n": 1}
+{"evidence_id": "P14_086", "state": "HI", "issuer": "Hawai‘i Preparatory Academy", "product": "MagicSchool", "evidence": "Staff", "profile": "evidence/P14_086.md", "sample_n": 1}
+{"evidence_id": "P14_086", "state": "HI", "issuer": "Hawai‘i Preparatory Academy", "product": "MagicSchool", "evidence": "Student", "profile": "evidence/P14_086.md", "sample_n": 1}
+{"evidence_id": "P14_289", "state": "HI", "issuer": "Montessori School of Maui", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P14_289.md", "sample_n": 1}
+{"evidence_id": "P14_115", "state": "MA", "issuer": "The Academy at Charlemont", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P14_115.md", "sample_n": 1}
+{"evidence_id": "P14_115", "state": "MA", "issuer": "The Academy at Charlemont", "product": "Gemini", "evidence": "Example", "profile": "evidence/P14_115.md", "sample_n": 1}
+{"evidence_id": "P14_115", "state": "MA", "issuer": "The Academy at Charlemont", "product": "Copilot", "evidence": "Example", "profile": "evidence/P14_115.md", "sample_n": 1}
+{"evidence_id": "P14_282", "state": "MT", "issuer": "Stillwater Christian School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P14_282.md", "sample_n": 1}
+{"evidence_id": "P14_076", "state": "NJ", "issuer": "Blair Academy", "product": "Flint", "evidence": "Student", "profile": "evidence/P14_076.md", "sample_n": 1}
+{"evidence_id": "P14_076", "state": "NJ", "issuer": "Blair Academy", "product": "Flint", "evidence": "Staff", "profile": "evidence/P14_076.md", "sample_n": 1}
+{"evidence_id": "P14_076", "state": "NJ", "issuer": "Blair Academy", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P14_076.md", "sample_n": 1}
+{"evidence_id": "P14_286", "state": "NJ", "issuer": "Princeton Day School", "product": "Canva", "evidence": "Student", "profile": "evidence/P14_286.md", "sample_n": 1}
+{"evidence_id": "P14_286", "state": "NJ", "issuer": "Princeton Day School", "product": "Adobe Creative Suite", "evidence": "Student", "profile": "evidence/P14_286.md", "sample_n": 1}
+{"evidence_id": "P14_286", "state": "NJ", "issuer": "Princeton Day School", "product": "Gemini", "evidence": "Student", "profile": "evidence/P14_286.md", "sample_n": 1}
+{"evidence_id": "P14_118", "state": "TN", "issuer": "St. Andrew’s-Sewanee School", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P14_118.md", "sample_n": 1}
+{"evidence_id": "P14_011", "state": "VT", "issuer": "The Sharon Academy", "product": "ChatGPT", "evidence": "Example", "profile": "evidence/P14_011.md", "sample_n": 1}

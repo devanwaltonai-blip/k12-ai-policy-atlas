@@ -1,0 +1,9 @@
+*
+!*.md
+!*/
+!docs/data/*.jsonl
+!docs/data/*.txt
+!docs/index.html
+!docs/.nojekyll
+!.gitignore
+!validate.py
