@@ -44,7 +44,7 @@ Run `python validate.py` to check file counts, identifiers, cross-references and
 
 ## Citation and reuse
 
-Walton, D. (2026). K–12 AI Policy Atlas (Version 7.0.0) [Data set]. Zenodo. https://github.com/devanwaltonai-blip/k12-ai-policy-atlas/releases/tag/v7.0.0
+Walton, D. (2026). K–12 AI Policy Atlas (Version 7.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25078102
 
 [Devan Walton, ORCID 0009-0009-4905-7976](https://orcid.org/0009-0009-4905-7976) · [Citation metadata](CITATION.cff) · [Reuse terms](LICENSE.md)
 
