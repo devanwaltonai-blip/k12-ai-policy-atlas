@@ -1,12 +1,18 @@
 # K–12 AI Policy Atlas
 
-[**Explore the interactive atlas**](https://devanwaltonai-blip.github.io/k12-ai-policy-atlas/) · [Browse all 50 states](States.md) · [Vendor records](Agreements.md) · [Methods and data dictionary](Methods.md) · [Download ZIP](https://github.com/devanwaltonai-blip/k12-ai-policy-atlas/archive/refs/heads/main.zip)
+[Explore the Atlas](https://devanwaltonai-blip.github.io/k12-ai-policy-atlas/) · [Download edition 7](docs/edition-7/atlas-edition-7.zip) · [Review the methods](docs/edition-7/methods.txt) · [Cite the dataset](#citation-and-reuse)
 
-What can students use? Who decides? What did a school actually buy? This December 9, 2026 snapshot connects **1,183 US K–12 institutions** to school handbooks, district rules, classroom guidance, product lists and procurement documents. It includes **869 public and 314 private institutions**, including 54 rural private schools.
+How much can a district policy tell us about what students may do with AI? Edition 7 connects 2,486 U.S. K–12 institutions across 50 states to 1,004 source reviews. A companion collection codes 2,060 vendor PDFs for document type, subscriber identity, model-training terms, and pricing.
 
-The [Princeton Day School review](evidence/P14_286.md) illustrates why the distinctions matter. Gemini appears on the approved list for ages 13 and up. Students still need teacher permission, documentation and citations. [Stillwater Christian School](evidence/P14_282.md) credits ChatGPT for help drafting a policy that limits students to vetted tools. That credit alone cannot establish student access.
+At [Princeton Day School](evidence/P14_286.md), Gemini is listed for students aged 13 and up, and its use still requires teacher permission and documentation. In the procurement records, a TalkingPoints contract for Ithaca names the purchasing cooperative and specifies a per-student price. These are different kinds of evidence about access to AI. [Explore vendor evidence](https://devanwaltonai-blip.github.io/k12-ai-policy-atlas/#vendor)
 
-## Download and analyze
+## Research edition 7
+
+The [dataset ZIP](docs/edition-7/atlas-edition-7.zip) contains the analysis tables, codebook, independent model decisions, adjudication notes, verification software and documentation. The models agreed on 8,042 of 8,240 field decisions. All 198 disagreements were checked against the source pages. Read the [disagreement table](docs/edition-7/disagreements.csv) for both original answers and the final decision. The directory includes 2,172 public and 314 private institutions. Institutions can share a review. Deliberate selection and document availability limit national prevalence estimates.
+
+## December 9 wiki snapshot
+
+The following standalone tables and profiles preserve the initial 1,183-institution edition. The [live directory](https://devanwaltonai-blip.github.io/k12-ai-policy-atlas/#schools) and edition 7 ZIP contain the expanded collection.
 
 | File | Rows | Unit |
 |---|---:|---|
@@ -36,14 +42,12 @@ print(len(rural), len(texts))
 
 Run `python validate.py` to check file counts, identifiers, cross-references and local wiki links.
 
-## Interpretation
-
-Schools were selected deliberately, with a preference for publicly available evidence. This sample cannot establish national prevalence. District guidance can cover several schools, and some evidence applies to just one course. A missing product name leaves access unknown. A signed privacy agreement alone cannot establish a paid purchase or student permission. Check dates and primary sources before relying on a rule.
-
 ## Citation and reuse
 
-Suggested citation — *K–12 AI Policy Atlas*. December 9, 2026 snapshot. https://github.com/devanwaltonai-blip/k12-ai-policy-atlas. Include the commit hash for reproducible work and cite the original documents for individual policy claims.
+Walton, D. (2026). K–12 AI Policy Atlas (Version 7.0.0) [Data set]. Zenodo. https://github.com/devanwaltonai-blip/k12-ai-policy-atlas/releases/tag/v7.0.0
 
-The public edition includes structured records, editorial summaries, short excerpts and links to the original publishers. Full third-party texts and signed PDFs are excluded. Original publishers retain their rights. No blanket license is granted for third-party material.
+[Devan Walton, ORCID 0009-0009-4905-7976](https://orcid.org/0009-0009-4905-7976) · [Citation metadata](CITATION.cff) · [Reuse terms](LICENSE.md)
 
-[Report a correction](https://github.com/devanwaltonai-blip/k12-ai-policy-atlas/issues/new) with a school or evidence ID, the source URL, the effective date and the specific change. Please omit personal student information.
+Devan Walton’s original Atlas data, annotations, and guides are licensed under CC BY 4.0. Third-party policies, excerpts, and vendor materials retain their existing rights.
+
+[Submit a correction](https://github.com/devanwaltonai-blip/k12-ai-policy-atlas/issues/new) with the record ID, public source, page, and effective date when available.

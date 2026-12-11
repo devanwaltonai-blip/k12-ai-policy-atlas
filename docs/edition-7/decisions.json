@@ -1,0 +1,1982 @@
+[
+  {
+    "case": "V024",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 3",
+    "source_note": "The New York rider names Liverpool and the vendor as privacy parties and ties its effective date to the rider signatures. No separate subscribing school or dated order appears.",
+    "url": "https://sdpc.a4l.org/agreements/2024-12-30_12344_100_signed_agreement_file.pdf"
+  },
+  {
+    "case": "V025",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 27, 28",
+    "source_note": "The base agreement moves from a data-disposition directive directly to security requirements, with no subscriber exhibit or order elsewhere.",
+    "url": "https://sdpc.a4l.org/agreements/2025-06-30_12722_918_signed_agreement_file.pdf"
+  },
+  {
+    "case": "V031",
+    "field": "genre",
+    "openai": "other or mixed",
+    "google": "privacy agreement or rider",
+    "final_label": "other or mixed",
+    "evidence_pages": "1, 2",
+    "source_note": "The two-page Exhibit L is a standalone public disclosure about the contractor's handling of data and the procedure for correcting records.",
+    "url": "https://sdpc.a4l.org/supplemental_info/776846_4893_18042supplemental_info.pdf"
+  },
+  {
+    "case": "V032",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "organization only",
+    "evidence_pages": "22",
+    "source_note": "Green Bay Area Public School District is entered in the accepting school's name field. The adjacent signature and date lines are empty.",
+    "url": "https://sdpc.a4l.org/agreements/2025-10-08_1102_10819_signed_agreement_file.pdf"
+  },
+  {
+    "case": "V036",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "21",
+    "source_note": "The provider has signed the offer. The separate subscriber section below it has blank signature, date and LEA fields.",
+    "url": "https://sdpc.a4l.org/agreements/2025-06-17_1083_204_signed_agreement_file.pdf"
+  },
+  {
+    "case": "V043",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "1",
+    "source_note": "Iron County School District is the originating party and the adopting district and date fields are empty.",
+    "url": "https://sdpc.a4l.org/addendums/636784_6583_14023.pdf"
+  },
+  {
+    "case": "V045",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 26, 27",
+    "source_note": "The opening privacy parties and consecutive exhibits D and F establish no adopting organization. No subscription order appears.",
+    "url": "https://sdpc.a4l.org/agreements/2024-10-14_12722_13901_signed_agreement_file.pdf"
+  },
+  {
+    "case": "V045",
+    "field": "training",
+    "openai": "affirmative practice or restriction",
+    "google": "no explicit statement located",
+    "final_label": "no explicit statement located",
+    "evidence_pages": "3, 4, 20, 36",
+    "source_note": "The training provisions cover staff confidentiality. The separate AI provisions concern detection of AI-generated assignments and feedback.",
+    "url": "https://sdpc.a4l.org/agreements/2024-10-14_12722_13901_signed_agreement_file.pdf"
+  },
+  {
+    "case": "V050",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "31",
+    "source_note": "The general offer identifies the originating agency but the subscriber's organization and date fields are empty.",
+    "url": "https://sdpc.a4l.org/agreements/2024-03-27_3170_100_signed_agreement_file.pdf"
+  },
+  {
+    "case": "V053",
+    "field": "training",
+    "openai": "affirmative practice or restriction",
+    "google": "no explicit statement located",
+    "final_label": "no explicit statement located",
+    "evidence_pages": "1, 23, 24",
+    "source_note": "The MagicSchool DPA and its offer regulate data use. Examining the document and searching the available page layers yielded no explicit user-data model-training clause.",
+    "url": "https://sdpc.a4l.org/agreements/2025-06-02_3001_15589_signed_agreement_file.pdf"
+  },
+  {
+    "case": "V054",
+    "field": "training",
+    "openai": "affirmative practice or restriction",
+    "google": "no explicit statement located",
+    "final_label": "no explicit statement located",
+    "evidence_pages": "9",
+    "source_note": "The service description says EnlightenAI learns educators' grading styles and rubrics to personalize feedback. It specifies no training of model weights or use of those records for model development.",
+    "url": "https://sdpc.a4l.org/agreements/2024-12-06_1719_14137_signed_agreement_file.pdf"
+  },
+  {
+    "case": "V055",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "1",
+    "source_note": "Ceres Unified appears as the original party. The separate subscribing LEA, school district and date lines are unfilled.",
+    "url": "https://sdpc.a4l.org/addendums/905386_2561_63.pdf"
+  },
+  {
+    "case": "V057",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "organization only",
+    "evidence_pages": "10",
+    "source_note": "Exhibit B lists component and other subscribing school districts under the cooperative service agreements. It supplies no dates for the listed subscribers.",
+    "url": "https://sdpc.a4l.org/agreements/2025-01-08_12870_13876_signed_agreement_file.pdf"
+  },
+  {
+    "case": "V074",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "20",
+    "source_note": "Fremont Unified appears in the original-party clause. The adopting LEA, school district and signature date fields are blank.",
+    "url": "https://sdpc.a4l.org/agreements/2026-05-18_1626_204_signed_agreement_file.pdf"
+  },
+  {
+    "case": "V079",
+    "field": "subscriber",
+    "openai": "organization and date",
+    "google": "organization only",
+    "final_label": "organization only",
+    "evidence_pages": "1",
+    "source_note": "The accepting organization is Mena Public Schools. Its printed acceptance date has a five-digit year.",
+    "url": "https://sdpc.a4l.org/addendums/669462_11640_918.pdf"
+  },
+  {
+    "case": "V085",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 18, 19",
+    "source_note": "The file goes from the disposition directive to security requirements. The rest of the base agreement supplies no executed subscription.",
+    "url": "https://sdpc.a4l.org/agreements/2024-12-01_9644_13876_signed_agreement_file.pdf"
+  },
+  {
+    "case": "V085",
+    "field": "training",
+    "openai": "affirmative practice or restriction",
+    "google": "no explicit statement located",
+    "final_label": "no explicit statement located",
+    "evidence_pages": "28, 29",
+    "source_note": "The New York exhibit calls for personnel with data access to receive legal and privacy training.",
+    "url": "https://sdpc.a4l.org/agreements/2024-12-01_9644_13876_signed_agreement_file.pdf"
+  },
+  {
+    "case": "V101",
+    "field": "genre",
+    "openai": "other or mixed",
+    "google": "privacy agreement or rider",
+    "final_label": "other or mixed",
+    "evidence_pages": "1, 2, 3",
+    "source_note": "The packet begins with a Google Workspace service renewal and includes the underlying Erie 1 BOCES regional agreement.",
+    "url": "https://sdpc.a4l.org/supplemental_info/2024-09-05_13045_5385_supplemental_info.pdf"
+  },
+  {
+    "case": "V101",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "organization and date",
+    "evidence_pages": "1, 2",
+    "source_note": "The amendment names Erie 1 BOCES as the customer renewing Google Workspace. The customer signed March 29, 2023.",
+    "url": "https://sdpc.a4l.org/supplemental_info/2024-09-05_13045_5385_supplemental_info.pdf"
+  },
+  {
+    "case": "V104",
+    "field": "subscriber",
+    "openai": "organization and date",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "1, 20",
+    "source_note": "The acceptance names an individual and provides a date. The subscriber organization is unidentified.",
+    "url": "https://sdpc.a4l.org/agreements/2024-02-13_3092_13421_signed_agreement_file.pdf"
+  },
+  {
+    "case": "V109",
+    "field": "genre",
+    "openai": "offer or subscription",
+    "google": "other or mixed",
+    "final_label": "other or mixed",
+    "evidence_pages": "1, 2, 4, 8",
+    "source_note": "A Canva order for Cazenovia and its addendum are packaged with a separate district privacy contract and execution page.",
+    "url": "https://sdpc.a4l.org/agreements/2025-07-18_12332_76_signed_agreement_file.pdf"
+  },
+  {
+    "case": "V115",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 4",
+    "source_note": "Liverpool and iCivics sign the data-sharing agreement. The reference to an underlying service agreement does not identify a subscription award or order.",
+    "url": "https://sdpc.a4l.org/supplemental_info/2024-12-30_12344_15999_supplemental_info.pdf"
+  },
+  {
+    "case": "V116",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "3, 16, 17",
+    "source_note": "The original agreement proceeds from a disposition directive to security requirements. There is no separate acceptance or order.",
+    "url": "https://sdpc.a4l.org/agreements/2025-09-26_646_17982_signed_agreement_file.pdf"
+  },
+  {
+    "case": "V120",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "31",
+    "source_note": "The subscriber signature, school district and date fields in the offer are empty.",
+    "url": "https://sdpc.a4l.org/agreements/2025-01-08_10723_100_signed_agreement_file.pdf"
+  },
+  {
+    "case": "V123",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "17",
+    "source_note": "Ceres Unified appears as the original district and the separate subscriber school and signature date are blank.",
+    "url": "https://sdpc.a4l.org/agreements/2026-08-28_2561_13421_signed_agreement_file.pdf"
+  },
+  {
+    "case": "V134",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "3, 16, 17",
+    "source_note": "The base agreement is executed, with consecutive disposition and security exhibits and no subscribing school or order.",
+    "url": "https://sdpc.a4l.org/agreements/2025-04-21_12621_15615_signed_agreement_file.pdf"
+  },
+  {
+    "case": "V136",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 3",
+    "source_note": "Liverpool is a party to an Edpuzzle privacy plan referencing software terms. The signatures execute the privacy plan.",
+    "url": "https://sdpc.a4l.org/agreements/2024-12-30_12344_204_signed_agreement_file.pdf"
+  },
+  {
+    "case": "V145",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "3, 16, 17",
+    "source_note": "The original privacy agreement proceeds from Exhibit D to F and supplies no separate subscriber acceptance.",
+    "url": "https://sdpc.a4l.org/agreements/2026-09-24_497_21253_signed_agreement_file.pdf"
+  },
+  {
+    "case": "V151",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "19",
+    "source_note": "The template names Lafayette County as the originating district. It leaves the adopting district, signature, and date blank.",
+    "url": "https://sdpc.a4l.org/agreements/2024-08-21_2980_12758_signed_agreement_file.pdf"
+  },
+  {
+    "case": "V151",
+    "field": "training",
+    "openai": "affirmative practice or restriction",
+    "google": "no explicit statement located",
+    "final_label": "no explicit statement located",
+    "evidence_pages": "11",
+    "source_note": "The service description says students learn from flashcards, videos and other materials. No explicit training of an AI model with user data was located.",
+    "url": "https://sdpc.a4l.org/agreements/2024-08-21_2980_12758_signed_agreement_file.pdf"
+  },
+  {
+    "case": "V152",
+    "field": "genre",
+    "openai": "other or mixed",
+    "google": "privacy agreement or rider",
+    "final_label": "other or mixed",
+    "evidence_pages": "1, 3, 17, 18",
+    "source_note": "The board action memo, software services contract and separately headed education-law addendum form a procurement packet.",
+    "url": "https://sdpc.a4l.org/agreements/2024-06-04_12631_986_signed_agreement_file.pdf"
+  },
+  {
+    "case": "V152",
+    "field": "subscriber",
+    "openai": "organization and date",
+    "google": "organization only",
+    "final_label": "organization and date",
+    "evidence_pages": "3, 16, 17",
+    "source_note": "The contract names Monroe 1 BOCES acting for Ithaca City School District. The execution page records the regional customer's dated signature.",
+    "url": "https://sdpc.a4l.org/agreements/2024-06-04_12631_986_signed_agreement_file.pdf"
+  },
+  {
+    "case": "V156",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization only",
+    "final_label": "neither established",
+    "evidence_pages": "1, 7",
+    "source_note": "The Port Washington agreement amends privacy terms and identifies a contractor relationship. Its signature block executes the data addendum.",
+    "url": "https://sdpc.a4l.org/agreements/2026-05-22_12703_17211_exhibitb.pdf"
+  },
+  {
+    "case": "V157",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "organization and date",
+    "evidence_pages": "1",
+    "source_note": "Canyons is entered as the school district in the acceptance block, dated May 14, 2025. South Sanpete is the original party.",
+    "url": "https://sdpc.a4l.org/addendums/6574_204_2025-05-14.pdf"
+  },
+  {
+    "case": "V158",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "3, 16, 17",
+    "source_note": "The base DPA goes from its disposition directive to its security exhibit. The file has no subscription order or accepting LEA.",
+    "url": "https://sdpc.a4l.org/agreements/2023-01-31_6870_3981_signed_agreement_file.pdf"
+  },
+  {
+    "case": "V161",
+    "field": "training",
+    "openai": "affirmative practice or restriction",
+    "google": "no explicit statement located",
+    "final_label": "no explicit statement located",
+    "evidence_pages": "38, 39",
+    "source_note": "The New York exhibit requires workforce training on privacy, security and the confidentiality of student data.",
+    "url": "https://sdpc.a4l.org/agreements/2025-09-19_5759_13943_signed_agreement_file.pdf"
+  },
+  {
+    "case": "V171",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "3, 16, 17",
+    "source_note": "The base privacy agreement proceeds from Exhibit D directly to F without a completed subscription or order.",
+    "url": "https://sdpc.a4l.org/agreements/2023-02-27_2923_119_signed_agreement_file.pdf"
+  },
+  {
+    "case": "V179",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "3, 16, 17",
+    "source_note": "Consecutive disposition and security exhibits follow the signed base DPA. No adopting organization or order appears.",
+    "url": "https://sdpc.a4l.org/agreements/2026-10-07_12903_223095_signed_agreement_file.pdf"
+  },
+  {
+    "case": "V186",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "5, 20, 21",
+    "source_note": "The original agreement is signed but moves from Exhibit D to Exhibit F without a subscriber acceptance or order.",
+    "url": "https://sdpc.a4l.org/agreements/2025-07-12_13478_204_signed_agreement_file.pdf"
+  },
+  {
+    "case": "V189",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "17",
+    "source_note": "Ceres Unified appears as the original party in the offer clause. The school district and date fields for the subscriber remain blank.",
+    "url": "https://sdpc.a4l.org/agreements/2023-10-13_2561_14023_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0002",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "48",
+    "source_note": "The subscribing LEA, date and school district fields in Exhibit E are empty.",
+    "url": "https://sdpc.a4l.org/agreements/2025-06-12_3632_10819_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0004",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 16, 17",
+    "source_note": "The base privacy agreement proceeds directly from Exhibit D to Exhibit F. A search of the full PDF found no completed subscription form, order, or roster.",
+    "url": "https://sdpc.a4l.org/agreements/2026-03-25_575_21072_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0004",
+    "field": "training",
+    "openai": "affirmative practice or restriction",
+    "google": "no explicit statement located",
+    "final_label": "no explicit statement located",
+    "evidence_pages": "39, 40, 46, 47, 50",
+    "source_note": "The matched source passages concern workforce or information-security training. The review found no express statement connecting user data to model training.",
+    "url": "https://sdpc.a4l.org/agreements/2026-03-25_575_21072_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0005",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 16, 17",
+    "source_note": "The base privacy agreement proceeds directly from Exhibit D to Exhibit F. A search of the full PDF found no completed subscription form, order, or roster.",
+    "url": "https://sdpc.a4l.org/agreements/2026-10-19_6462_19_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0006",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "48",
+    "source_note": "The form contains a subscriber placeholder and blank organization and date lines.",
+    "url": "https://sdpc.a4l.org/agreements/2025-06-27_10718_12371_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0007",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 16, 17",
+    "source_note": "The base privacy agreement proceeds directly from Exhibit D to Exhibit F. A search of the full PDF found no completed subscription form, order, or roster.",
+    "url": "https://sdpc.a4l.org/agreements/2026-05-26_12371_222141_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0008",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "41",
+    "source_note": "The Illinois general offer has no entries in its subscriber block.",
+    "url": "https://sdpc.a4l.org/agreements/Houghton Mifflin Harcourt_Cumberland CUSD 77_HMHResponses_6421-signed_UPDATED.pdf"
+  },
+  {
+    "case": "R0008",
+    "field": "training",
+    "openai": "affirmative practice or restriction",
+    "google": "no explicit statement located",
+    "final_label": "no explicit statement located",
+    "evidence_pages": "48",
+    "source_note": "The matched source passages concern training materials or service descriptions. The review found no express statement connecting user data to model training.",
+    "url": "https://sdpc.a4l.org/agreements/Houghton Mifflin Harcourt_Cumberland CUSD 77_HMHResponses_6421-signed_UPDATED.pdf"
+  },
+  {
+    "case": "R0009",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "1, 20, 21",
+    "source_note": "The base privacy agreement proceeds directly from Exhibit D to Exhibit F. A search of the full PDF found no completed subscription form, order, or roster.",
+    "url": "https://sdpc.a4l.org/agreements/2026-06-24_7618_17942_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0010",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "1, 16, 17",
+    "source_note": "The base privacy agreement proceeds directly from Exhibit D to Exhibit F. A search of the full PDF found no completed subscription form, order, or roster.",
+    "url": "https://sdpc.a4l.org/agreements/2026-07-21_457_231_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0010",
+    "field": "training",
+    "openai": "affirmative practice or restriction",
+    "google": "no explicit statement located",
+    "final_label": "no explicit statement located",
+    "evidence_pages": "39, 40",
+    "source_note": "The matched source passages concern workforce or information-security training. The review found no express statement connecting user data to model training.",
+    "url": "https://sdpc.a4l.org/agreements/2026-07-21_457_231_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0011",
+    "field": "training",
+    "openai": "affirmative practice or restriction",
+    "google": "no explicit statement located",
+    "final_label": "no explicit statement located",
+    "evidence_pages": "39, 40",
+    "source_note": "The matched source passages concern workforce or information-security training. The review found no express statement connecting user data to model training.",
+    "url": "https://sdpc.a4l.org/agreements/2026-01-21_13045_14517_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0012",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 16, 17",
+    "source_note": "The base privacy agreement proceeds directly from Exhibit D to Exhibit F. A search of the full PDF found no completed subscription form, order, or roster.",
+    "url": "https://sdpc.a4l.org/agreements/2026-03-16_9778_20263_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0015",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 16, 17",
+    "source_note": "The base privacy agreement proceeds directly from Exhibit D to Exhibit F. A search of the full PDF found no completed subscription form, order, or roster.",
+    "url": "https://sdpc.a4l.org/agreements/2026-03-11_4789_20697_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0015",
+    "field": "training",
+    "openai": "affirmative practice or restriction",
+    "google": "no explicit statement located",
+    "final_label": "no explicit statement located",
+    "evidence_pages": "38, 39",
+    "source_note": "The matched source passages concern workforce or information-security training. The review found no express statement connecting user data to model training.",
+    "url": "https://sdpc.a4l.org/agreements/2026-03-11_4789_20697_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0016",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "organization and date",
+    "evidence_pages": "45",
+    "source_note": "The electronic execution record identifies an order between Olentangy Local Schools and Canva and dates the customer-side signature. It accompanies a separate New Jersey privacy agreement.",
+    "url": "https://sdpc.a4l.org/agreements/2025-12-12_13478_76_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0017",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 16, 17",
+    "source_note": "The base privacy agreement proceeds directly from Exhibit D to Exhibit F. A search of the full PDF found no completed subscription form, order, or roster.",
+    "url": "https://sdpc.a4l.org/agreements/2025-12-11_6873_16280_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0018",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 16, 17",
+    "source_note": "The base privacy agreement proceeds directly from Exhibit D to Exhibit F. A search of the full PDF found no completed subscription form, order, or roster.",
+    "url": "https://sdpc.a4l.org/agreements/2025-03-24_1450_18249_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0020",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 17, 18",
+    "source_note": "The base privacy agreement proceeds directly from Exhibit D to Exhibit F. A search of the full PDF found no completed subscription form, order, or roster.",
+    "url": "https://sdpc.a4l.org/agreements/2025-02-16_12873_17942_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0022",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 16, 17",
+    "source_note": "The base privacy agreement proceeds directly from Exhibit D to Exhibit F. A search of the full PDF found no completed subscription form, order, or roster.",
+    "url": "https://sdpc.a4l.org/agreements/2025-06-10_627_14990_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0023",
+    "field": "training",
+    "openai": "affirmative practice or restriction",
+    "google": "no explicit statement located",
+    "final_label": "no explicit statement located",
+    "evidence_pages": "34, 35",
+    "source_note": "The matched source passages concern workforce or information-security training. The review found no express statement connecting user data to model training.",
+    "url": "https://sdpc.a4l.org/agreements/2024-10-30_481_16429_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0025",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 16, 17",
+    "source_note": "The base privacy agreement proceeds directly from Exhibit D to Exhibit F. A search of the full PDF found no completed subscription form, order, or roster.",
+    "url": "https://sdpc.a4l.org/agreements/2025-01-09_5087_16901_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0025",
+    "field": "training",
+    "openai": "affirmative practice or restriction",
+    "google": "no explicit statement located",
+    "final_label": "no explicit statement located",
+    "evidence_pages": "34, 35",
+    "source_note": "The matched source passages concern workforce or information-security training. The review found no express statement connecting user data to model training.",
+    "url": "https://sdpc.a4l.org/agreements/2025-01-09_5087_16901_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0027",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "33",
+    "source_note": "The subscribing LEA, date and delivery fields in the general offer are blank.",
+    "url": "https://sdpc.a4l.org/agreements/2025-02-11_1102_100_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0028",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "organization only",
+    "evidence_pages": "1",
+    "source_note": "Erie 1 BOCES acts as the regional customer under the master license. The amendment leaves its execution day and month empty. The earlier master-agreement date is a separate event.",
+    "url": "https://sdpc.a4l.org/agreements/2025-10-28_12998_17211_exhibita.pdf"
+  },
+  {
+    "case": "R0031",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "30",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2023-09-25_4498_100_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0032",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 16, 17",
+    "source_note": "The base privacy agreement proceeds directly from Exhibit D to Exhibit F. A search of the full PDF found no completed subscription form, order, or roster.",
+    "url": "https://sdpc.a4l.org/agreements/2025-01-31_9961_14706_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0033",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "30",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2025-03-31_6583_100_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0034",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 29, 30",
+    "source_note": "The base privacy agreement proceeds directly from Exhibit D to Exhibit F. A search of the full PDF found no completed subscription form, order, or roster.",
+    "url": "https://sdpc.a4l.org/agreements/2024-10-07_11640_100_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0035",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 29, 30",
+    "source_note": "The base privacy agreement proceeds directly from Exhibit D to Exhibit F. A search of the full PDF found no completed subscription form, order, or roster.",
+    "url": "https://sdpc.a4l.org/agreements/2025-01-15_11521_100_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0037",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "25",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2026-11-19_13447_20749_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0038",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "22",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2026-04-24_1102_19259_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0038",
+    "field": "training",
+    "openai": "affirmative practice or restriction",
+    "google": "no explicit statement located",
+    "final_label": "no explicit statement located",
+    "evidence_pages": "6, 13, 25, 26, 28, 29",
+    "source_note": "The matched source passages concern features, processing or analytics, workforce or information-security training. The review found no express statement connecting user data to model training.",
+    "url": "https://sdpc.a4l.org/agreements/2026-04-24_1102_19259_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0039",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "18",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2025-04-01_2274_15_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0040",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "25",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2026-04-14_6935_21651_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0045",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "25",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2026-02-03_6605_63_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0046",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "17",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2025-09-11_2561_19849_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0048",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "19",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2025-06-30_3039_204_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0049",
+    "field": "training",
+    "openai": "affirmative practice or restriction",
+    "google": "no explicit statement located",
+    "final_label": "no explicit statement located",
+    "evidence_pages": "17, 27",
+    "source_note": "The matched source passages concern features, processing or analytics. The review found no express statement connecting user data to model training.",
+    "url": "https://sdpc.a4l.org/agreements/2025-10-23_12985_18257_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0051",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 19, 20",
+    "source_note": "The base privacy agreement proceeds directly from Exhibit D to Exhibit F. A search of the full PDF found no completed subscription form, order, or roster.",
+    "url": "https://sdpc.a4l.org/agreements/2026-02-12_1626_918_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0053",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "17",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/PearDeck_LemontHS210.pdf"
+  },
+  {
+    "case": "R0056",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "17",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/Pear Deck Agreement.pdf"
+  },
+  {
+    "case": "R0059",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "17",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/PearDeck_SycamoreCUSD427.pdf"
+  },
+  {
+    "case": "R0060",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "17",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/PearDeck_Wilmette39.pdf"
+  },
+  {
+    "case": "R0061",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 16, 17",
+    "source_note": "The base privacy agreement proceeds directly from Exhibit D to Exhibit F. A search of the full PDF found no completed subscription form, order, or roster.",
+    "url": "https://sdpc.a4l.org/agreements/2024-02-14_8278_14706_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0063",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 16, 17",
+    "source_note": "The base privacy agreement proceeds directly from Exhibit D to Exhibit F. A search of the full PDF found no completed subscription form, order, or roster.",
+    "url": "https://sdpc.a4l.org/agreements/2023-07-26_421_918_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0065",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 16, 17",
+    "source_note": "The base privacy agreement proceeds directly from Exhibit D to Exhibit F. A search of the full PDF found no completed subscription form, order, or roster.",
+    "url": "https://sdpc.a4l.org/agreements/2022-12-29_1520_12332_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0070",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "19",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2026-10-29_3039_357_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0071",
+    "field": "training",
+    "openai": "affirmative practice or restriction",
+    "google": "no explicit statement located",
+    "final_label": "no explicit statement located",
+    "evidence_pages": "11",
+    "source_note": "The Khan Academy service description mentions AI-enabled tools and research on use of services. The full-document search located no explicit model-training provision.",
+    "url": "https://sdpc.a4l.org/agreements/2024-04-09_4_15_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0072",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 16, 17",
+    "source_note": "The base privacy agreement proceeds directly from Exhibit D to Exhibit F. A search of the full PDF found no completed subscription form, order, or roster.",
+    "url": "https://sdpc.a4l.org/agreements/WeVideo_DedhamMA_Post.pdf"
+  },
+  {
+    "case": "R0075",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "17",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2026-06-04_1690_13901_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0076",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "1, 4, 17",
+    "source_note": "The school and contractor execute a privacy rider with a bill-of-rights exhibit. The file contains no separate subscriber acceptance or order.",
+    "url": "https://sdpc.a4l.org/agreements/2025-10-23_12985_3729_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0078",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "17",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2024-05-06_6326_918_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0079",
+    "field": "training",
+    "openai": "affirmative practice or restriction",
+    "google": "no explicit statement located",
+    "final_label": "no explicit statement located",
+    "evidence_pages": "4, 9, 12, 14, 16, 17, 21",
+    "source_note": "The matched source passages concern workforce or information-security training. The review found no express statement connecting user data to model training.",
+    "url": "https://sdpc.a4l.org/agreements/2026-01-27_12527_13428_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0080",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 22, 23",
+    "source_note": "Kent ISD appears as an original DPA party. Exhibits D and F are consecutive and no subscription instrument or adopting agency is identified.",
+    "url": "https://sdpc.a4l.org/agreements/2025-12-02_13447_15589_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0082",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 3, 17, 18",
+    "source_note": "This Khan Academy instrument is a privacy addendum. Exhibit E is a parents’ bill of rights and identifies no subscribing school.",
+    "url": "https://sdpc.a4l.org/agreements/2026-03-04_12365_15999_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0083",
+    "field": "training",
+    "openai": "affirmative practice or restriction",
+    "google": "no explicit statement located",
+    "final_label": "no explicit statement located",
+    "evidence_pages": "23",
+    "source_note": "The matched source passages concern features, processing or analytics. The review found no express statement connecting user data to model training.",
+    "url": "https://sdpc.a4l.org/agreements/2026-11-10_5782_13901_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0085",
+    "field": "training",
+    "openai": "affirmative practice or restriction",
+    "google": "no explicit statement located",
+    "final_label": "no explicit statement located",
+    "evidence_pages": "11",
+    "source_note": "The matched source passages concern features, processing or analytics. The review found no express statement connecting user data to model training.",
+    "url": "https://sdpc.a4l.org/agreements/2024-07-24_2964_1851_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0087",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "17",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2026-04-28_2561_63_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0088",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "17",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2026-08-31_2561_223173_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0091",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "19",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2025-07-09_3816_918_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0092",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 16, 17",
+    "source_note": "The base privacy agreement proceeds directly from Exhibit D to Exhibit F. A search of the full PDF found no completed subscription form, order, or roster.",
+    "url": "https://sdpc.a4l.org/agreements/2024-06-04_476_357_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0093",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "17",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2024-05-22_6283_15589_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0095",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "19",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2026-01-14_3039_76_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0096",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "19",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2024-08-28_3092_12758_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0097",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "19",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2025-10-23_3626_3729_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0098",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "19",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2025-10-27_3198_119_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0099",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "19",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2024-10-08_3051_3286_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0100",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "17",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/IL_NDPA_V1a_TalkingPoints_CUSD50 - Updated (1).pdf"
+  },
+  {
+    "case": "R0107",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "19",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2025-09-26_3093_14101_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0109",
+    "field": "subscriber",
+    "openai": "organization and date",
+    "google": "neither established",
+    "final_label": "organization and date",
+    "evidence_pages": "1, 22",
+    "source_note": "The Canva for Education order names Fort Schools and has a customer signature dated June 28, 2024. The attached privacy exhibit has blank subscriber fields.",
+    "url": "https://sdpc.a4l.org/agreements/2024-07-08_1082_11986_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0111",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "17",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2022-09-28_5784_12758_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0113",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization only",
+    "final_label": "neither established",
+    "evidence_pages": "17",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2025-03-05_6141_13428_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0114",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "19",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2026-12-02_3377_15615_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0114",
+    "field": "training",
+    "openai": "affirmative practice or restriction",
+    "google": "no explicit statement located",
+    "final_label": "no explicit statement located",
+    "evidence_pages": "11",
+    "source_note": "The matched source passages concern model development with unspecified data. The review found no express statement connecting user data to model training.",
+    "url": "https://sdpc.a4l.org/agreements/2026-12-02_3377_15615_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0115",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "19",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/addendums/830408_3110_119.pdf"
+  },
+  {
+    "case": "R0116",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "17",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2023-08-16_2224_204_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0123",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 19, 20",
+    "source_note": "Westerly signs the main privacy agreement. The file proceeds from a data disposition directive to the security exhibit and contains no separate subscription order or acceptance.",
+    "url": "https://sdpc.a4l.org/agreements/2024-12-02_2923_15261_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0124",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "20",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/Quill_WCCUSD_CSDPA_V2_1.pdf"
+  },
+  {
+    "case": "R0126",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "19",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/addendums/698123_10718_12758.pdf"
+  },
+  {
+    "case": "R0133",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "17",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2024-02-28_1972_13876_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0135",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "17",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2024-03-12_6583_14023_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0136",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "17",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/Canva_SRCS_CA_NDPA_V1_Fully_Executed.pdf"
+  },
+  {
+    "case": "R0138",
+    "field": "training",
+    "openai": "affirmative practice or restriction",
+    "google": "no explicit statement located",
+    "final_label": "no explicit statement located",
+    "evidence_pages": "10, 21",
+    "source_note": "The Quizizz service exhibit describes learning activities, and the modifications exhibit records no additional terms. No explicit user-data model-training provision was located.",
+    "url": "https://sdpc.a4l.org/agreements/2023-08-28_4520_918_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0139",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "17",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2023-12-11_2561_119_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0140",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "17",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2023-09-01_2561_13421_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0141",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization only",
+    "final_label": "neither established",
+    "evidence_pages": "17",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2024-01-05_4326_13876_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0145",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "17",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2024-03-25_1957_13428_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0152",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "17",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2024-08-21_11542_12758_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0153",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "17",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2023-02-23_6606_12332_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0155",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "17",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/[Updated]UT_NDPA_V1 - Quizizz (1).pdf"
+  },
+  {
+    "case": "R0157",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "17",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2024-01-22_6968_13421_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0158",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "organization only",
+    "evidence_pages": "17",
+    "source_note": "Maria Montessori Academy appears in the school district field. The subscriber signature and date fields are empty.",
+    "url": "https://sdpc.a4l.org/agreements/2026-02-03_6947_13428_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0159",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "17",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2024-04-25_6597_13428_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0165",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "17",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2025-05-01_6607_16429_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0166",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "17",
+    "source_note": "The subscriber section on this page has no completed organization or acceptance date.",
+    "url": "https://sdpc.a4l.org/agreements/2024-10-16_4986_3729_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0168",
+    "field": "subscriber",
+    "openai": "organization and date",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "19",
+    "source_note": "The adopting signature and date are present, but the subscribing LEA line is empty and the file does not identify its organization.",
+    "url": "https://sdpc.a4l.org/agreements/Formative_1.pdf"
+  },
+  {
+    "case": "R0172",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 11, 17",
+    "source_note": "Magic School and a district are parties to the privacy addendum. Its additional privacy disclosures provide no completed subscription form.",
+    "url": "https://sdpc.a4l.org/agreements/2025-02-28_12870_15589_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0173",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 17, 18",
+    "source_note": "The privacy rider and signature certificate concern a district-contractor privacy instrument. They supply no named subscriber or subscription order.",
+    "url": "https://sdpc.a4l.org/agreements/2025-10-23_12985_14023_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0175",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 17, 18",
+    "source_note": "The instrument identifies a privacy-agreement party. Its exhibit E specifies data-security requirements and contains no subscriber acceptance.",
+    "url": "https://sdpc.a4l.org/agreements/2023-01-31_3039_134_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0178",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 11, 16, 17",
+    "source_note": "The service description and definitions identify the base privacy relationship. The file ends with a disposition directive and contains no subscriber acceptance.",
+    "url": "https://sdpc.a4l.org/agreements/2024-12-09_10718_15261_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0179",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "16",
+    "source_note": "The General Offer of Privacy Terms has blank subscribing district fields.",
+    "url": "https://sdpc.a4l.org/agreements/NorthStarAcademy_PearDeck_UT_DPA_V2_1.pdf"
+  },
+  {
+    "case": "R0183",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization only",
+    "final_label": "neither established",
+    "evidence_pages": "1",
+    "source_note": "Bethlehem and APEX are identified as the original privacy agreement parties.",
+    "url": "https://sdpc.a4l.org/agreements/2026-08-13_12723_222845_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0184",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "organization only",
+    "evidence_pages": "1",
+    "source_note": "The rider expressly identifies the Greater Southern Tier BOCES purchased license to GoGuardian. No purchase date is given.",
+    "url": "https://sdpc.a4l.org/agreements/2026-09-04_12440_16001_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0187",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "organization only",
+    "evidence_pages": "10",
+    "source_note": "A roster identifies component and other subscribing school districts without subscription dates.",
+    "url": "https://sdpc.a4l.org/agreements/2024-12-18_12870_13421_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0188",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "organization only",
+    "evidence_pages": "10",
+    "source_note": "A roster identifies component and other subscribing school districts without subscription dates.",
+    "url": "https://sdpc.a4l.org/agreements/2024-10-24_12870_10819_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0192",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "organization only",
+    "evidence_pages": "10",
+    "source_note": "A roster identifies component and other subscribing school districts without subscription dates.",
+    "url": "https://sdpc.a4l.org/agreements/2024-12-18_12870_119_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0193",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "organization only",
+    "evidence_pages": "10",
+    "source_note": "A roster identifies component and other subscribing school districts without subscription dates.",
+    "url": "https://sdpc.a4l.org/agreements/2024-12-19_12870_10935_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0194",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1",
+    "source_note": "The opening agreement identifies the educational institution as a privacy-addendum party.",
+    "url": "https://sdpc.a4l.org/agreements/2025-02-27_12868_15589_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0195",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "organization only",
+    "evidence_pages": "10",
+    "source_note": "A roster identifies component and other subscribing school districts without subscription dates.",
+    "url": "https://sdpc.a4l.org/agreements/2024-12-17_12870_13901_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0204",
+    "field": "genre",
+    "openai": "offer or subscription",
+    "google": "privacy agreement or rider",
+    "final_label": "offer or subscription",
+    "evidence_pages": "1, 2, 7",
+    "source_note": "The signed Exhibit E is the principal instrument, with additional terms and a signature audit log.",
+    "url": "https://sdpc.a4l.org/addendums/47566_2561_15.pdf"
+  },
+  {
+    "case": "R0206",
+    "field": "genre",
+    "openai": "privacy agreement or rider",
+    "google": "offer or subscription",
+    "final_label": "offer or subscription",
+    "evidence_pages": "1, 2, 4, 6",
+    "source_note": "The executed general offer is followed by Texas terms, modifications and an audit report.",
+    "url": "https://sdpc.a4l.org/addendums/33708_3632_204.pdf"
+  },
+  {
+    "case": "R0208",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 6",
+    "source_note": "Westhampton Beach UFSD is a party to a supplemental privacy agreement. Its execution page signs that instrument.",
+    "url": "https://sdpc.a4l.org/agreements/2025-12-19_12979_13428_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0211",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 4",
+    "source_note": "The district and provider sign a student data memorandum that references an underlying agreement without documenting a subscription.",
+    "url": "https://sdpc.a4l.org/agreements/Weber Public Schools - UT_Privacy Contract.pdf"
+  },
+  {
+    "case": "R0216",
+    "field": "genre",
+    "openai": "privacy agreement or rider",
+    "google": "other or mixed",
+    "final_label": "other or mixed",
+    "evidence_pages": "1, 4",
+    "source_note": "The PDF consists of the Exhibit B schedule of data elements and its continuation pages.",
+    "url": "https://sdpc.a4l.org/agreements/2025-07-21_11640_14101_exhibitb.pdf"
+  },
+  {
+    "case": "R0222",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "neither established",
+    "evidence_pages": "1, 3",
+    "source_note": "The Weber data-security memorandum identifies its parties and references an underlying agreement. It supplies no subscription evidence.",
+    "url": "https://sdpc.a4l.org/agreements/MoAWeVideo-signed.pdf"
+  },
+  {
+    "case": "R0226",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "1",
+    "source_note": "The district is identified as the agency issuing the parental bill of rights.",
+    "url": "https://sdpc.a4l.org/agreements/2025-03-10_12992_13901_signed_agreement_file.pdf"
+  },
+  {
+    "case": "R0228",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "3",
+    "source_note": "The adopting organization box contains the template placeholder and the school district name and date are blank.",
+    "url": "https://sdpc.a4l.org/addendums/885523_6935_21651.pdf"
+  },
+  {
+    "case": "R0232",
+    "field": "genre",
+    "openai": "privacy agreement or rider",
+    "google": "offer or subscription",
+    "final_label": "offer or subscription",
+    "evidence_pages": "1, 2, 3",
+    "source_note": "The principal instrument is the provider offer and its subscribing LEA continuation, with security framework information appended.",
+    "url": "https://sdpc.a4l.org/addendums/975713_4_14517.pdf"
+  },
+  {
+    "case": "R0254",
+    "field": "genre",
+    "openai": "other or mixed",
+    "google": "privacy agreement or rider",
+    "final_label": "other or mixed",
+    "evidence_pages": "1, 2",
+    "source_note": "This standalone Exhibit L public disclosure summarizes the provider, data use and data protections in the underlying agreement.",
+    "url": "https://sdpc.a4l.org/supplemental_info/669899_5481_13428supplemental_info.pdf"
+  },
+  {
+    "case": "R0256",
+    "field": "genre",
+    "openai": "other or mixed",
+    "google": "privacy agreement or rider",
+    "final_label": "other or mixed",
+    "evidence_pages": "1, 2",
+    "source_note": "This standalone Exhibit L public disclosure summarizes the provider, data use and data protections in the underlying agreement.",
+    "url": "https://sdpc.a4l.org/supplemental_info/737649_482_16253supplemental_info_1.pdf"
+  },
+  {
+    "case": "R0258",
+    "field": "genre",
+    "openai": "other or mixed",
+    "google": "privacy agreement or rider",
+    "final_label": "other or mixed",
+    "evidence_pages": "1, 2",
+    "source_note": "This standalone Exhibit L public disclosure summarizes the provider, data use and data protections in the underlying agreement.",
+    "url": "https://sdpc.a4l.org/supplemental_info/609393_650_986supplemental_info.pdf"
+  },
+  {
+    "case": "R0259",
+    "field": "genre",
+    "openai": "other or mixed",
+    "google": "privacy agreement or rider",
+    "final_label": "other or mixed",
+    "evidence_pages": "1, 2",
+    "source_note": "The standalone document is Brewster's published parental bill of rights.",
+    "url": "https://sdpc.a4l.org/agreements/2026-03-24_12445_15261_exhibita.pdf"
+  },
+  {
+    "case": "R0260",
+    "field": "genre",
+    "openai": "other or mixed",
+    "google": "privacy agreement or rider",
+    "final_label": "other or mixed",
+    "evidence_pages": "1, 2",
+    "source_note": "This standalone Exhibit L public disclosure summarizes the provider, data use and data protections in the underlying agreement.",
+    "url": "https://sdpc.a4l.org/supplemental_info/746145_12722_204supplemental_info.pdf"
+  },
+  {
+    "case": "R0272",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "2",
+    "source_note": "The template leaves the subscriber name, district and date blank and separately identifies a designated representative.",
+    "url": "https://sdpc.a4l.org/addendums/793145_4074_13901.pdf"
+  },
+  {
+    "case": "R0274",
+    "field": "genre",
+    "openai": "other or mixed",
+    "google": "privacy agreement or rider",
+    "final_label": "other or mixed",
+    "evidence_pages": "1, 2",
+    "source_note": "This standalone Exhibit L public disclosure summarizes the provider, data use and data protections in the underlying agreement.",
+    "url": "https://sdpc.a4l.org/supplemental_info/718389_5046_13720supplemental_info.pdf"
+  },
+  {
+    "case": "R0280",
+    "field": "genre",
+    "openai": "other or mixed",
+    "google": "privacy agreement or rider",
+    "final_label": "other or mixed",
+    "evidence_pages": "1, 2",
+    "source_note": "This standalone Exhibit L public disclosure summarizes the provider, data use and data protections in the underlying agreement.",
+    "url": "https://sdpc.a4l.org/supplemental_info/828064_557_986supplemental_info.pdf"
+  },
+  {
+    "case": "R0281",
+    "field": "genre",
+    "openai": "other or mixed",
+    "google": "privacy agreement or rider",
+    "final_label": "other or mixed",
+    "evidence_pages": "1, 2",
+    "source_note": "This standalone Exhibit L public disclosure summarizes the provider, data use and data protections in the underlying agreement.",
+    "url": "https://sdpc.a4l.org/supplemental_info/2026-10-06_12722_204_supplemental_info.pdf"
+  },
+  {
+    "case": "R0282",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "2",
+    "source_note": "The template leaves the subscriber name, district and date blank and separately identifies a designated representative.",
+    "url": "https://sdpc.a4l.org/addendums/702917_4074_13428.pdf"
+  },
+  {
+    "case": "R0289",
+    "field": "genre",
+    "openai": "privacy agreement or rider",
+    "google": "other or mixed",
+    "final_label": "other or mixed",
+    "evidence_pages": "1, 2",
+    "source_note": "This standalone Exhibit L public disclosure summarizes the provider, data use and data protections in the underlying agreement.",
+    "url": "https://sdpc.a4l.org/supplemental_info/861223_13045_14517supplemental_info.pdf"
+  },
+  {
+    "case": "R0290",
+    "field": "genre",
+    "openai": "other or mixed",
+    "google": "privacy agreement or rider",
+    "final_label": "other or mixed",
+    "evidence_pages": "1, 2",
+    "source_note": "This standalone Exhibit L public disclosure summarizes the provider, data use and data protections in the underlying agreement.",
+    "url": "https://sdpc.a4l.org/supplemental_info/899758_12721_22094supplemental_info.pdf"
+  },
+  {
+    "case": "R0333",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "organization and date",
+    "evidence_pages": "1",
+    "source_note": "The completed school district block names Channahon School District 17 and records 2023-09-05 as the form date.",
+    "url": "https://sdpc.a4l.org/addendums/6517_13421_2023-09-05.pdf"
+  },
+  {
+    "case": "R0338",
+    "field": "subscriber",
+    "openai": "organization and date",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "1",
+    "source_note": "The adopting signer and date are present, but the subscriber organization is unfilled. The other party and contact fields do not identify the adopting district.",
+    "url": "https://sdpc.a4l.org/addendums/639287_1626_3729.pdf"
+  },
+  {
+    "case": "R0443",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "organization and date",
+    "evidence_pages": "1",
+    "source_note": "The completed school district block names Deer Park ISD and records 2026-02-13 as the form date.",
+    "url": "https://sdpc.a4l.org/addendums/3042_13901_2026-02-13.pdf"
+  },
+  {
+    "case": "R0520",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "organization and date",
+    "evidence_pages": "1",
+    "source_note": "Commack UFSD expressly requests access to the Brisk Boost student services in this signed addendum. The LEA dates its own request November 19, 2024.",
+    "url": "https://sdpc.a4l.org/supplemental_info/2025-10-23_12985_18257_supplemental_info.pdf"
+  },
+  {
+    "case": "R0538",
+    "field": "genre",
+    "openai": "other or mixed",
+    "google": "privacy agreement or rider",
+    "final_label": "other or mixed",
+    "evidence_pages": "1",
+    "source_note": "This single exhibit describes Canva and Affinity services.",
+    "url": "https://sdpc.a4l.org/agreements/2025-02-19_6036_76_exhibita.pdf"
+  },
+  {
+    "case": "R0539",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "organization and date",
+    "evidence_pages": "1",
+    "source_note": "The completed school district block names Monroe School District and records 2025-07-15 as the form date.",
+    "url": "https://sdpc.a4l.org/addendums/4401_14101_2025-07-15.pdf"
+  },
+  {
+    "case": "R0581",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "1",
+    "source_note": "Ceres Unified is identified in the original-party clause. The subscribing district's fields are blank.",
+    "url": "https://sdpc.a4l.org/addendums/608198_2561_14023.pdf"
+  },
+  {
+    "case": "R0708",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "organization and date",
+    "evidence_pages": "1",
+    "source_note": "The completed school district block names Lubbock-Cooper Independent School District and records 2026-02-23 as the form date.",
+    "url": "https://sdpc.a4l.org/addendums/3632_100_2026-02-23.pdf"
+  },
+  {
+    "case": "R0744",
+    "field": "genre",
+    "openai": "privacy agreement or rider",
+    "google": "offer or subscription",
+    "final_label": "offer or subscription",
+    "evidence_pages": "1",
+    "source_note": "The page reproduces a DPA cover with the separate completed and dated adopting-school block.",
+    "url": "https://sdpc.a4l.org/addendums/3377_15589_2026-09-09.pdf"
+  },
+  {
+    "case": "R0744",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "organization and date",
+    "evidence_pages": "1",
+    "source_note": "The completed school district block names Edgewood ISD (Bexar) and records 2026-09-09 as the form date.",
+    "url": "https://sdpc.a4l.org/addendums/3377_15589_2026-09-09.pdf"
+  },
+  {
+    "case": "R0848",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "1",
+    "source_note": "The adopting signer and date are present, but the subscriber organization is unfilled. The other party and contact fields do not identify the adopting district.",
+    "url": "https://sdpc.a4l.org/addendums/868996_11521_119.pdf"
+  },
+  {
+    "case": "R0859",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "1",
+    "source_note": "The adopting signer and date are present, but the subscriber organization is unfilled. The other party and contact fields do not identify the adopting district.",
+    "url": "https://sdpc.a4l.org/addendums/HA_signed_We Video Exhibit E.pdf"
+  },
+  {
+    "case": "R0904",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "organization and date",
+    "evidence_pages": "1",
+    "source_note": "The completed school district block names Edgewood ISD (Bexar) and records 2025-05-15 as the form date.",
+    "url": "https://sdpc.a4l.org/addendums/3377_9361_2025-05-15.pdf"
+  },
+  {
+    "case": "R0941",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "1",
+    "source_note": "Glencoe is identified in the original-party clause and the subscriber fields are blank.",
+    "url": "https://sdpc.a4l.org/addendums/746146_5759_18038.pdf"
+  },
+  {
+    "case": "R1108",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "1",
+    "source_note": "The adopting signer and date are present, but the subscriber organization is unfilled. The other party and contact fields do not identify the adopting district.",
+    "url": "https://sdpc.a4l.org/addendums/wsd_peardeck_signed.pdf"
+  },
+  {
+    "case": "R1109",
+    "field": "subscriber",
+    "openai": "organization and date",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "1",
+    "source_note": "The adopting signer and date are present, but the subscriber organization is unfilled. The other party and contact fields do not identify the adopting district.",
+    "url": "https://sdpc.a4l.org/addendums/wsd_writable_ExhibitE.pdf"
+  },
+  {
+    "case": "R1135",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "organization and date",
+    "evidence_pages": "1",
+    "source_note": "The completed school district block names Iron County and records 2021-11-24 as the form date.",
+    "url": "https://sdpc.a4l.org/addendums/6583_5077_2021-11-24.pdf"
+  },
+  {
+    "case": "R1151",
+    "field": "subscriber",
+    "openai": "organization and date",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "1",
+    "source_note": "The adopting signer and date are present, but the subscriber organization is unfilled. The other party and contact fields do not identify the adopting district.",
+    "url": "https://sdpc.a4l.org/addendums/CSDPA V2 Exibit E Only - CUSD Quill.pdf"
+  },
+  {
+    "case": "R1305",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "organization and date",
+    "evidence_pages": "1",
+    "source_note": "The completed school district block names Deer Park ISD and records 2026-10-01 as the form date.",
+    "url": "https://sdpc.a4l.org/addendums/3042_9361_2026-10-01.pdf"
+  },
+  {
+    "case": "R1326",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "1",
+    "source_note": "The original LEA is named in the offer and the subscriber school district and acceptance fields are empty.",
+    "url": "https://sdpc.a4l.org/addendums/601099_2561_13421.pdf"
+  },
+  {
+    "case": "R1334",
+    "field": "subscriber",
+    "openai": "neither established",
+    "google": "organization and date",
+    "final_label": "organization and date",
+    "evidence_pages": "1",
+    "source_note": "The completed school district block names Cypress-Fairbanks ISD and records 2024-10-24 as the form date.",
+    "url": "https://sdpc.a4l.org/addendums/3039_13901_2024-10-24.pdf"
+  },
+  {
+    "case": "R1337",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "1",
+    "source_note": "The original LEA is named in the offer and the subscriber school district and acceptance fields are empty.",
+    "url": "https://sdpc.a4l.org/addendums/943915_2561_13421.pdf"
+  },
+  {
+    "case": "R1343",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "1",
+    "source_note": "The original LEA is named in the offer and the subscriber school district and acceptance fields are empty.",
+    "url": "https://sdpc.a4l.org/addendums/649144_5002_12758.pdf"
+  },
+  {
+    "case": "R1448",
+    "field": "subscriber",
+    "openai": "organization and date",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "1",
+    "source_note": "The dated acceptance identifies a signer and contact details. Its school district name line is empty.",
+    "url": "https://sdpc.a4l.org/addendums/13030_3729_2024-11-21.pdf"
+  },
+  {
+    "case": "R1581",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "1",
+    "source_note": "Benton School District is the originating party and the separately labeled subscriber school district and date fields are blank.",
+    "url": "https://sdpc.a4l.org/addendums/650042_11521_13901.pdf"
+  },
+  {
+    "case": "R1620",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "organization and date",
+    "final_label": "organization and date",
+    "evidence_pages": "1",
+    "source_note": "The completed school district block names Niles Twp HSD 219 and records 2023-09-21 as the form date.",
+    "url": "https://sdpc.a4l.org/addendums/5785_13421_2023-09-21.pdf"
+  },
+  {
+    "case": "R1767",
+    "field": "subscriber",
+    "openai": "organization only",
+    "google": "neither established",
+    "final_label": "neither established",
+    "evidence_pages": "1",
+    "source_note": "Wasatch School District is the originating party. The subscriber name and acceptance date are blank.",
+    "url": "https://sdpc.a4l.org/addendums/774532_6607_16429.pdf"
+  }
+]

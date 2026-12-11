@@ -1,0 +1,29 @@
+{
+  "title": "K–12 AI Policy Atlas",
+  "upload_type": "dataset",
+  "version": "7.0.0",
+  "creators": [
+    {
+      "name": "Walton, Devan",
+      "orcid": "0009-0009-4905-7976"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "description": "<p>A source-linked research dataset covering 2,486 U.S. K–12 institutions across all 50 states, 1,004 source reviews, and 2,060 vendor PDFs. The institutional directory documents who issued a rule, whom it covers, and what it says about AI tools. Vendor records distinguish privacy terms, subscriber identity and dates, explicit use of data for model training, and numerical software prices.</p><p>Two independent Decisions APIs coded 8,240 fields under a common guide. All 198 disagreements have an adjudication note and source page. The accompanying interactive Atlas provides a searchable directory and disagreement browser. Coverage reflects accessible public evidence and deliberate selection. Human inter-rater reliability has not been measured.</p><p>Devan Walton’s original Atlas data, annotations, and guides are licensed under CC BY 4.0. Third-party policies, excerpts, and vendor materials retain their existing rights.</p>",
+  "keywords": [
+    "K–12 education",
+    "artificial intelligence",
+    "education policy",
+    "educational technology",
+    "student data privacy",
+    "procurement"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://devanwaltonai-blip.github.io/k12-ai-policy-atlas/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}

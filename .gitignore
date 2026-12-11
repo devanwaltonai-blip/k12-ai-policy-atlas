@@ -7,3 +7,11 @@
 !docs/.nojekyll
 !.gitignore
 !validate.py
+!/.zenodo.json
+!/CITATION.cff
+!/docs/edition-7/atlas-edition-7.zip
+!/docs/edition-7/institutions.jsonl
+!/docs/edition-7/decisions.json
+!/docs/edition-7/disagreements.csv
+!/docs/edition-7/methods.txt
+!/docs/edition-7/evidence.js

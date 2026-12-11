@@ -1,0 +1,55 @@
+K–12 AI Policy Atlas | Research edition 7
+Common-codebook review of 2,060 vendor PDFs | 10 December 2026
+
+All 2,060 vendor PDFs have now received independent OpenAI and Google Decisions API ratings under the same codebook, questions, model IDs and page preparation. The corpus contains 8,721 PDF pages, 8,240 field decisions and 1,975 groups of files with identical rendered pages and native text. The institution frame contains 2,486 institutions. The unit of the review is a PDF identified by its SHA-256 hash.
+
+Results for the original 200 PDFs
+
+The two providers independently reprocessed all 1,759 pages in the original sample. Each provider received the page images, normalized native text, codebook and four choice questions. Prior labels and prior source notes were excluded from the requests. The new ratings agreed on 760 of 800 fields (95.0%). Source-page adjudication resolved 40 disagreements in 35 PDFs. Source-backed checks covered 368 fields, including 328 where the two models agreed, and corrected 13 shared model answers.
+
+Nine of the 800 previously published final labels changed. Each change concerns a two-page New York Exhibit L that gives public information about a vendor’s use of data and the process for correcting records. The common rules classify a standalone disclosure under “other or mixed.” A signed privacy rider remains a distinct type of document. The other 791 final labels were confirmed. Four new clause locators document student-data training language across three sample PDFs, including a service-delivery exception on page 30 of V074.
+
+The original collection contains several examples in which signature placement matters. The Google Workspace renewal identifies Erie 1 BOCES as the customer and includes its March 29, 2023 signature. A dated signature in an Exhibit E that omits the adopting organization cannot establish that organization. A named adopting organization with an unusable year is recorded as organization only. Both raw ratings are preserved even where source inspection produced a third label.
+
+Agreement before adjudication
+
+Field                        Original 200       Remaining 1,860      All 2,060       All-file kappa
+Principal instrument       196/200            1844/1,860          2040/2,060         0.965
+Subscribing organization   170/200            1733/1,860          1903/2,060         0.732
+User-data model training   194/200            1845/1,860          2039/2,060         0.700
+Numerical software price   200/200            1860/1,860          2060/2,060         1.000
+
+Across the full corpus, the two APIs agreed on 8,042 of 8,240 field decisions (97.6%). Every one of the 198 disagreements across 185 PDFs has a final label, one or more PDF page numbers and an adjudication note. Page-supported checks cover 3,796 fields, and 50 shared model answers were corrected. These were targeted checks. They do not estimate the error rate among model agreements. Only two files contain a qualifying numerical software price.
+
+Final counts across all 2,060 PDFs
+
+Principal instrument — offer or subscription (1,723), other or mixed (46), privacy agreement or rider (291)
+Subscribing organization — neither established (371), organization and date (1,673), organization only (16)
+User-data model training — affirmative practice or restriction (22), no explicit statement located (2,037), question or definition only (1)
+Numerical software price — district-specific fee (1), no software price located (2,058), regional or list price (1)
+
+Coding and source checks
+
+OpenAI gpt-6-luna used /v1/decisions. Google gemini-decision-1 used /v1beta/decisions. Each provider saw all pages and independently returned four categorical decisions. Google did not echo a model ID in its responses. The receipts preserve the requested model, original choices, scores, UTC timestamps, page-image fingerprints and payload hashes. Both batches used the identical runner and codebook. The review_phase column identifies when a PDF was processed. The review_protocol_sha256 column in the document tables identifies the common guide.
+
+A subscriber requires evidence of an adopting school, a licensing customer, an executed order or an explicit subscriber roster. A dated acceptance must belong to that customer. An original DPA party, location, district representative or provider date alone is insufficient. Training covers explicit terms about using user, student or educator data for model development. It includes restrictions, consent conditions and permissions. Staff privacy training, descriptions of AI functions and generic personalization are coded separately from operative model-training statements. Standalone offers, full privacy instruments, and mixed procurement packets or other exhibits have separate genre labels. Pricing captures stated software fees, units and rates.
+
+Adjudication used the archived PDF text, visual page renderings including annotations, and OCR where available. All raw disagreements in the 200-case rerun were re-examined against the pages. Departures from earlier final labels and conflicts with explicit page-extraction rules were also checked. Additional source bases include traced exhibit sequences, matched training passages, dated subscriber blocks and archived page readings. A field with an empty evidence-page list adopts a model agreement. This is AI-assisted source adjudication. Independent human inter-rater reliability has yet to be measured. The findings describe this document collection. Registry inclusion alone cannot establish product purchase, spend or classroom use.
+
+Unweighted agreement and Cohen’s kappa use PDF files. Original-sample design-weighted agreement and kappa target the 1,975 rendering groups and appear separately. Nine stable case IDs allow comparison of changed final labels. The original 200 served in refining the rules, so their rerun is a harmonization exercise and cannot supply an independent test of rule development.
+
+Files and reproduction
+
+data/documents.jsonl is the vendor analysis table. Its review_genre, review_subscriber, review_training and review_pricing columns contain the adjudicated labels. Use review_case and the document ID to join data/field_decisions.jsonl to source notes, or use data/disagreements.csv to see both ratings, the final decision, the public URL, the PDF hash and the evidence pages. Page numbers count from the first PDF page. Source URLs can change, so use the hash to identify the version reviewed.
+
+data/original_200_disagreements.csv isolates the 40 rerun disagreements. data/changed_final_labels.csv gives the nine revisions since edition 6. data/recoding_comparison.jsonl gives the previous and current raw and final ratings for all 800 original-sample fields. Historical decisions are preserved in baseline/Atlas-research-edition-6.zip. data/agreement.jsonl reports the current unweighted statistics, and data/agreement_sample_weighted.jsonl uses the original sample probabilities. The sample design appears in data/sample_key.jsonl. Preserve the full file-level population when using the unweighted corpus results.
+
+methods/ contains the common codebook and runner, the 4,120 active receipts, the all-file manifest, and the evidence used to reconstruct the decisions. model_terms.jsonl in data/ preserves page-specific source locators and qualifications. Earlier editions and underlying collection methods are archived inside the baseline package. Source PDFs are held in the separate vendor research vault.
+
+From the extracted release root run python -B verify_release.py to verify the checksums, receipts, historical comparison, page references, duplicate-rendering consistency and exact reconstruction of all data tables. Run python -B assemble.py --out rebuilt to rebuild the tables separately. All 400 new request payloads were independently reconstructed from the frozen PDF vault and matched both stored inputs and page images. Their payload hashes differ from the old-codebook requests. The 3,720 active extension receipts were previously verified against the vault and match edition 6 byte for byte.
+
+To reconstruct all current request payloads with the separate source vault, run the following from methods/ using Windows, Python 3.12.10, PyMuPDF 2.2 with MuPDF 1.28.6, requests and python-dotenv.
+    python verify_inputs.py --tables tables --vault "path/to/Vendor-PDF-research-archive-03.zip"
+For an independent API rerun, copy run_review.py, review-guide.txt and tables/ to an empty directory. Run the commands there so cached receipts are kept separate.
+    python run_review.py --limit 2060 --provider openai --tables tables --vault "path/to/archive.zip" --env "path/to/.env"
+    python run_review.py --limit 2060 --provider google --tables tables --vault "path/to/archive.zip" --env "path/to/.env"

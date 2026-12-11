@@ -2,6 +2,8 @@
 
 # Methods and data dictionary
 
+For the 2,486-institution research edition, see the [edition 7 methods](docs/edition-7/methods.txt) and [research dataset](docs/edition-7/atlas-edition-7.zip). The material below documents the original wiki snapshot.
+
 The December 9, 2026 snapshot includes an initial 500 schools with ten per state. The 600 and 700 comparison groups each add two schools per state to the previous balanced group. Other expansions prioritized available vendor documents, school policies, independent schools and rural locations. The 1,000-school list preserves an earlier selection. These lists contain IDs that resolve to the current records. Equal state counts do not correct selection bias.
 
 Searches targeted local handbooks, approved application lists, board policies, technology pages, classroom guidance, procurement files and private school materials. Search leads included school directories, district sites and K12 AI Policy. Searches favored larger systems with publicly searchable material and private institutions serving upper grades. The selection favors distinct sources, a private school in every state and variety in locale. Within district rosters, conventional school names and secondary grades were preferred, with grade-specific matching where identified. Some online programs, charter schools and private school networks are included. The choices are purposive and unweighted. Older handbooks and drafts may have been superseded.
